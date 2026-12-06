@@ -1,11 +1,13 @@
-# Current evidence — 1.3.0 to 1.5.0
+# Current evidence
 
-Release **1.1.1** (versionCode 37; 1.1.0 was built from 1.5.0-dev) on Photos **7.98.0.1007591100 / 52591217**. Every hooked Photos
-class is found by DexKit, and the UI is available in ten languages. [Status](../report/STATUS.md)
+Release **1.1.7** (versionCode 43) on Photos **8.2.1.1030128190 / 52721964**, checked on a Pixel 8 Pro and a Pixel 11 Pro.
+Every hooked Photos class is found by DexKit, and the UI is available in ten languages. [Status](../report/STATUS.md)
 summarises each build.
 
 | Report | What it establishes |
 |---|---|
+| [Build 1.1.7](../report/build-1.1.7.json) | Start-up hook on Photos' own Application class, backup hook callers deoptimized, Video Boost uploads without a model check, diagnostics showing compatibility only, backup check and album rules for [#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8); 182 of 182 symbols on both phones |
+| [Build 1.1.6](../report/build-1.1.6.json) | Photos 8.2.1 support, Video Boost upload fix on 8.2, Safe Mode, per-feature DexKit gates |
 | [Languages and performance 1.5.0](../report/i18n-perf-1.5.0.md) / [build](../report/build-1.5.0.json) | Ten UI languages, profile card in non-English Photos, startup and frame-path optimizations |
 | [DexKit 1.4.1](../report/dexkit-1.4.1.md) / [rules](../report/dexkit-rules-1.4.1.json) / [build](../report/build-1.4.1.json) | All classes resolved at runtime, no pinned names left |
 | [Build 1.4.0](../report/build-1.4.0.json) | First DexKit-resolved build |

@@ -15,7 +15,7 @@ Google 相册 → 您的个人资料照片 → **Pixel Photos Evolved**。
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.1.0-3DDC84?style=for-the-badge)](#兼容性)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.2.1-3DDC84?style=for-the-badge)](#兼容性)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#构建)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,8 +26,8 @@ Google 相册 → 您的个人资料照片 → **Pixel Photos Evolved**。
 ---
 
 > [!NOTE]
-> **已在 Android 17（API 37）、Pixel 8 Pro、Vector 2.2 / libxposed API 102 上使用 Google 相册
-> 8.0.0.1011730683（`52642450`）测试。** PPE 通过 DexKit 查找它要挂钩的每个相册类，因此大多数相册
+> **已在 Android 17（API 37）、Pixel 8 Pro / Pixel 11 Pro、Vector 2.2 / libxposed API 102 上使用 Google 相册
+> 8.2.1.1030128190（`52721964`）测试。** PPE 通过 DexKit 查找它要挂钩的每个相册类，因此大多数相册
 > 更新无需重新构建模块。如果找不到某个类，相册会保持自身行为，**兼容性与诊断**页面会显示哪些功能不可用。
 > 详见 [DexKit 报告](report/dexkit-1.4.1.md)（英文）。
 
@@ -88,7 +88,7 @@ Google 相册 → 您的个人资料照片 → **Pixel Photos Evolved**。
 即使开启了无限备份选项，经 Video Boost 处理的视频仍会计入您的 Google 账号存储空间。上传如何被识别和路由，
 请参阅 [Video Boost](docs/VIDEO_BOOST.md)（英文）。
 
-本地开发版本为 **1.1.3 / 39**。[回收页面](docs/VIDEO_BOOST_RECLAIM.md)（英文）会先请求确认，然后逐个处理视频：
+当前版本为 **1.1.7 / 43**。[回收页面](docs/VIDEO_BOOST_RECLAIM.md)（英文）会先请求确认，然后逐个处理视频：
 下载 → 检查 → 删除云端副本 → 从回收站清除 → 重新上传 → 检查存储空间。进度卡片显示当前视频和步骤，历史记录列表保留以往结果。
 每个视频完成前，手机上都会保留一份安全副本，中断的任务可以继续。扫描使用相册的缓存，因此无法保证覆盖整个媒体库。
 详见 [回收报告](report/reclaim-7.98-1.3.2.md)（英文）。
@@ -116,14 +116,15 @@ Google 相册 → 您的个人资料照片 → **Pixel Photos Evolved**。
 
 | Android | Google 相册 | 设备 | 状态 |
 |---|---|---|---|
+| 17（API 37） | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7：DexKit 找到全部类和成员；在两台手机上检查了备份、Video Boost 路由和 Library Manager |
 | 17（API 37） | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4：DexKit 找到所有类和成员；已在设备上检查 Library Manager（快照、影集、对 1 个项目恢复存储空间） |
 | 17（API 37） | 8.0.0.1011730683 | Pixel 8 Pro | 1.1.3：所有类和成员均由 DexKit 找到；备份、Video Boost 路由和媒体库工具已在设备上检查 |
 | 17（API 37） | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0：所有类均由 DexKit 找到，备份探测通过，回收已在测试视频上验证（1.3.2） |
 | 17 QPR1（CP3A.261005.005） | 7.97.0.1000520730 | Pixel 8 Pro | DexKit 规则已针对此版本的 DEX 验证；最后一次真机测试为 1.2.2-dev |
 
-- **启用条件。** 启动时模块会检查 Android API 37、ARM64，以及 DexKit 是否解析出所需的每个类。否则它不会安装任何改变行为的挂钩。
+- **启用条件。** 启动时模块会检查 Android API 37 和 ARM64。之后每个功能只检查自己用到的 DexKit 符号，缺少某个符号只会关闭该功能，Google 相册在那里保持原有行为。
 - **按功能挂钩。** 备份和 Video Boost 的挂钩分别查找和检查。如果其中一个缺失，诊断中对应的一行会显示 *不兼容 Google 相册 …*，另一个照常工作。
-- **兼容性与诊断** 显示模块版本、Android、设备、Google 相册版本、libxposed API 和框架，并将每个功能标为兼容、已停用或不可用。
+- **兼容性与诊断** 显示模块版本、Android、设备、Google 相册版本、libxposed API 和框架，并将每个功能在这台手机和这个相册版本上标为 ✓ 兼容或 ✗ 不兼容（你关闭的功能仍显示兼容）。
   **诊断日志** 会向 `adb logcat -s PixelPhotosEvolved` 添加详细信息。日志保持英文。
 
 <table>
@@ -139,7 +140,7 @@ Google 相册 → 您的个人资料照片 → **Pixel Photos Evolved**。
 
 - Android 17（API 37），ARM64。APK 可安装于 Android 13 及以上，但挂钩只在 Android 17 上启用
 - 支持 **libxposed API 102** 的 Xposed 框架（已用 Vector 2.2 测试）
-- Google 相册 8.0.0.1011730683（已测试）；只要 DexKit 规则能解析出所有必需的类，其他版本也可使用（兼容性与诊断页面会显示结果）
+- Google 相册 8.2.1.1030128190（已测试）；只要 DexKit 规则能解析出所有必需的类，其他版本也可使用（兼容性与诊断页面会显示结果）
 
 ## 安装
 

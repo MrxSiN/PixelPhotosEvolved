@@ -1,5 +1,14 @@
 # Video Boost behavior
 
+## 1.1.7
+
+The upload router needs a captured native device profile (the phone's real model, maker and build ID, read before the
+backup identity is applied). Up to 1.1.6 it also required that model to be "Pixel 8 Pro", so the router never started on
+other phones. That check is gone: which uploads are routed is still decided per item (Photos' own Video Boost job hint and
+the media checks below), so a phone without Video Boost recordings routes nothing. EXECUTED on a Pixel 11 Pro: router
+installed, diagnostics show Video Boost uploads ✓ Compatible and "Uploads as Pixel 11 Pro". NOT RUN: a real Video Boost
+upload on the Pixel 11 Pro.
+
 ## 1.1.6 (Photos 8.2)
 
 PPE gives a verified Video Boost job its own batch media-item queue: a new instance of Photos' creator class that then

@@ -15,7 +15,7 @@ Google 포토 → 프로필 사진 → **Pixel Photos Evolved**
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.1.0-3DDC84?style=for-the-badge)](#호환성)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.2.1-3DDC84?style=for-the-badge)](#호환성)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#빌드)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,8 +26,8 @@ Google 포토 → 프로필 사진 → **Pixel Photos Evolved**
 ---
 
 > [!NOTE]
-> **Android 17(API 37), Pixel 8 Pro, Vector 2.2 / libxposed API 102에서 Google 포토
-> 8.0.0.1011730683(`52642450`)으로 테스트했습니다.** PPE는 후킹하는 모든 포토 클래스를 DexKit으로
+> **Android 17(API 37), Pixel 8 Pro / Pixel 11 Pro, Vector 2.2 / libxposed API 102에서 Google 포토
+> 8.2.1.1030128190(`52721964`)으로 테스트했습니다.** PPE는 후킹하는 모든 포토 클래스를 DexKit으로
 > 찾기 때문에 대부분의 포토 업데이트에서 모듈을 새로 빌드할 필요가 없습니다. 클래스를 찾지 못하면 포토는
 > 기본 동작을 유지하며, **호환성 및 진단**에서 사용할 수 없는 기능을 확인할 수 있습니다.
 > 자세한 내용은 [DexKit 보고서](report/dexkit-1.4.1.md)(영문)를 참고하세요.
@@ -91,7 +91,7 @@ Google 포토 → 프로필 사진 → **Pixel Photos Evolved**
 무제한 백업 옵션을 사용 중이어도 Video Boost로 처리된 동영상은 Google 계정 저장용량에 포함됩니다.
 업로드를 식별하고 전송하는 방법은 [Video Boost](docs/VIDEO_BOOST.md)(영문)를 참고하세요.
 
-로컬 개발 빌드는 **1.1.3 / 39**입니다. [회수 페이지](docs/VIDEO_BOOST_RECLAIM.md)(영문)는 확인을 요청한 후
+현재 릴리스는 **1.1.7 / 43**입니다. [회수 페이지](docs/VIDEO_BOOST_RECLAIM.md)(영문)는 확인을 요청한 후
 동영상을 하나씩 처리합니다: 다운로드 → 확인 → 클라우드 사본 삭제 → 휴지통에서 삭제 → 다시 업로드 →
 저장용량 확인. 진행 상황 카드에 현재 동영상과 단계가 표시되고, 기록 목록에 이전 결과가 남습니다. 각 동영상이
 완료될 때까지 안전한 사본이 휴대전화에 보관되며, 중단된 작업은 재개할 수 있습니다. 검색은 포토의 캐시를
@@ -122,18 +122,19 @@ Google 포토 → 프로필 사진 → **Pixel Photos Evolved**
 
 | Android | Google 포토 | 기기 | 상태 |
 |---|---|---|---|
+| 17(API 37) | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: DexKit이 모든 클래스와 멤버를 찾음. 백업, Video Boost 라우터, Library Manager를 두 기기에서 확인 |
 | 17(API 37) | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: DexKit가 모든 클래스와 멤버를 찾음. Library Manager(스냅샷, 앨범, 저장용량 복구는 항목 1개로 실행)를 기기에서 확인 |
 | 17(API 37) | 8.0.0.1011730683 | Pixel 8 Pro | 1.1.3: 모든 클래스와 멤버를 DexKit으로 찾음, 백업·Video Boost 라우터·라이브러리 도구를 기기에서 확인 |
 | 17(API 37) | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0: 모든 클래스를 DexKit으로 찾음, 백업 확인 통과, 테스트 동영상으로 회수 확인(1.3.2) |
 | 17 QPR1(CP3A.261005.005) | 7.97.0.1000520730 | Pixel 8 Pro | 이 빌드의 DEX로 DexKit 규칙 검증; 기기에서 마지막으로 테스트한 버전은 1.2.2-dev |
 
-- **사용 조건.** 시작 시 모듈은 Android API 37, ARM64, 그리고 DexKit이 필요한 모든 클래스를 찾았는지
-  확인합니다. 그렇지 않으면 동작을 바꾸는 어떤 것도 설치하지 않습니다.
+- **사용 조건.** 시작 시 모듈은 Android API 37과 ARM64를 확인합니다. 그다음 각 기능은 자신이 사용하는 DexKit
+  심볼만 확인하므로, 심볼이 없으면 그 기능만 꺼지고 Google 포토는 해당 부분에서 원래대로 동작합니다.
 - **기능별 후크.** 백업과 Video Boost 후크는 따로 찾고 확인합니다. 하나가 없으면 진단의 해당 행에
   *호환되지 않음: Google 포토 …*가 표시되고, 다른 하나는 계속 작동합니다.
-- **호환성 및 진단**에는 모듈 버전, Android, 기기, Google 포토 버전, libxposed API와 프레임워크, 각 기능의
-  상태(호환됨, 사용 중지됨, 사용할 수 없음)가 표시됩니다. **진단 로깅**은 `adb logcat -s PixelPhotosEvolved`에
-  세부정보를 추가합니다. 로그는 영어로 유지됩니다.
+- **호환성 및 진단**에는 모듈 버전, Android, 기기, Google 포토 버전, libxposed API와 프레임워크, 그리고 이 휴대전화와
+  포토 버전에서 각 기능의 상태(✓ 호환됨 / ✗ 호환되지 않음)가 표시됩니다(끈 기능도 호환됨으로 표시됨).
+  **진단 로깅**은 `adb logcat -s PixelPhotosEvolved`에 세부정보를 추가합니다. 로그는 영어로 유지됩니다.
 
 <table>
 <tr>
@@ -148,7 +149,7 @@ Google 포토 → 프로필 사진 → **Pixel Photos Evolved**
 
 - Android 17(API 37), ARM64. APK는 Android 13부터 설치되지만 후크는 Android 17에서만 사용 설정됩니다
 - **libxposed API 102**를 지원하는 Xposed 프레임워크(Vector 2.2로 테스트)
-- Google 포토 8.0.0.1011730683(테스트됨). DexKit 규칙이 필요한 모든 클래스를 찾으면 다른 빌드에서도 작동합니다(결과는 호환성 및 진단에 표시됨)
+- Google 포토 8.2.1.1030128190(테스트됨). DexKit 규칙이 필요한 모든 클래스를 찾으면 다른 빌드에서도 작동합니다(결과는 호환성 및 진단에 표시됨)
 
 ## 설치
 
