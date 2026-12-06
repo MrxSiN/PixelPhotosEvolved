@@ -384,4 +384,27 @@
     <string name="ppe_5a29585e3fea">"Attempts"</string>
     <string name="ppe_cf1b91677c42">"Last update"</string>
     <string name="ppe_6da13addb000">"Source"</string>
+    <string name="ppe_43690e1c957e">"Excluded: Google Photos only has an edited or compressed version of this item, not the original. Nothing was deleted."</string>
+    <string name="ppe_a67afb19807e">"Safe Mode is on"</string>
+    <string name="ppe_7d92b19539a6">"Google Photos crashed {n} times within a minute, so Pixel Photos Evolved switched itself off. Photos now runs without it."</string>
+    <string name="ppe_ec86bb88ff82">"Likely cause"</string>
+    <string name="ppe_5c0030ad48d2">"{n} of {m} crashes"</string>
+    <string name="ppe_ff990fde0fc2">"Its code is on the crash stack."</string>
+    <string name="ppe_f9efd97146fe">"It acted {t} before the crash."</string>
+    <string name="ppe_2ebd847947db">"No Pixel Photos Evolved activity just before the crash. Google Photos itself may be at fault."</string>
+    <string name="ppe_caa17ab2c5ad">"Pixel Photos Evolved code"</string>
+    <string name="ppe_e9ac5f484963">"Crash details"</string>
+    <string name="ppe_7f2f6a15cf8d">"Error"</string>
+    <string name="ppe_7863f7503e53">"Thread"</string>
+    <string name="ppe_08d5a76a136b">"Google Photos"</string>
+    <string name="ppe_1b0b737701a5">"Show stack trace"</string>
+    <string name="ppe_e07ca456b027">"Hide stack trace"</string>
+    <string name="ppe_4ed2589d4684">"Copy report"</string>
+    <string name="ppe_f3c18808d0da">"Report on GitHub"</string>
+    <string name="ppe_db65e13d4235">"Report copied"</string>
+    <string name="ppe_cd64a07ec67e">"Turn on without {feature}"</string>
+    <string name="ppe_31d052561df2">"Turn everything back on"</string>
+    <string name="ppe_d7527a606ee0">"Turn Pixel Photos Evolved back on"</string>
+    <string name="ppe_d3221f2f2abb">"Keep off"</string>
+    <string name="ppe_e1de1e79dc99">"Google Photos restarts to apply it."</string>
 </resources>

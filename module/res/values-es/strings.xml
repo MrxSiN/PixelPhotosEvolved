@@ -385,4 +385,27 @@
     <string name="ppe_5a29585e3fea">"Intentos fallidos"</string>
     <string name="ppe_cf1b91677c42">"Última actualización"</string>
     <string name="ppe_6da13addb000">"Origen"</string>
+    <string name="ppe_43690e1c957e">"Excluido: Google Fotos solo tiene una versión editada o comprimida de este elemento, no el original. No se eliminó nada."</string>
+    <string name="ppe_a67afb19807e">"El modo seguro está activado"</string>
+    <string name="ppe_7d92b19539a6">"Google Fotos se cerró {n} veces en un minuto, así que Pixel Photos Evolved se desactivó. Fotos funciona ahora sin él."</string>
+    <string name="ppe_ec86bb88ff82">"Causa probable"</string>
+    <string name="ppe_5c0030ad48d2">"{n} de {m} cierres"</string>
+    <string name="ppe_ff990fde0fc2">"Su código está en la pila del cierre."</string>
+    <string name="ppe_f9efd97146fe">"Actuó {t} antes del cierre."</string>
+    <string name="ppe_2ebd847947db">"Pixel Photos Evolved no hizo nada justo antes del cierre. Puede ser un fallo del propio Google Fotos."</string>
+    <string name="ppe_caa17ab2c5ad">"Código de Pixel Photos Evolved"</string>
+    <string name="ppe_e9ac5f484963">"Detalles del cierre"</string>
+    <string name="ppe_7f2f6a15cf8d">"Error"</string>
+    <string name="ppe_7863f7503e53">"Hilo"</string>
+    <string name="ppe_08d5a76a136b">"Google Fotos"</string>
+    <string name="ppe_1b0b737701a5">"Mostrar seguimiento de pila"</string>
+    <string name="ppe_e07ca456b027">"Ocultar seguimiento de pila"</string>
+    <string name="ppe_4ed2589d4684">"Copiar informe"</string>
+    <string name="ppe_f3c18808d0da">"Informar en GitHub"</string>
+    <string name="ppe_db65e13d4235">"Informe copiado"</string>
+    <string name="ppe_cd64a07ec67e">"Activar sin {feature}"</string>
+    <string name="ppe_31d052561df2">"Volver a activar todo"</string>
+    <string name="ppe_d7527a606ee0">"Volver a activar Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"Mantener desactivado"</string>
+    <string name="ppe_e1de1e79dc99">"Fotos se reiniciará para aplicarlo."</string>
 </resources>

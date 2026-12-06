@@ -1,3 +1,36 @@
+## 1.1.6
+
+Works with Google Photos 8.2.1.1030128190.
+
+### What's new
+- **Safe Mode.** If Google Photos crashes 3 times within a minute, Pixel Photos Evolved switches itself off before its
+  hooks install, so Photos keeps working. The next time Photos opens, a sheet says which feature was running just before
+  each crash (the **likely cause**, with how many of the crashes it explains), the error, thread, Photos, module and
+  Android versions and the stack trace. **Copy report** and **Report on GitHub** fill in an issue for you. You can turn
+  the module back on, turn it on without the feature that crashed, or keep it off.
+- **Faster start.** Pixel Photos Evolved adds about 7 ms to Google Photos' start instead of 21 ms or more: the Video Boost
+  upload identity is now prepared on the first Video Boost upload instead of at every start.
+- **One feature's miss no longer turns off the others.** When a Google Photos update moves something PPE looks for, only
+  the features that use it switch off; Library Manager and the Video Boost status check no longer depend on lookups they
+  never use. If the lookup itself fails, PPE no longer falls back to the previous Photos version's results: the affected
+  features stay off (and say so in the log), and after 3 failed starts PPE stops retrying until Photos or PPE is updated.
+
+### Fixes
+- **Opening Backup could crash Google Photos when PPE could not match the Photos version**
+  ([#5](https://github.com/MrxSiN/PixelPhotosEvolved/issues/5)). The notice's details read a status that was not set yet.
+- **The Backup page said Video Boost uploads were off when they were not.** The "PPE could not match this Google Photos
+  version" notice now shows only when the Video Boost upload hooks could not install either.
+- **Uploading a Video Boost video crashed Google Photos 8.2.** Photos 8.2 gives its media-item queue a link that only
+  its owner sets, and PPE's private Video Boost queue did not have it, so every Video Boost upload crashed Photos and the
+  retry crashed it again. The private queue now takes that link from Photos' own queue. Uploads of other items were not
+  affected.
+- **Recover storage saved a new copy on the phone on every run for items it could not reclaim**
+  ([#5](https://github.com/MrxSiN/PixelPhotosEvolved/issues/5)). For an edited (or compressed) item Google Photos only
+  has the edited version, so Step 2 can never get the original. After PPE's own download proved that, Photos' download
+  task still ran: it saved another device copy every run and waited 5 minutes for a match that could not come. Now the
+  item is excluded at once with the reason shown on the item ("Google Photos only has an edited or compressed version of
+  this item, not the original"), Photos' download task is not started, and nothing is deleted.
+
 ## 1.1.5
 
 ### What's new
