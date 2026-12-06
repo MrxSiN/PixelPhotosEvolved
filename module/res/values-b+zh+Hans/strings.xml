@@ -6,7 +6,6 @@
     <string name="ppe_fd6a6bb45fb1">" 兼容"</string>
     <string name="ppe_30afd010f982">" 最终存储空间用量由 Google 决定"</string>
     <string name="ppe_a26c1e11db4f">" 需要网络连接和足够存放一个视频的空间"</string>
-    <string name="ppe_0390e29c622d">" 不可用"</string>
     <string name="ppe_3bbfd9e67900">" Video Boost 标记和关联会丢失"</string>
     <string name="ppe_c8782881d860">" 已检查"</string>
     <string name="ppe_d4baec04ac30">" 个"</string>
@@ -56,7 +55,6 @@
     <string name="ppe_a5a74a6df092">"设备"</string>
     <string name="ppe_41795d1eb060">"诊断日志"</string>
     <string name="ppe_3af2279f9e30">"诊断"</string>
-    <string name="ppe_f4f4473df8cb">"已停用"</string>
     <string name="ppe_608c392c11b0">"完成。新副本不占用存储空间。"</string>
     <string name="ppe_a8ab41ada532">"完成。新副本不占用存储空间。"</string>
     <string name="ppe_bf4ac6fc34e2">"下载校验失败。未删除任何内容。"</string>
@@ -408,4 +406,5 @@
     <string name="ppe_d7527a606ee0">"重新开启 Pixel Photos Evolved"</string>
     <string name="ppe_d3221f2f2abb">"保持关闭"</string>
     <string name="ppe_e1de1e79dc99">"相册将重新启动以应用更改。"</string>
+    <string name="ppe_a749a895b0c4">" 不兼容"</string>
 </resources>

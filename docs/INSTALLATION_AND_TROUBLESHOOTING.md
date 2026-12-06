@@ -52,6 +52,14 @@ scope, then restart Photos. Failed signature/policy checks retain native behavio
 If Photos cannot open, disable the module in Vector and restart Photos. Do not
 clear Photos data as a troubleshooting step.
 
+If the account-menu entries are there but **Compatibility & diagnostics** shows
+Device "Unknown" and every feature "Unavailable" on a supported Photos build, the
+start-up hook did not run. Before 1.1.7 this happened when Photos was compiled
+before Vector was installed; 1.1.7 hooks Photos' own Application class instead.
+If `cmd package compile` fails for Photos with `dex2oat returned code 1` and an
+SELinux denial for Vector's dex2oat hook in logcat, the framework's dex2oat
+wrapper is broken on that device: report it to the framework, not to PPE.
+
 For ADB checks, select the intended device explicitly when USB and wireless
 connections coexist. Filter by the current Photos PID and PixelPhotosEvolved tag;
 old buffers can contain earlier candidates and the small ring can roll quickly.

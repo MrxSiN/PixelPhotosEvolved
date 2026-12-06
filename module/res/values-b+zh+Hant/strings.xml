@@ -6,7 +6,6 @@
     <string name="ppe_fd6a6bb45fb1">" 相容"</string>
     <string name="ppe_30afd010f982">" 最終儲存空間用量由 Google 決定"</string>
     <string name="ppe_a26c1e11db4f">" 需要網路連線和足以存放一部影片的空間"</string>
-    <string name="ppe_0390e29c622d">" 無法使用"</string>
     <string name="ppe_3bbfd9e67900">" Video Boost 標記和連結會遺失"</string>
     <string name="ppe_c8782881d860">" 已檢查"</string>
     <string name="ppe_d4baec04ac30">" 部"</string>
@@ -56,7 +55,6 @@
     <string name="ppe_a5a74a6df092">"裝置"</string>
     <string name="ppe_41795d1eb060">"診斷記錄"</string>
     <string name="ppe_3af2279f9e30">"診斷"</string>
-    <string name="ppe_f4f4473df8cb">"已停用"</string>
     <string name="ppe_608c392c11b0">"完成。新副本不佔用儲存空間。"</string>
     <string name="ppe_a8ab41ada532">"完成。新副本不佔用儲存空間。"</string>
     <string name="ppe_bf4ac6fc34e2">"下載檢查失敗。未刪除任何內容。"</string>
@@ -408,4 +406,5 @@
     <string name="ppe_d7527a606ee0">"重新開啟 Pixel Photos Evolved"</string>
     <string name="ppe_d3221f2f2abb">"保持關閉"</string>
     <string name="ppe_e1de1e79dc99">"相簿將重新啟動以套用變更。"</string>
+    <string name="ppe_a749a895b0c4">" 不相容"</string>
 </resources>
