@@ -1,0 +1,19 @@
+{
+ "version": "1.1.7",
+ "versionCode": 43,
+ "photos": "8.2.1.1030128190",
+ "storeRoot": "c8cd0b1e394b70fa6a0ee9d7a3aa49c19a2c5153ad7fea4610407786e7e7c52f",
+ "sha256": {
+  "module/pixel_photos_module.xax": "faf87668217e60c066f523873bfc88c488e2a5a62e88be90e7a373fa9b80d790",
+  "module/pixel_photos_module-unsigned.apk": "76042dd293633f659933d068a689a62bbea6bd2a341755b4b38c2a90329d10a5",
+  "module/pixel_photos_module-signed.apk": "5ac8c29398cb12eece2c40f37999068a83d7c762b36d6b21ad924e0b0d7a8f1a"
+ },
+ "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
+ "device": "Pixel 8 Pro (development) and Pixel 11 Pro (release validation), Photos 8.2.1, Vector 2.2 / libxposed API 102",
+ "notes": "1.1.7: init hook on Photos' own Application class, backup hook callers deoptimized, no hard-coded Video Boost model, diagnostics status is compatibility only; issue #8: backup probe without device checks, album factory with 3 or 4 parameters; the first v1.1.7 tag was withdrawn for issue #8",
+ "evidence": {
+  "EXECUTED": "2026-12-06. Pixel 11 Pro with v1.1.6: Device Unknown and every feature Unavailable; Photos odex compiled before Vector (12:48 vs 13:11), Vector dex2oat wrapper fails (SELinux denies its memfd, dex2oat exit 1); oatdump of the odex shows the backup.snapshot constructor inlined into its #snap caller. Pixel 11 Pro with 1.1.7-dev: start-up log equal to the Pixel 8 Pro's (symbols cache 182 of 182, Video Boost router installed, backup hooks installed, 11 hook callers deoptimized, backup probe passed, policy self-tests passed); Compatibility & diagnostics shows Device Pixel 11 Pro and every feature Compatible (Storage Saver switched off shows Compatible). Pixel 8 Pro with 1.1.7-dev: same start-up log; diagnostics Device Pixel 8 Pro, features Compatible (checked with the init-hook build). Evidence above is from the 1.1.7-dev build (same generators; only the version name differs). Issue #8 build (2026-12-06), Pixel 8 Pro: changed rules signature forced one DexKit scan, 182 of 182 symbols, Members 92 of 92, backup probe passed; Library Manager selection shows Add to album (album members resolved through the parameter-prefix lookup). Pixel 11 Pro with the issue #8 build: one DexKit scan, 182 of 182 symbols, Members 92 of 92, backup probe passed, every feature Compatible, Add to album shown. Evidence above is from 1.1.7-dev builds (same generators; only the version name differs).",
+  "MEASURED": "hook-target audit on Photos 8.2.1 (dex code units; ART inline limit 32): router targets 35-1276, boost state 223, backup generation 9 (interface call only), backup snapshot constructor 10 (inlined in one caller)",
+  "NOT RUN": "a real Video Boost upload on the Pixel 11 Pro; a backup snapshot observed through the deoptimized caller; the CI release-key build on the Pixel 11 Pro; the Pixel 8 Pro diagnostics page with the final build (log only, phone locked); the 3-parameter AddToCollectionParams factory (Photos 8.2.1 build 52721946; both test phones run 52721964); the backup probe on a non-Pixel phone; an actual Add to album with this build"
+ }
+}
