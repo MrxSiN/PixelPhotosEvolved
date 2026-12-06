@@ -5,7 +5,6 @@
     <string name="ppe_fd6a6bb45fb1">" Compatible"</string>
     <string name="ppe_30afd010f982">" Google decides the final storage use"</string>
     <string name="ppe_a26c1e11db4f">" Needs a connection and space for one video"</string>
-    <string name="ppe_0390e29c622d">" Unavailable"</string>
     <string name="ppe_3bbfd9e67900">" Video Boost tags and links are lost"</string>
     <string name="ppe_c8782881d860">" checked"</string>
     <string name="ppe_d4baec04ac30">" done"</string>
@@ -55,7 +54,6 @@
     <string name="ppe_a5a74a6df092">"Device"</string>
     <string name="ppe_41795d1eb060">"Diagnostic logging"</string>
     <string name="ppe_3af2279f9e30">"Diagnostics"</string>
-    <string name="ppe_f4f4473df8cb">"Disabled"</string>
     <string name="ppe_608c392c11b0">"Done. New copies use no storage."</string>
     <string name="ppe_a8ab41ada532">"Done. The new copy uses no storage."</string>
     <string name="ppe_bf4ac6fc34e2">"Download check failed. Nothing was deleted."</string>
@@ -407,4 +405,5 @@
     <string name="ppe_d7527a606ee0">"Turn Pixel Photos Evolved back on"</string>
     <string name="ppe_d3221f2f2abb">"Keep off"</string>
     <string name="ppe_e1de1e79dc99">"Google Photos restarts to apply it."</string>
+    <string name="ppe_a749a895b0c4">" Not compatible"</string>
 </resources>

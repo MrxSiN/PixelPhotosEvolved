@@ -1,3 +1,24 @@
+## 1.1.7
+
+Works with Google Photos 8.2.1.1030128190.
+
+### Fixes
+- **Every feature showed "Unavailable" on some phones, and Device showed "Unknown".** PPE started its features from a
+  hook on Android's empty base `Application.onCreate`. When Google Photos was compiled before Vector was installed (or
+  Vector's dex2oat wrapper failed), Android inlined that empty call and the hook never ran, so nothing started, although
+  the PPE entries in the account menu still appeared. PPE now hooks the `onCreate` of Photos' own Application class
+  (read from Photos' manifest at runtime), which Android cannot inline. If that class cannot be found, PPE logs it and
+  uses the old hook.
+- **Backup hooks could be skipped for the same reason.** On such a phone Android had also folded the small Photos method
+  that PPE hooks to mark a backup snapshot into its caller. After installing the backup hooks, PPE now has Vector run the
+  few Photos methods those hooks act on uncompiled, so the hooks always run.
+- **Video Boost uploads only worked on the Pixel 8 Pro.** A leftover check compared the phone's model with "Pixel 8 Pro",
+  so the Video Boost upload router never started on any other phone. The check is gone; PPE still routes only uploads
+  that carry Photos' own Video Boost marker.
+- **Compatibility & diagnostics said "Disabled" for features that work.** The page checks whether each feature can work
+  with your phone and Photos version, so a feature you turned off now still shows **✓ Compatible**. Features that cannot
+  work show **✗ Not compatible** (was "Unavailable"), matching the line under the feature's name.
+
 ## 1.1.6
 
 Works with Google Photos 8.2.1.1030128190.

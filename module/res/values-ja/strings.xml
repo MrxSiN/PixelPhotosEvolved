@@ -6,7 +6,6 @@
     <string name="ppe_fd6a6bb45fb1">" 互換性あり"</string>
     <string name="ppe_30afd010f982">" 最終的な容量の使用量は Google が決定します"</string>
     <string name="ppe_a26c1e11db4f">" 接続と動画 1 本分の空き容量が必要です"</string>
-    <string name="ppe_0390e29c622d">" 利用不可"</string>
     <string name="ppe_3bbfd9e67900">" Video Boost のタグとリンクは失われます"</string>
     <string name="ppe_c8782881d860">" 件確認済み"</string>
     <string name="ppe_d4baec04ac30">" 件"</string>
@@ -56,7 +55,6 @@
     <string name="ppe_a5a74a6df092">"デバイス"</string>
     <string name="ppe_41795d1eb060">"診断ログ"</string>
     <string name="ppe_3af2279f9e30">"診断"</string>
-    <string name="ppe_f4f4473df8cb">"無効"</string>
     <string name="ppe_608c392c11b0">"完了しました。新しいコピーは容量を使用しません。"</string>
     <string name="ppe_a8ab41ada532">"完了しました。新しいコピーは容量を使用しません。"</string>
     <string name="ppe_bf4ac6fc34e2">"ダウンロードの確認に失敗しました。何も削除していません。"</string>
@@ -408,4 +406,5 @@
     <string name="ppe_d7527a606ee0">"Pixel Photos Evolved をオンに戻す"</string>
     <string name="ppe_d3221f2f2abb">"オフのままにする"</string>
     <string name="ppe_e1de1e79dc99">"適用するためにフォトが再起動します。"</string>
+    <string name="ppe_a749a895b0c4">" 互換性なし"</string>
 </resources>

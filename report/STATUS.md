@@ -1,4 +1,15 @@
-# Status — 1.1.6 / 42
+# Status — 1.1.7 / 43
+
+**1.1.7** (versionCode 43; [build-1.1.7.json](build-1.1.7.json)) fixes phones where every feature showed Unavailable
+(start-up hook now on Photos' own Application class; backup hook callers deoptimized), lets Video Boost uploads route on
+any phone with a captured native profile, and makes Compatibility & diagnostics show compatibility only. Same toolchain
+pins as 1.1.6.
+
+- **Pixel 11 Pro.** EXECUTED (1.1.7-dev, debug-signed): Device Pixel 11 Pro, every feature Compatible, start-up log equal
+  to the Pixel 8 Pro's (symbols 182 of 182, 11 hook callers deoptimized, backup probe passed). NOT RUN: a real Video
+  Boost upload on the Pixel 11 Pro.
+
+## 1.1.6 / 42
 
 **1.1.6** (versionCode 42; [build-1.1.6.json](build-1.1.6.json)) adds support for Google
 Photos 8.2.1.1030128190, fixes the Video Boost upload crash on 8.2 ([VIDEO_BOOST.md](../docs/VIDEO_BOOST.md)) and adds
