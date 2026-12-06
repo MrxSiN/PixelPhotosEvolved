@@ -15,7 +15,7 @@ Google Photos → your profile picture → **Pixel Photos Evolved**.
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.1.0-3DDC84?style=for-the-badge)](#compatibility)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.2.1-3DDC84?style=for-the-badge)](#compatibility)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#build)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,10 +26,10 @@ Google Photos → your profile picture → **Pixel Photos Evolved**.
 ---
 
 > [!NOTE]
-> **Tested with Google Photos 8.1.0.1020990585 on Android 17 (API 37),
-> Pixel 8 Pro, Vector 2.2 / libxposed API 102.** PPE finds every Photos class it hooks with
+> **Tested with Google Photos 8.2.1.1030128190 on Android 17 (API 37),
+> Pixel 8 Pro / Pixel 11 Pro, Vector 2.2 / libxposed API 102.** PPE finds every Photos class it hooks with
 > DexKit, so most Photos updates need no new module build. If a class can't be found, Photos
-> keeps its own behaviour and **Compatibility &amp; diagnostics** shows what is unavailable.
+> keeps its own behaviour and **Compatibility &amp; diagnostics** shows which features are not compatible.
 > See the [DexKit report](report/dexkit-1.4.1.md).
 
 > [!IMPORTANT]
@@ -93,7 +93,7 @@ Videos processed with Video Boost count toward your Google Account storage, even
 unlimited backup option is on. See [Video Boost](docs/VIDEO_BOOST.md) for how an upload is
 recognised and routed.
 
-The current release is **1.1.3** (versionCode 39). The [Reclaim page](docs/VIDEO_BOOST_RECLAIM.md)
+The current release is **1.1.7** (versionCode 43). The [Reclaim page](docs/VIDEO_BOOST_RECLAIM.md)
 asks for confirmation, then works one video at a time: download → check → delete the cloud copy
 → clear it from Trash → upload again → check storage. A progress card shows the current video and
 step, and a history list keeps past results. A safe copy stays on the phone until each video is
@@ -125,19 +125,21 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
 
 | Android | Google Photos | Device | Status |
 |---|---|---|---|
+| 17 (API 37) | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: every class and member found by DexKit; backup, Video Boost router and Library Manager checked on both phones |
 | 17 (API 37) | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: every class and member found by DexKit; Library Manager (snapshot, albums, Recover storage on one item) checked on the device |
 | 17 (API 37) | 8.0.0.1011730683 | Pixel 8 Pro | 1.1.3: every class and member found by DexKit; backup, Video Boost router and Library Tools checked on the device |
 | 17 (API 37) | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0: all classes found by DexKit, backup probe passes, Reclaim verified on a test video (1.3.2) |
 | 17 QPR1 (CP3A.261005.005) | 7.97.0.1000520730 | Pixel 8 Pro | DexKit rules validated against this build's DEX; last tested on the device with 1.2.2-dev |
 
-- **Gate.** At start the module checks Android API 37, ARM64, and that DexKit resolved every class
-  it needs. Otherwise it installs nothing that changes behaviour.
+- **Gate.** At start the module checks Android API 37 and ARM64. Each feature then checks only the DexKit symbols
+  it uses, so a missing symbol turns off that feature alone and Photos keeps its own behaviour there.
 - **Per-feature hooks.** Backup and Video Boost hooks are found and checked separately. If one is
   missing, its row in diagnostics says *Not compatible with Google Photos …* and the other keeps
   working.
 - **Compatibility &amp; diagnostics** shows the module version, Android, device, Google Photos
-  version, libxposed API and framework, and each feature as compatible, disabled or unavailable.
-  **Diagnostic logging** adds detail to `adb logcat -s PixelPhotosEvolved`. Logs stay in English.
+  version, libxposed API and framework, and each feature as ✓ Compatible or ✗ Not compatible with this
+  phone and Photos version (a feature you switched off still shows Compatible). **Diagnostic logging**
+  adds detail to `adb logcat -s PixelPhotosEvolved`. Logs stay in English.
 
 <table>
 <tr>
@@ -153,7 +155,7 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
 - Android 17 (API 37), ARM64. The APK installs from Android 13, but the hooks only switch on for
   Android 17
 - An Xposed framework with **libxposed API 102** (tested with Vector 2.2)
-- Google Photos 8.0.0.1011730683 (tested); other builds work when the DexKit rules resolve every required class (Compatibility &amp; diagnostics shows the result)
+- Google Photos 8.2.1.1030128190 (tested); other builds work when the DexKit rules resolve every required class (Compatibility &amp; diagnostics shows the result)
 
 ## Install
 

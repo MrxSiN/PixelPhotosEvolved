@@ -457,6 +457,15 @@ confirms; nothing runs on its own.
   pull to refresh and search bar checked on screen afterwards.
 - Not changed: the remaining reflection itself (blocked on float support in XAX).
 
+## Add to album on Photos 8.2.1 build 52721946 (1.1.7)
+- One 8.2.1 build (versionCode 52721946) has Photos' add-to-album parameters factory without its last, always-false
+  boolean argument, so the album rules missed 9 symbols there and Add to album was hidden
+  ([#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)). A DexKit shape token written `~T` may now be missing at
+  the end of a member's signature; the album rules use it, Add to album finds the factory by name and parameter prefix
+  and calls it with as many arguments as it takes.
+- EXECUTED on a Pixel 8 Pro and a Pixel 11 Pro (build 52721964, 4 arguments): 182 of 182 symbols, Add to album shown
+  in the selection sheet. NOT RUN: the 3-argument build itself (reporter asked to test) and an actual add with 1.1.7.
+
 ## Not built
 - Creating albums and permanent deletion: no verified write path. (Add to album, Trash and Recover storage are
   built; see above. Remove from album was built and verified, then removed with Organize albums.)

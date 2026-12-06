@@ -53,12 +53,23 @@ If Photos cannot open, disable the module in Vector and restart Photos. Do not
 clear Photos data as a troubleshooting step.
 
 If the account-menu entries are there but **Compatibility & diagnostics** shows
-Device "Unknown" and every feature "Unavailable" on a supported Photos build, the
-start-up hook did not run. Before 1.1.7 this happened when Photos was compiled
+Device "Unknown" and every feature "Unavailable" ("✗ Not compatible" since 1.1.7) on a
+supported Photos build, the start-up hook did not run. Before 1.1.7 this happened when Photos was compiled
 before Vector was installed; 1.1.7 hooks Photos' own Application class instead.
 If `cmd package compile` fails for Photos with `dex2oat returned code 1` and an
 SELinux denial for Vector's dex2oat hook in logcat, the framework's dex2oat
 wrapper is broken on that device: report it to the framework, not to PPE.
+
+Up to 1.1.6, **Unlimited Original Quality** showed "Not compatible" on phones that
+are not a Pixel 8 or newer, even though backup worked: the self-check required
+the Pixel 2023 feature flag. 1.1.7 checks only what the module changes. The
+diagnostics page now shows each feature as ✓ Compatible or ✗ Not compatible
+with the phone and Photos version; a feature you turned off still shows
+Compatible.
+
+After an update that changes the DexKit rules, the first start of Photos scans
+again (about 1 to 4 seconds, logged as `Symbols: DexKit scan`); later starts use
+the saved table (`Symbols: cache`).
 
 For ADB checks, select the intended device explicitly when USB and wireless
 connections coexist. Filter by the current Photos PID and PixelPhotosEvolved tag;
