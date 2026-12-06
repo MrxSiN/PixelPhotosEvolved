@@ -44,8 +44,8 @@ processing flags; Google Photos owns the upload protocol and cloud workflow.
 
 ## Eligibility and scope
 
-Routing requires the supported Photos/API/ABI gate, captured physical Pixel 8 Pro
-profile, master and detection controls, Photos' native **BLANFORD** job hint,
+Routing requires the supported Photos/API/ABI gate, a captured native device
+profile (any model since 1.1.7; 1.1.6 and earlier required a Pixel 8 Pro), master and detection controls, Photos' native **BLANFORD** job hint,
 a trusted `content://media` asset, strict **VB-02.MAIN** filename grammar,
 nonempty video/mp4 metadata and actual compiled ARM64 BF decision 2.
 Filename candidates alone never authorize native identity.

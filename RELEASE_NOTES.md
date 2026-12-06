@@ -1,4 +1,6 @@
-## 1.1.7 (unreleased)
+## 1.1.7
+
+Works with Google Photos 8.2.1.1030128190.
 
 ### Fixes
 - **Every feature showed "Unavailable" on some phones, and Device showed "Unknown".** PPE started its features from a
