@@ -1,0 +1,20 @@
+{
+ "version": "1.1.6",
+ "versionCode": 42,
+ "photos": "8.2.1.1030128190",
+ "storeRoot": "d8609af749025305e50580908de763b557afe88e37b040ed50ef4417b57fc4a5",
+ "sha256": {
+  "module/pixel_photos_module.xax": "226ca49937bfa036b8d72d09536097c3817b487ac0a04da5936bb428a82d0321",
+  "module/pixel_photos_module-unsigned.apk": "835a24aad3a4d84bc41ac8bdc603f83302e4c5686937600704b4c592d61364d2",
+  "module/pixel_photos_module-signed.apk": "61e2b908c5147abfc0595fb44c41d779ca7e69e99cb0b2c1527f436bc972b9a0"
+ },
+ "signing": "public XAX fixture key (development build); CI re-signs with the release key on the v1.1.6 tag",
+ "device": "Pixel 8 Pro, Photos 8.2.1, libxposed via Vector",
+ "notes": "report/STATUS.md (1.1.6: Video Boost upload fix, Safe Mode, DexKit discovery, startup, Backup notice)",
+ "evidence": {
+  "EXECUTED": "2026-12-06 on the device (Photos 8.2.1): Video Boost upload retry with no crash; Safe Mode sheet, buttons and 9 languages; every startup hook; account menu and diagnostics (all Compatible); Library Manager filter and duplicates; Reclaim page and scan; fresh DexKit scan 182 of 182 keys; per-feature gate test (one backup key removed: only the backup hooks turned off); Backup notice tap without a crash; notice hidden while the Video Boost router is installed; symbol table restored by a forced rescan",
+  "MEASURED": "module startup on the main thread 21.4-40.0 ms before, 6.6-7.8 ms after (upload agent built on first upload, byte-identical string); fresh DexKit scan 1.1-5.5 s (too noisy for an A/B difference); cached table 0-3 ms",
+  "NOT RUN": "a real Reclaim run; a new Video Boost recording upload end to end; a DexKit scan that throws; a feature-caused Safe Mode crash",
+  "NOTE": "built with XAX b9108b7 (release 0052) and BBC b1c7e0f; the 0052 build takes 636 s against 92 s on 0050 with byte-identical output (MrxSiN/XAX#339)"
+ }
+}

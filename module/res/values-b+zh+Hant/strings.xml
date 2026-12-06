@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"上次更新"</string>
     <string name="ppe_6da13addb000">"來源"</string>
     <string name="ppe_43690e1c957e">"已排除：Google 相簿只有這個項目的編輯版或壓縮版，沒有原始檔案。未刪除任何內容。"</string>
+    <string name="ppe_a67afb19807e">"安全模式已開啟"</string>
+    <string name="ppe_7d92b19539a6">"Google 相簿在一分鐘內當機 {n} 次，因此 Pixel Photos Evolved 已自動關閉。相簿現在不使用它執行。"</string>
+    <string name="ppe_ec86bb88ff82">"可能原因"</string>
+    <string name="ppe_5c0030ad48d2">"{m} 次當機中的 {n} 次"</string>
+    <string name="ppe_ff990fde0fc2">"當機堆疊中有它的程式碼。"</string>
+    <string name="ppe_f9efd97146fe">"它在當機前 {t} 執行了動作。"</string>
+    <string name="ppe_2ebd847947db">"當機前 Pixel Photos Evolved 沒有活動，可能是 Google 相簿本身的問題。"</string>
+    <string name="ppe_caa17ab2c5ad">"Pixel Photos Evolved 程式碼"</string>
+    <string name="ppe_e9ac5f484963">"當機詳細資料"</string>
+    <string name="ppe_7f2f6a15cf8d">"錯誤"</string>
+    <string name="ppe_7863f7503e53">"執行緒"</string>
+    <string name="ppe_08d5a76a136b">"Google 相簿"</string>
+    <string name="ppe_1b0b737701a5">"顯示堆疊追蹤"</string>
+    <string name="ppe_e07ca456b027">"隱藏堆疊追蹤"</string>
+    <string name="ppe_4ed2589d4684">"複製報告"</string>
+    <string name="ppe_f3c18808d0da">"在 GitHub 上回報"</string>
+    <string name="ppe_db65e13d4235">"報告已複製"</string>
+    <string name="ppe_cd64a07ec67e">"開啟，但不含{feature}"</string>
+    <string name="ppe_31d052561df2">"全部重新開啟"</string>
+    <string name="ppe_d7527a606ee0">"重新開啟 Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"保持關閉"</string>
+    <string name="ppe_e1de1e79dc99">"相簿將重新啟動以套用變更。"</string>
 </resources>

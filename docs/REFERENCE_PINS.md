@@ -3,11 +3,11 @@
 | Component | Exact pin | Use |
 |---|---|---|
 | Google Photos Toolkit research | `6db9ab355e4797327e4078cf87a2b6994d36cf73` | Web enumeration/metadata identity and quota concepts inspected for Reclaim; no code or browser authentication copied; Android cache access independently verified |
-| Current XAX module SDK | `054262b0af4b40d45b61feafa07612cf87708e7d` | 1.2.2 compile and canonical roundtrip; `module_sdk` file hashes |
+| Current XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 module compile; `module_sdk` file hashes in [toolchain.lock.json](../toolchain.lock.json); output byte-identical to 0050 (`9cddcd7`) |
 | Historical XAX construction SDK | `0876b591f39908e98aa31f746ae2e26bb88c837e` | Initial construction only; the policy is now built by current BBC |
 | DexKit 2.3.0 | tag `2.3.0`, `c9cd12a14b75409bebd2f73e4dfc5ff575df3eb8` | Published AAR/JNI plus D8 dependency DEX; exact artifact hashes in lock |
-| BBC checkout | `53783953fd87cbc9308b108d187b7f3fcfedc06d` | Updated 2026-10-29; format-2 frontend not substituted for frozen policy |
-| XAX-MCP checkout | `27ffb9491bfe69000b3ce9744b2b689a4d594a3e` | Already current; immutable embedded XAX af376e8 pin unchanged; not used for this Android edit |
+| BBC checkout | `b1c7e0fc118317fc003190b2d8cad5f585519d3b` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`c8c6a89`) |
+| XAX-MCP checkout | `58f7adf8e58c1ae11114f5d217a101ca65c4f6e9` | Checked 2026-12-06; not used by this build |
 | BBC | `compiler/compiler.bf`, SHA-256 `89e87c42d870e879c4dbbf2ec578da2823351566d3e7d25801f29b5804446b2a` | Reproducible bounded BF → BFX frontend; historical producer pin; current Git checkout recorded separately |
 | XAX BFX importer | entry `cbbd3d0c7dcc26908b6b967d8792b2dbc7c4cda8d3180276588ae04a8e1c50b5` | Historical BFX → canonical decision import |
 | Vector | v2.2 / 3080, `88f8e1faa8b4e7ce20aefabe9c295cd746ea038e` | Actual device runtime, API 102 |
@@ -46,7 +46,7 @@ Pixel 8 Pro / Android 17 API 37, build
 Photos 7.97.0.1000520730 / 52549361 for retained backend evidence;
 Photos 7.98.0.1007591100 / 52591217 for 1.2.2 UI/DexKit checks. Vector v2.2 / 3080.
 The build is observed; a specific QPR designation was not independently checked.
-Windows host: Python 3.13, JDK 17, SDK at `C:/Android/Sdk`.
+Windows host: Python 3.13, JDK 17, Android SDK from `ANDROID_HOME`.
 ADB is resolved from PATH. No conventional-language source or SDK copy is kept
 inside this project.
 

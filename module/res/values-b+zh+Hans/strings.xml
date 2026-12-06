@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"上次更新"</string>
     <string name="ppe_6da13addb000">"来源"</string>
     <string name="ppe_43690e1c957e">"已排除：Google 相册只有此项的编辑版或压缩版，没有原件。未删除任何内容。"</string>
+    <string name="ppe_a67afb19807e">"安全模式已开启"</string>
+    <string name="ppe_7d92b19539a6">"Google 相册在一分钟内崩溃了 {n} 次，因此 Pixel Photos Evolved 已自行关闭。相册现在在没有它的情况下运行。"</string>
+    <string name="ppe_ec86bb88ff82">"可能原因"</string>
+    <string name="ppe_5c0030ad48d2">"{m} 次崩溃中的 {n} 次"</string>
+    <string name="ppe_ff990fde0fc2">"崩溃堆栈中有它的代码。"</string>
+    <string name="ppe_f9efd97146fe">"它在崩溃前 {t} 执行了操作。"</string>
+    <string name="ppe_2ebd847947db">"崩溃前 Pixel Photos Evolved 没有活动，可能是 Google 相册本身的问题。"</string>
+    <string name="ppe_caa17ab2c5ad">"Pixel Photos Evolved 代码"</string>
+    <string name="ppe_e9ac5f484963">"崩溃详情"</string>
+    <string name="ppe_7f2f6a15cf8d">"错误"</string>
+    <string name="ppe_7863f7503e53">"线程"</string>
+    <string name="ppe_08d5a76a136b">"Google 相册"</string>
+    <string name="ppe_1b0b737701a5">"显示堆栈跟踪"</string>
+    <string name="ppe_e07ca456b027">"隐藏堆栈跟踪"</string>
+    <string name="ppe_4ed2589d4684">"复制报告"</string>
+    <string name="ppe_f3c18808d0da">"在 GitHub 上报告"</string>
+    <string name="ppe_db65e13d4235">"报告已复制"</string>
+    <string name="ppe_cd64a07ec67e">"开启，但不包括{feature}"</string>
+    <string name="ppe_31d052561df2">"全部重新开启"</string>
+    <string name="ppe_d7527a606ee0">"重新开启 Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"保持关闭"</string>
+    <string name="ppe_e1de1e79dc99">"相册将重新启动以应用更改。"</string>
 </resources>

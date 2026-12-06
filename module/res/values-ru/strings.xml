@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"Обновлено"</string>
     <string name="ppe_6da13addb000">"Источник"</string>
     <string name="ppe_43690e1c957e">"Исключено: в Google Фото есть только изменённая или сжатая версия этого объекта, а не оригинал. Ничего не удалено."</string>
+    <string name="ppe_a67afb19807e">"Безопасный режим включён"</string>
+    <string name="ppe_7d92b19539a6">"Google Фото аварийно завершилось {n} раза за минуту, поэтому Pixel Photos Evolved отключился. Фото теперь работает без него."</string>
+    <string name="ppe_ec86bb88ff82">"Вероятная причина"</string>
+    <string name="ppe_5c0030ad48d2">"{n} из {m} сбоев"</string>
+    <string name="ppe_ff990fde0fc2">"Его код есть в стеке сбоя."</string>
+    <string name="ppe_f9efd97146fe">"Сработал за {t} до сбоя."</string>
+    <string name="ppe_2ebd847947db">"Перед сбоем Pixel Photos Evolved ничего не делал. Возможно, ошибка в самом Google Фото."</string>
+    <string name="ppe_caa17ab2c5ad">"Код Pixel Photos Evolved"</string>
+    <string name="ppe_e9ac5f484963">"Сведения о сбое"</string>
+    <string name="ppe_7f2f6a15cf8d">"Ошибка"</string>
+    <string name="ppe_7863f7503e53">"Поток"</string>
+    <string name="ppe_08d5a76a136b">"Google Фото"</string>
+    <string name="ppe_1b0b737701a5">"Показать трассировку стека"</string>
+    <string name="ppe_e07ca456b027">"Скрыть трассировку стека"</string>
+    <string name="ppe_4ed2589d4684">"Копировать отчёт"</string>
+    <string name="ppe_f3c18808d0da">"Сообщить на GitHub"</string>
+    <string name="ppe_db65e13d4235">"Отчёт скопирован"</string>
+    <string name="ppe_cd64a07ec67e">"Включить без «{feature}»"</string>
+    <string name="ppe_31d052561df2">"Включить всё снова"</string>
+    <string name="ppe_d7527a606ee0">"Снова включить Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"Оставить выключенным"</string>
+    <string name="ppe_e1de1e79dc99">"Фото перезапустится, чтобы применить изменения."</string>
 </resources>

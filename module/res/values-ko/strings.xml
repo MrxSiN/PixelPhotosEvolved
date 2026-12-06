@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"마지막 업데이트"</string>
     <string name="ppe_6da13addb000">"출처"</string>
     <string name="ppe_43690e1c957e">"제외됨: Google 포토에 이 항목의 원본이 없고 편집본 또는 압축본만 있습니다. 삭제된 항목은 없습니다."</string>
+    <string name="ppe_a67afb19807e">"안전 모드 사용 중"</string>
+    <string name="ppe_7d92b19539a6">"Google 포토가 1분 안에 {n}번 비정상 종료되어 Pixel Photos Evolved가 스스로 꺼졌습니다. 이제 포토는 이 모듈 없이 실행됩니다."</string>
+    <string name="ppe_ec86bb88ff82">"예상 원인"</string>
+    <string name="ppe_5c0030ad48d2">"{m}회 중 {n}회"</string>
+    <string name="ppe_ff990fde0fc2">"비정상 종료 스택에 이 기능의 코드가 있습니다."</string>
+    <string name="ppe_f9efd97146fe">"비정상 종료 {t} 전에 작동했습니다."</string>
+    <string name="ppe_2ebd847947db">"비정상 종료 직전에 Pixel Photos Evolved 활동이 없었습니다. Google 포토 자체 문제일 수 있습니다."</string>
+    <string name="ppe_caa17ab2c5ad">"Pixel Photos Evolved 코드"</string>
+    <string name="ppe_e9ac5f484963">"비정상 종료 세부정보"</string>
+    <string name="ppe_7f2f6a15cf8d">"오류"</string>
+    <string name="ppe_7863f7503e53">"스레드"</string>
+    <string name="ppe_08d5a76a136b">"Google 포토"</string>
+    <string name="ppe_1b0b737701a5">"스택 추적 표시"</string>
+    <string name="ppe_e07ca456b027">"스택 추적 숨기기"</string>
+    <string name="ppe_4ed2589d4684">"보고서 복사"</string>
+    <string name="ppe_f3c18808d0da">"GitHub에 신고"</string>
+    <string name="ppe_db65e13d4235">"보고서를 복사했습니다"</string>
+    <string name="ppe_cd64a07ec67e">"{feature} 없이 사용"</string>
+    <string name="ppe_31d052561df2">"모두 다시 사용"</string>
+    <string name="ppe_d7527a606ee0">"Pixel Photos Evolved 다시 사용"</string>
+    <string name="ppe_d3221f2f2abb">"계속 사용 중지"</string>
+    <string name="ppe_e1de1e79dc99">"적용하려면 포토가 다시 시작됩니다."</string>
 </resources>

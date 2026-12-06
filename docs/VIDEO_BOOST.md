@@ -1,5 +1,17 @@
 # Video Boost behavior
 
+## 1.1.6 (Photos 8.2)
+
+PPE gives a verified Video Boost job its own batch media-item queue: a new instance of Photos' creator class that then
+takes the original queue's items. Photos 8.2 added a reference field to that class that only the queue's owner sets
+after construction, and the finalization task checks it with `Preconditions.checkState`. The private queue had it null,
+so every Video Boost finalization threw `IllegalStateException` on the media-item RPC thread and Photos crashed on each
+upload retry. Now every instance reference field that the constructor leaves null is copied from the original queue
+(no member names are used; on 7.99 to 8.1 there is no such field and nothing is copied). The log line
+`Video Boost upload: private queue took the original's wiring; fields copied N` shows when it happens. EXECUTED on a
+Pixel 8 Pro with Photos 8.2.1.1030128190: the pending Video Boost upload retried, logged `fields copied 1`, reached the
+native identity step and Photos did not crash.
+
 ## 1.1.1
 
 Only the raw **VB-02.MAIN** upload of a Video Boost recording is sent with the phone's own
@@ -48,8 +60,10 @@ the last recognized process state, not a per-file job/completion tracker.
 
 All six signatures, return types and instance modifiers are checked before
 activation. Hooks use stable IDs and PROTECTIVE mode. Before startup spoofing,
-the module captures actual model/manufacturer and a host-generated Cronet user
-agent. It then installs the normal Pixel XL baseline.
+the module captures actual model, manufacturer and build ID. It then installs the
+normal Pixel XL baseline. The host-generated Cronet user agent is built on the first
+upload (not at startup) with the actual model and build ID, byte-identical to the one
+built before the baseline was installed (checked 2026-12-06).
 
 | Boundary | Scoped behavior |
 |---|---|

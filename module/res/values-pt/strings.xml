@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"Última atualização"</string>
     <string name="ppe_6da13addb000">"Origem"</string>
     <string name="ppe_43690e1c957e">"Excluído: o Google Fotos só tem uma versão editada ou compactada deste item, não o original. Nada foi excluído."</string>
+    <string name="ppe_a67afb19807e">"O modo de segurança está ativado"</string>
+    <string name="ppe_7d92b19539a6">"O Google Fotos falhou {n} vezes em um minuto, então o Pixel Photos Evolved se desativou. O Fotos agora funciona sem ele."</string>
+    <string name="ppe_ec86bb88ff82">"Causa provável"</string>
+    <string name="ppe_5c0030ad48d2">"{n} de {m} falhas"</string>
+    <string name="ppe_ff990fde0fc2">"O código dele está na pilha da falha."</string>
+    <string name="ppe_f9efd97146fe">"Agiu {t} antes da falha."</string>
+    <string name="ppe_2ebd847947db">"O Pixel Photos Evolved não fez nada logo antes da falha. O problema pode ser do próprio Google Fotos."</string>
+    <string name="ppe_caa17ab2c5ad">"Código do Pixel Photos Evolved"</string>
+    <string name="ppe_e9ac5f484963">"Detalhes da falha"</string>
+    <string name="ppe_7f2f6a15cf8d">"Erro"</string>
+    <string name="ppe_7863f7503e53">"Thread"</string>
+    <string name="ppe_08d5a76a136b">"Google Fotos"</string>
+    <string name="ppe_1b0b737701a5">"Mostrar stack trace"</string>
+    <string name="ppe_e07ca456b027">"Ocultar stack trace"</string>
+    <string name="ppe_4ed2589d4684">"Copiar relatório"</string>
+    <string name="ppe_f3c18808d0da">"Relatar no GitHub"</string>
+    <string name="ppe_db65e13d4235">"Relatório copiado"</string>
+    <string name="ppe_cd64a07ec67e">"Ativar sem {feature}"</string>
+    <string name="ppe_31d052561df2">"Reativar tudo"</string>
+    <string name="ppe_d7527a606ee0">"Reativar o Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"Manter desativado"</string>
+    <string name="ppe_e1de1e79dc99">"O Fotos será reiniciado para aplicar."</string>
 </resources>

@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"Pembaruan terakhir"</string>
     <string name="ppe_6da13addb000">"Sumber"</string>
     <string name="ppe_43690e1c957e">"Dikecualikan: Google Foto hanya memiliki versi edit atau terkompresi item ini, bukan aslinya. Tidak ada yang dihapus."</string>
+    <string name="ppe_a67afb19807e">"Mode Aman aktif"</string>
+    <string name="ppe_7d92b19539a6">"Google Foto error {n} kali dalam satu menit, jadi Pixel Photos Evolved menonaktifkan dirinya. Foto kini berjalan tanpanya."</string>
+    <string name="ppe_ec86bb88ff82">"Kemungkinan penyebab"</string>
+    <string name="ppe_5c0030ad48d2">"{n} dari {m} error"</string>
+    <string name="ppe_ff990fde0fc2">"Kodenya ada di stack error."</string>
+    <string name="ppe_f9efd97146fe">"Fitur ini bekerja {t} sebelum error."</string>
+    <string name="ppe_2ebd847947db">"Tidak ada aktivitas Pixel Photos Evolved sesaat sebelum error. Mungkin masalahnya ada di Google Foto sendiri."</string>
+    <string name="ppe_caa17ab2c5ad">"Kode Pixel Photos Evolved"</string>
+    <string name="ppe_e9ac5f484963">"Detail error"</string>
+    <string name="ppe_7f2f6a15cf8d">"Error"</string>
+    <string name="ppe_7863f7503e53">"Thread"</string>
+    <string name="ppe_08d5a76a136b">"Google Foto"</string>
+    <string name="ppe_1b0b737701a5">"Tampilkan stack trace"</string>
+    <string name="ppe_e07ca456b027">"Sembunyikan stack trace"</string>
+    <string name="ppe_4ed2589d4684">"Salin laporan"</string>
+    <string name="ppe_f3c18808d0da">"Laporkan di GitHub"</string>
+    <string name="ppe_db65e13d4235">"Laporan disalin"</string>
+    <string name="ppe_cd64a07ec67e">"Aktifkan tanpa {feature}"</string>
+    <string name="ppe_31d052561df2">"Aktifkan semua lagi"</string>
+    <string name="ppe_d7527a606ee0">"Aktifkan lagi Pixel Photos Evolved"</string>
+    <string name="ppe_d3221f2f2abb">"Biarkan nonaktif"</string>
+    <string name="ppe_e1de1e79dc99">"Foto akan dimulai ulang untuk menerapkannya."</string>
 </resources>

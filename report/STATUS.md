@@ -1,4 +1,46 @@
-# Status — 1.1.5 / 41
+# Status — 1.1.6 / 42
+
+**1.1.6** (versionCode 42; [build-1.1.6.json](build-1.1.6.json)) adds support for Google
+Photos 8.2.1.1030128190, fixes the Video Boost upload crash on 8.2 ([VIDEO_BOOST.md](../docs/VIDEO_BOOST.md)) and adds
+Safe Mode. Built with XAX b9108b7 (release 0052) and BBC b1c7e0f ([toolchain.lock.json](../toolchain.lock.json)).
+
+- **Video Boost upload fix.** EXECUTED on the Pixel 8 Pro: the stuck upload retried, logged `fields copied 1`, reached
+  the native identity step, and no crash followed.
+- **Safe Mode.** A crash handler records each crash (time, the module feature that ran within 10 s, deepest cause,
+  message, thread, stack). 3 crashes within 60 s set a loop flag; on the next start the module turns itself off before
+  its hooks install and shows a sheet on the first resumed activity. EXECUTED with `am crash` ×3: switch-off logged,
+  sheet shown with likely cause "Unknown" (no module activity before an adb crash), Copy report (Photos' "Report
+  copied" toast), stack trace toggle, and "Turn back on" (restarts Photos, module runs). EXECUTED with three crash
+  records written into the settings (Video Boost uploads, 600 ms before each crash): the sheet names "Video Boost
+  uploads", 3 of 3; the stack trace arrow flips; Report on GitHub opens the GitHub app's new-issue form with the title
+  and report filled in (not submitted); Keep off closes the sheet, keeps the module off and clears the records; "Turn
+  on without Video Boost uploads" turns the module on with `detect_video_boost` off and restarts Photos. Text checked
+  on screen in all 9 languages (per-app locale; Photos needs one launch after a locale change before it applies).
+  NOT RUN: a real crash caused by a module feature (the 8.2 Video Boost crash no longer happens).
+- **Hooks on Photos 8.2.1.** EXECUTED on the Pixel 8 Pro (2026-12-06): fresh DexKit scan 182 of 182 entries, members
+  92 of 92, nothing missing; startup hooks installed (Video Boost router, identity, Video Boost state observer, backup
+  offer; backup probe and policy self-tests passed); account-menu section; Compatibility & diagnostics (every feature
+  Compatible); Library Manager (32,409 items, MP4 filter, duplicates 327 groups); Video Boost Storage Reclaim page and
+  scan (75,284 checked, 1 candidate). NOT RUN: a Reclaim run (it replaces cloud copies) and a new Video Boost recording
+  upload (the upload path was EXECUTED earlier the same day).
+- **DexKit discovery.** Per-feature gates: Library Manager / album jobs need the 18 base keys their code reads (was all
+  79), the Video Boost status gate needs none (its observer verifies its own match). A scan that throws leaves the table
+  empty (fail-closed) instead of reusing the previous Photos build's table; 3 failed starts cache that result until Photos
+  or the rule set changes. The cache key carries a hash of every discovery function. X rules share one class-data query
+  per class and kind. Each fresh scan logs per-rule times. EXECUTED: with one backup key removed from the cached table, only the
+  backup offer hooks stayed off (Video Boost router and observer installed), the Backup notice showed and a tap did not
+  crash (issue #5); with the notice now limited to a failed Video Boost router too, the same test showed no notice; a forced rescan restored 182 entries. NOT RUN: a scan that throws (DexKit could not be made to fail on
+  this phone). MEASURED fresh scans 1.1–5.5 s for both the previous and this build on the same phone: no difference shown
+  within that noise. Cached start: the table loads in 0–3 ms.
+- **Startup.** MEASURED with a timing probe (not shipped), cached table, 3–4 cold starts each: the module's main-thread
+  work in `Application.attach` 21.4–40.0 ms before, 6.6–7.8 ms after; the Cronet user-agent build (9–10 ms) now runs on the
+  first Video Boost upload. EXECUTED: the agent built late equals the one built before the identity swap, byte for byte
+  (Pixel 8 Pro model and build ID).
+- **Toolchain.** XAX 0052 (b9108b7): store and unsigned APK byte-identical to the 0050 build; MEASURED `build.py` 636 s
+  against 92 s for 0050 on the same carrier. BBC b1c7e0f: policy outputs byte-identical. XAX 0050: store and unsigned APK byte-identical to the 28ddb81 build. BBC c8c6a89: `libppepolicy.so`
+  and policy store byte-identical; the BFX is re-emitted as format 3 (same body).
+
+## 1.1.5 / 41
 
 **1.1.5** (versionCode 41) fixes Recover storage stopping for good at Step 2/7 ([issue #5](https://github.com/MrxSiN/PixelPhotosEvolved/issues/5)):
 Step 2 downloads the original itself and accepts it only when its SHA-1 equals Photos' dedup key; a failed download skips

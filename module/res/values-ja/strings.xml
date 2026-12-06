@@ -386,4 +386,26 @@
     <string name="ppe_cf1b91677c42">"最終更新"</string>
     <string name="ppe_6da13addb000">"取得元"</string>
     <string name="ppe_43690e1c957e">"除外しました: Google フォトにはこのアイテムの編集版または圧縮版しかなく、元のファイルがありません。何も削除されていません。"</string>
+    <string name="ppe_a67afb19807e">"セーフモードがオンです"</string>
+    <string name="ppe_7d92b19539a6">"Google フォトが 1 分以内に {n} 回クラッシュしたため、Pixel Photos Evolved は自動的にオフになりました。フォトは現在これなしで動作しています。"</string>
+    <string name="ppe_ec86bb88ff82">"考えられる原因"</string>
+    <string name="ppe_5c0030ad48d2">"{m} 回中 {n} 回のクラッシュ"</string>
+    <string name="ppe_ff990fde0fc2">"クラッシュのスタックにこの機能のコードがあります。"</string>
+    <string name="ppe_f9efd97146fe">"クラッシュの {t} 前に動作しました。"</string>
+    <string name="ppe_2ebd847947db">"クラッシュ直前に Pixel Photos Evolved の動作はありませんでした。Google フォト自体の問題かもしれません。"</string>
+    <string name="ppe_caa17ab2c5ad">"Pixel Photos Evolved のコード"</string>
+    <string name="ppe_e9ac5f484963">"クラッシュの詳細"</string>
+    <string name="ppe_7f2f6a15cf8d">"エラー"</string>
+    <string name="ppe_7863f7503e53">"スレッド"</string>
+    <string name="ppe_08d5a76a136b">"Google フォト"</string>
+    <string name="ppe_1b0b737701a5">"スタック トレースを表示"</string>
+    <string name="ppe_e07ca456b027">"スタック トレースを非表示"</string>
+    <string name="ppe_4ed2589d4684">"レポートをコピー"</string>
+    <string name="ppe_f3c18808d0da">"GitHub で報告"</string>
+    <string name="ppe_db65e13d4235">"レポートをコピーしました"</string>
+    <string name="ppe_cd64a07ec67e">"{feature} 以外をオンにする"</string>
+    <string name="ppe_31d052561df2">"すべてオンに戻す"</string>
+    <string name="ppe_d7527a606ee0">"Pixel Photos Evolved をオンに戻す"</string>
+    <string name="ppe_d3221f2f2abb">"オフのままにする"</string>
+    <string name="ppe_e1de1e79dc99">"適用するためにフォトが再起動します。"</string>
 </resources>
