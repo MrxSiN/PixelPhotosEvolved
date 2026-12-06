@@ -1,9 +1,11 @@
 # Status — 1.1.7 / 43
 
-**1.1.7** (versionCode 43; [build-1.1.7.json](build-1.1.7.json)) fixes phones where every feature showed Unavailable
+**1.1.7** (versionCode 43; [build-1.1.7.json](build-1.1.7.json); the first v1.1.7 tag was withdrawn to fix [#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)) fixes phones where every feature showed Unavailable
 (start-up hook now on Photos' own Application class; backup hook callers deoptimized), lets Video Boost uploads route on
 any phone with a captured native profile, and makes Compatibility & diagnostics show compatibility only. Same toolchain
-pins as 1.1.6.
+pins as 1.1.6. Issue #8: the backup probe no longer requires a Pixel 8 or newer, and the album rules accept the 3-parameter
+add-to-album factory of Photos 8.2.1 build 52721946 (Pixel 8 Pro and Pixel 11 Pro: 182 of 182 symbols, probe passed, Add to album resolved; the
+3-parameter build itself NOT RUN).
 
 - **Pixel 11 Pro.** EXECUTED (1.1.7-dev, debug-signed): Device Pixel 11 Pro, every feature Compatible, start-up log equal
   to the Pixel 8 Pro's (symbols 182 of 182, 11 hook callers deoptimized, backup probe passed). NOT RUN: a real Video

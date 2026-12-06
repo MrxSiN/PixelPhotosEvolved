@@ -15,6 +15,15 @@ Works with Google Photos 8.2.1.1030128190.
 - **Video Boost uploads only worked on the Pixel 8 Pro.** A leftover check compared the phone's model with "Pixel 8 Pro",
   so the Video Boost upload router never started on any other phone. The check is gone; PPE still routes only uploads
   that carry Photos' own Video Boost marker.
+- **Unlimited Original Quality showed "Not compatible" on non-Pixel phones and Pixels older than the Pixel 8**
+  ([#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)). The backup self-check also required the Pixel 2023 feature
+  flag and a native Pixel generation other than the Pixel XL's, which only a Pixel 8 or newer has. Backup itself worked;
+  only the check failed. The check now looks only at what PPE changes: the backup offer, the reported model and the
+  Pixel XL feature.
+- **Add to album was missing on some Photos 8.2.1 builds** ([#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)).
+  One 8.2.1 build (versionCode 52721946) dropped a constant argument from Photos' add-to-album parameters, so 9 album
+  symbols were not found. PPE now matches the method with or without that last argument and calls it with the arguments
+  it takes. The symbol table is rebuilt once after updating.
 - **Compatibility & diagnostics said "Disabled" for features that work.** The page checks whether each feature can work
   with your phone and Photos version, so a feature you turned off now still shows **✓ Compatible**. Features that cannot
   work show **✗ Not compatible** (was "Unavailable"), matching the line under the feature's name.
