@@ -1,4 +1,13 @@
-# Status — 1.1.7 / 43
+# Status — 1.1.8-dev / 45
+
+**1.1.8-dev** (versionCode 45; [build-1.1.8-dev.json](build-1.1.8-dev.json)): Library Manager search matches album names
+on Photos 8.3 (names are in `collections.title_text`; `title` is now empty), and Add to album lists the user's shared albums.
+Same toolchain pins as 1.1.7.
+
+- **Pixel 8 Pro.** EXECUTED: search "Genting" 108 items, "Kahwin" 888 (both 0 before); Add to album shows
+  "2020 Genting Highlands"; an add to a shared album was tested by the owner. NOT RUN: 1.1.8-dev on the Pixel 11 Pro.
+
+## 1.1.7 / 43
 
 **1.1.7** (versionCode 43; [build-1.1.7.json](build-1.1.7.json); the first v1.1.7 tag was withdrawn to fix [#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)) fixes phones where every feature showed Unavailable
 (start-up hook now on Photos' own Application class; backup hook callers deoptimized), lets Video Boost uploads route on

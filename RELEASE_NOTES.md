@@ -1,3 +1,16 @@
+## 1.1.8 (in development)
+
+Works with Google Photos 8.3.0.
+
+### Fixes
+- **Library Manager search found nothing for most album names.** Photos 8.3 keeps an album's name only in a newer
+  field and leaves the old one empty, and the search still read the old one. Searching "2020 Genting Highlands" or any
+  album you made showed no items; albums others shared with you were still found. The search now reads the new field
+  and falls back to the old one.
+- **Add to album left out your shared albums.** The album sheet listed only private albums, so an album you own and
+  share (such as "2020 Genting Highlands") was missing. It now also lists shared albums you own or can add to, as
+  Photos' own Add to album does.
+
 ## 1.1.7
 
 Works with Google Photos 8.2.1.1030128190.

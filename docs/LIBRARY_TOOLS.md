@@ -466,6 +466,16 @@ confirms; nothing runs on its own.
 - EXECUTED on a Pixel 8 Pro and a Pixel 11 Pro (build 52721964, 4 arguments): 182 of 182 symbols, Add to album shown
   in the selection sheet. NOT RUN: the 3-argument build itself (reporter asked to test) and an actual add with 1.1.7.
 
+## Album names on Photos 8.3 and shared albums in Add to (1.1.8)
+- Photos 8.3 leaves `collections.title` NULL for every album (799 of 799 on the Pixel 11 Pro); the name is only in
+  `title_text`. The search box matched `collections.title`, so album-name searches found nothing except albums others
+  shared (those names are in `envelopes.title`). It now matches `COALESCE(NULLIF(title_text,''),title)`, as every other
+  album query already did.
+- Add to album's list kept only `audience=1` (private) albums. It now also keeps albums whose linked envelope the user
+  owns or may add content to. Others' shared albums without a `collections` row stay out: the add path needs one.
+- EXECUTED on the Pixel 8 Pro (1.1.8-dev): "Genting" 108 items, "Kahwin" 888; Add to album lists "2020 Genting
+  Highlands"; the owner tested an add to a shared album. NOT RUN: the Pixel 11 Pro with 1.1.8-dev.
+
 ## Not built
 - Creating albums and permanent deletion: no verified write path. (Add to album, Trash and Recover storage are
   built; see above. Remove from album was built and verified, then removed with Organize albums.)
