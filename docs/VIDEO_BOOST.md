@@ -1,5 +1,15 @@
 # Video Boost behavior
 
+## 1.1.8 (Photos 8.3)
+
+Reclaim's upload step (and Recover storage, which shares it) passes Photos' upload-cancellation enum to the upload task.
+PPE found that enum as the one class using `CANCELLED_BY_OPTIMISTIC_ACTION` and `ACCOUNT_STORAGE_FULL`. Photos 8.3 added a
+second enum with both (it starts with `CANCELLATION_TYPE_UNKNOWN`), so the match was ambiguous and the enum, the upload task
+class and their two members stayed missing: 178 of 182 symbols, and the upload step could not run. The rule now also needs
+`NOT_CANCELLED`, the right enum's first constant (one class on 7.99, 8.0 and 8.3). EXECUTED on a Pixel 8 Pro with Photos
+8.3.0.1035852144: one rescan, 182 of 182 symbols, `missing []`. NOT RUN: a real Reclaim or Recover storage run on 8.3
+(it deletes the cloud copy before re-uploading).
+
 ## 1.1.7
 
 The upload router needs a captured native device profile (the phone's real model, maker and build ID, read before the

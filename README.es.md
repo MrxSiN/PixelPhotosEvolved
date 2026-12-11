@@ -15,7 +15,7 @@ Google Fotos → tu foto de perfil → **Pixel Photos Evolved**.
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.2.1-3DDC84?style=for-the-badge)](#compatibilidad)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.3.0-3DDC84?style=for-the-badge)](#compatibilidad)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#compilación)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,7 +26,7 @@ Google Fotos → tu foto de perfil → **Pixel Photos Evolved**.
 ---
 
 > [!NOTE]
-> **Probado con Google Fotos 8.2.1.1030128190 (`52721964`) en Android 17 (API 37), Pixel 8 Pro / Pixel 11 Pro,
+> **Probado con Google Fotos 8.3.0.1035852144 (`52801743`) en Android 17 (API 37), Pixel 8 Pro / Pixel 11 Pro,
 > Vector 2.2 / libxposed API 102.** PPE encuentra con DexKit cada clase de Fotos que intercepta, así
 > que la mayoría de las actualizaciones de Fotos no necesitan una nueva versión del módulo. Si no
 > encuentra una clase, Fotos mantiene su comportamiento y **Compatibilidad y diagnóstico** muestra qué
@@ -93,7 +93,7 @@ Los vídeos procesados con Video Boost cuentan para el almacenamiento de tu cuen
 esté activada una opción de copia ilimitada. Consulta [Video Boost](docs/VIDEO_BOOST.md) (en inglés)
 para ver cómo se reconoce y enruta una subida.
 
-La versión actual es **1.1.7 / 43**. La [página de recuperación](docs/VIDEO_BOOST_RECLAIM.md)
+La versión actual es **1.1.8 / 46**. La [página de recuperación](docs/VIDEO_BOOST_RECLAIM.md)
 (en inglés) pide confirmación y luego trabaja vídeo a vídeo: descargar → comprobar → eliminar la copia
 de la nube → vaciarla de la papelera → volver a subir → comprobar el almacenamiento. Una tarjeta de
 progreso muestra el vídeo y el paso actuales, y un historial guarda los resultados anteriores. Se
@@ -124,6 +124,7 @@ Consulta [Library Tools](docs/LIBRARY_TOOLS.md) (en inglés).
 
 | Android | Google Fotos | Dispositivo | Estado |
 |---|---|---|---|
+| 17 (API 37) | 8.3.0.1035852144 | Pixel 8 Pro | 1.1.8: DexKit encontró todas las clases y miembros (182 de 182); búsqueda de Library Manager, Añadir al álbum y los símbolos de recuperación comprobados |
 | 17 (API 37) | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: DexKit encontró todas las clases y miembros; copia de seguridad, enrutador de Video Boost y Library Manager comprobados en ambos teléfonos |
 | 17 (API 37) | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: DexKit encuentra todas las clases y miembros; Library Manager (instantánea, álbumes, Recuperar almacenamiento en un elemento) comprobado en el dispositivo |
 | 17 (API 37) | 8.0.0.1011730683 | Pixel 8 Pro | 1.1.3: DexKit encuentra todas las clases y miembros; copia de seguridad, enrutador de Video Boost y Herramientas de biblioteca comprobados en el dispositivo |
@@ -154,7 +155,7 @@ Consulta [Library Tools](docs/LIBRARY_TOOLS.md) (en inglés).
 
 - Android 17 (API 37), ARM64. El APK se instala desde Android 13, pero los hooks solo se activan en Android 17
 - Un framework Xposed con **libxposed API 102** (probado con Vector 2.2)
-- Google Fotos 8.2.1.1030128190 (probado); otras versiones funcionan si las reglas de DexKit resuelven todas las clases necesarias (Compatibilidad y diagnóstico muestra el resultado)
+- Google Fotos 8.3.0.1035852144 (probado); otras versiones funcionan si las reglas de DexKit resuelven todas las clases necesarias (Compatibilidad y diagnóstico muestra el resultado)
 
 ## Instalación
 

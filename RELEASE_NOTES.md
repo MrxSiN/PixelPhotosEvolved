@@ -1,8 +1,12 @@
-## 1.1.8 (in development)
+## 1.1.8
 
-Works with Google Photos 8.3.0.
+Works with Google Photos 8.3.0.1035852144.
 
 ### Fixes
+- **Video Boost Reclaim and Recover storage could not re-upload on Photos 8.3.** Photos 8.3 added a second
+  enum with the same cancellation names PPE used to find the upload task's cancellation type, so that lookup was no
+  longer unique and stayed missing (178 of 182 symbols). PPE now also matches the enum's first constant, which only the
+  right one has. All 182 symbols are found again; the symbol table is rebuilt once after updating.
 - **Library Manager search found nothing for most album names.** Photos 8.3 keeps an album's name only in a newer
   field and leaves the old one empty, and the search still read the old one. Searching "2020 Genting Highlands" or any
   album you made showed no items; albums others shared with you were still found. The search now reads the new field
