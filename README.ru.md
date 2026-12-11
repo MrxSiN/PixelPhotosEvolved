@@ -15,7 +15,7 @@ Google Фото → фото профиля → **Pixel Photos Evolved**.
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.2.1-3DDC84?style=for-the-badge)](#совместимость)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.3.0-3DDC84?style=for-the-badge)](#совместимость)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#сборка)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,7 +26,7 @@ Google Фото → фото профиля → **Pixel Photos Evolved**.
 ---
 
 > [!NOTE]
-> **Проверено с Google Фото 8.2.1.1030128190 (`52721964`) на Android 17 (API 37), Pixel 8 Pro / Pixel 11 Pro,
+> **Проверено с Google Фото 8.3.0.1035852144 (`52801743`) на Android 17 (API 37), Pixel 8 Pro / Pixel 11 Pro,
 > Vector 2.2 / libxposed API 102.** PPE находит через DexKit каждый класс Фото, который перехватывает,
 > поэтому большинство обновлений Фото не требуют новой сборки модуля. Если класс не найден, Фото
 > работают как обычно, а раздел **Совместимость и диагностика** показывает, что недоступно.
@@ -93,7 +93,7 @@ activity настроек. Его страница открывается из �
 резервное копирование. Как распознаётся и направляется загрузка, описано в
 [Video Boost](docs/VIDEO_BOOST.md) (на английском).
 
-Текущий выпуск — **1.1.7 / 43**. [Страница освобождения места](docs/VIDEO_BOOST_RECLAIM.md)
+Текущий выпуск — **1.1.8 / 46**. [Страница освобождения места](docs/VIDEO_BOOST_RECLAIM.md)
 (на английском) запрашивает подтверждение и обрабатывает видео по одному: скачивание → проверка →
 удаление облачной копии → очистка корзины → повторная загрузка → проверка хранилища. Карточка прогресса
 показывает текущее видео и шаг, а история хранит прошлые результаты. Безопасная копия остаётся на
@@ -125,6 +125,7 @@ activity настроек. Его страница открывается из �
 
 | Android | Google Фото | Устройство | Состояние |
 |---|---|---|---|
+| 17 (API 37) | 8.3.0.1035852144 | Pixel 8 Pro | 1.1.8: DexKit нашёл все классы и члены (182 из 182); поиск Library Manager, «Добавить в альбом» и символы освобождения места проверены |
 | 17 (API 37) | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: DexKit нашёл все классы и члены; резервное копирование, маршрутизатор Video Boost и Library Manager проверены на обоих телефонах |
 | 17 (API 37) | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: DexKit находит все классы и члены; Library Manager (снимок, альбомы, «Освободить хранилище» на одном объекте) проверен на устройстве |
 | 17 (API 37) | 8.0.0.1011730683 | Pixel 8 Pro | 1.1.3: DexKit находит все классы и члены; резервное копирование, маршрутизатор Video Boost и Инструменты библиотеки проверены на устройстве |
@@ -155,7 +156,7 @@ activity настроек. Его страница открывается из �
 
 - Android 17 (API 37), ARM64. APK устанавливается начиная с Android 13, но перехваты включаются только на Android 17
 - Фреймворк Xposed с **libxposed API 102** (проверено с Vector 2.2)
-- Google Фото 8.2.1.1030128190 (проверено); другие сборки работают, если правила DexKit находят все нужные классы (результат показан в разделе «Совместимость и диагностика»)
+- Google Фото 8.3.0.1035852144 (проверено); другие сборки работают, если правила DexKit находят все нужные классы (результат показан в разделе «Совместимость и диагностика»)
 
 ## Установка
 

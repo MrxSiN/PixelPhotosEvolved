@@ -1,11 +1,12 @@
 # Current evidence
 
-Release **1.1.7** (versionCode 43) on Photos **8.2.1.1030128190 / 52721964**, checked on a Pixel 8 Pro and a Pixel 11 Pro.
+Release **1.1.8** (versionCode 46) on Photos **8.3.0.1035852144 / 52801743**, checked on a Pixel 8 Pro.
 Every hooked Photos class is found by DexKit, and the UI is available in ten languages. [Status](../report/STATUS.md)
 summarises each build.
 
 | Report | What it establishes |
 |---|---|
+| [Build 1.1.8](../report/build-1.1.8.json) | Photos 8.3.0: upload-cancellation enum rule unique again (182 of 182 symbols), album-name search reads `title_text`, Add to album lists the user's shared albums |
 | [Build 1.1.7](../report/build-1.1.7.json) | Start-up hook on Photos' own Application class, backup hook callers deoptimized, Video Boost uploads without a model check, diagnostics showing compatibility only, backup check and album rules for [#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8); 182 of 182 symbols on both phones |
 | [Build 1.1.6](../report/build-1.1.6.json) | Photos 8.2.1 support, Video Boost upload fix on 8.2, Safe Mode, per-feature DexKit gates |
 | [Languages and performance 1.5.0](../report/i18n-perf-1.5.0.md) / [build](../report/build-1.5.0.json) | Ten UI languages, profile card in non-English Photos, startup and frame-path optimizations |

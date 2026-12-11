@@ -3,7 +3,7 @@
 | Component | Exact pin | Use |
 |---|---|---|
 | Google Photos Toolkit research | `6db9ab355e4797327e4078cf87a2b6994d36cf73` | Web enumeration/metadata identity and quota concepts inspected for Reclaim; no code or browser authentication copied; Android cache access independently verified |
-| Current XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 and 1.1.7 module compile; `module_sdk` file hashes in [toolchain.lock.json](../toolchain.lock.json); output byte-identical to 0050 (`9cddcd7`) |
+| Current XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 to 1.1.8 module compile; `module_sdk` file hashes in [toolchain.lock.json](../toolchain.lock.json); output byte-identical to 0050 (`9cddcd7`) |
 | Historical XAX construction SDK | `0876b591f39908e98aa31f746ae2e26bb88c837e` | Initial construction only; the policy is now built by current BBC |
 | DexKit 2.3.0 | tag `2.3.0`, `c9cd12a14b75409bebd2f73e4dfc5ff575df3eb8` | Published AAR/JNI plus D8 dependency DEX; exact artifact hashes in lock |
 | BBC checkout | `b1c7e0fc118317fc003190b2d8cad5f585519d3b` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`c8c6a89`) |

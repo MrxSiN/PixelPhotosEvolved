@@ -1,0 +1,18 @@
+{
+ "version": "1.1.8",
+ "versionCode": 46,
+ "photos": "8.3.0.1035852144",
+ "storeRoot": "832941b38fa65476d49dcbed37ad451988c2650ca1b6c68054804148db337319",
+ "sha256": {
+  "module/pixel_photos_module.xax": "f647ba562c73d874de95f48679e7963caf98c12d28d113d66f1ebae33a03da71",
+  "module/pixel_photos_module-unsigned.apk": "0fb2dd28bd05f177a66d039d3f4c70d97cde982aa7ca25dff799d64fc397f300",
+  "module/pixel_photos_module-signed.apk": "416b8517ce12c43c727f00b59df39038fb45fc79a0406303c97149a13e908f58"
+ },
+ "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
+ "device": "Pixel 8 Pro (development) and Pixel 11 Pro (release validation), Photos 8.3.0, Vector 2.2 / libxposed API 102",
+ "notes": "1.1.8: Photos 8.3 support: the upload-cancellation enum rule also needs NOT_CANCELLED (8.3 has a second enum with the old strings, so trc/tnk were missing and Reclaim could not re-upload); Library Manager search matches album names (collections.title is empty on 8.3, title_text holds the name); Add to album lists the user's own shared albums and shared albums they can add to",
+ "evidence": {
+  "EXECUTED": "2026-12-11. Pixel 11 Pro with 1.1.7: Library Manager search 'Genting' and 'Kahwin' showed 0 items, 'Noor' (a shared-with-me album) 2,959, 'PXL' 2,591; its Photos DB has collections.title NULL for 799 of 799 albums, names only in title_text. The same counts reproduced offline from that DB and the module's snapshot with the old SQL; the new SQL gives Genting 108, Kahwin 888. Pixel 8 Pro with 1.1.8-dev: search 'Genting' 108 items, 'Kahwin' 888; Add to album sheet lists '2020 Genting Highlands, 108 items, Shared' (was missing: the list kept only private albums); the owner added a photo to a shared album with this build and reported it worked. Pixel 8 Pro with 1.1.7 and 1.1.8-dev before the rule fix, Photos 8.3.0.1035852144: 'Symbols: cache, 178 entries; missing [#tnk.m0 #trc.f0 tnk trc]'. Offline over the 8.3 DEX: two classes use CANCELLED_BY_OPTIMISTIC_ACTION and ACCOUNT_STORAGE_FULL (ugj, dabi), one of them adds NOT_CANCELLED (ugj); one on 7.99 and 8.0 too. Pixel 8 Pro with 1.1.8-dev (versionCode 46): 'Symbols: DexKit scan, 182 entries, 4207 ms; missing []', Members 92 of 92, Video Boost router and backup hooks installed, backup probe passed. The release build 1.1.8 is the same carrier with the release version name.",
+  "NOT RUN": "a real Reclaim or Recover storage run on Photos 8.3 (deletes cloud copies); the CI release-key APK on the Pixel 11 Pro at tagging time"
+ }
+}

@@ -1,4 +1,15 @@
-# Status — 1.1.7 / 43
+# Status — 1.1.8 / 46
+
+**1.1.8** (versionCode 46; [build-1.1.8.json](build-1.1.8.json)) supports Photos 8.3.0: the upload-cancellation enum rule
+is unique again (182 of 182 symbols; Reclaim and Recover storage could not re-upload), Library Manager search matches album
+names (names are in `collections.title_text`; `title` is now empty), and Add to album lists the user's shared albums.
+Same toolchain pins as 1.1.7.
+
+- **Pixel 8 Pro.** EXECUTED: one DexKit rescan, 182 of 182 symbols, Members 92 of 92, backup probe passed; search "Genting" 108 items, "Kahwin" 888 (both 0 before); Add to album shows
+  "2020 Genting Highlands"; an add to a shared album was tested by the owner. NOT RUN: a real Reclaim or Recover storage run on Photos 8.3 (deletes cloud copies);
+  the release APK on the Pixel 11 Pro at the time of tagging.
+
+## 1.1.7 / 43
 
 **1.1.7** (versionCode 43; [build-1.1.7.json](build-1.1.7.json); the first v1.1.7 tag was withdrawn to fix [#8](https://github.com/MrxSiN/PixelPhotosEvolved/issues/8)) fixes phones where every feature showed Unavailable
 (start-up hook now on Photos' own Application class; backup hook callers deoptimized), lets Video Boost uploads route on
