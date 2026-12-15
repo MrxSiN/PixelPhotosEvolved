@@ -33,6 +33,40 @@
   ([#19](https://github.com/MrxSiN/PixelPhotosEvolved/issues/19)). After the first failure PPE logs it once and keeps
   its policy decisions off (Photos' own behaviour) until Photos restarts.
 
+### Testing
+On the Pixel 8 Pro (development phone): Android 17 (API 37), Google Photos 8.4.0.1038368332 (52841751), Vector 2.2,
+build 1.1.9-dev (versionCode 47) compiled with XAX 890a96c. Each issue was forced with a test-only build or a change on
+the phone, then the normal build and PPE's settings were restored. Details are in
+[report/build-1.1.9-dev.json](report/build-1.1.9-dev.json).
+
+Done on the phone:
+- **Photos 8.4.0:** DexKit found all 184 classes and members, and all 92 member lookups; later starts read the saved
+  table.
+- **#14 / #15:** a test build that treats this phone as unsupported (minimum raised to API 38) logged only "Unsupported
+  Android version or CPU (needs Android 13+ and 64-bit ARM)", with no DexKit scan. Diagnostics showed Android ✗ Not
+  compatible, Module Not active, and every feature "Needs Android 13 or newer on 64-bit ARM".
+- **#16:** a test build with one Photos class made impossible to find, symbol table cleared. Starts 1 and 2: "DexKit
+  scan incomplete (1 of 3 / 2 of 3, retried next start), 181 entries; missing [#build #cow coti]"; start 3 saved it;
+  start 4 read it from the cache. Only Video Boost uploads showed Not compatible; every other feature stayed Compatible.
+- **#17:** on the same Photos build, the 1.1.8 rules found 182 entries; the 1.1.9 rules find the same 182 with
+  identical results, plus 2 new ones.
+- **#18:** three Photos crashes forced with `am crash` within 25 seconds were not counted and PPE stayed on. A test
+  build crashing from PPE's own code three times turned Safe Mode on, and the sheet named "Pixel Photos Evolved code,
+  3 of 3 crashes".
+- **#19:** with execute permission removed from the policy helper, PPE logged "Permission denied" and "policy decisions
+  fail closed until Google Photos restarts" once, and Photos kept running without a crash. With the permission back,
+  the policy self-tests passed again.
+- **Supported phone:** diagnostics show Module Active and every feature ✓ Compatible with Google Photos
+  8.4.0.1038368332, as before.
+
+Not tested yet:
+- A real Android 13 to 16 phone (the Android check was tested only by raising its minimum).
+- The Pixel 11 Pro (release validation phone) and the release-signed APK.
+- Real Reclaim or Recover storage runs on Photos 8.4 (they delete cloud copies).
+
+Known limit: since #18, a crash PPE causes only indirectly, inside Photos' own code with no PPE code on the stack, no
+longer counts toward Safe Mode.
+
 ## 1.1.8
 
 Works with Google Photos 8.3.0.1035852144.
