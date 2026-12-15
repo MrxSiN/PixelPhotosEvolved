@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"Solo en la nube"</string>
     <string name="ppe_572e5236eed2">"Vídeo solo en la nube"</string>
     <string name="ppe_4d736b9cd0d0">"Compatibilidad y diagnóstico"</string>
-    <string name="ppe_ef422694c70a">"El análisis de compatibilidad no terminó. Se mantienen los controles actuales."</string>
-    <string name="ppe_49d77c63a0d6">"Analizando compatibilidad."</string>
     <string name="ppe_adc4c503f5aa">"Compatible con Google Fotos "</string>
     <string name="ppe_052f828312d7">"No se pudo confirmar"</string>
     <string name="ppe_d258847ba3b7">"No se pudo descargar el vídeo. No se eliminó nada."</string>

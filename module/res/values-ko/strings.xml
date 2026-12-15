@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"클라우드에만 있음"</string>
     <string name="ppe_572e5236eed2">"클라우드에만 있는 동영상"</string>
     <string name="ppe_4d736b9cd0d0">"호환성 및 진단"</string>
-    <string name="ppe_ef422694c70a">"호환성 검사를 완료할 수 없습니다. 현재 기능 제한이 유지됩니다."</string>
-    <string name="ppe_49d77c63a0d6">"호환성 검사 중입니다."</string>
     <string name="ppe_adc4c503f5aa">"호환됨: Google 포토 "</string>
     <string name="ppe_052f828312d7">"확인할 수 없음"</string>
     <string name="ppe_d258847ba3b7">"동영상을 다운로드할 수 없습니다. 아무것도 삭제하지 않았습니다."</string>

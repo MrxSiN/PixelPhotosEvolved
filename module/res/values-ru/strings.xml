@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"Только в облаке"</string>
     <string name="ppe_572e5236eed2">"Видео только в облаке"</string>
     <string name="ppe_4d736b9cd0d0">"Совместимость и диагностика"</string>
-    <string name="ppe_ef422694c70a">"Проверка совместимости не завершена. Текущие ограничения сохраняются."</string>
-    <string name="ppe_49d77c63a0d6">"Идёт проверка совместимости."</string>
     <string name="ppe_adc4c503f5aa">"Совместимо с Google Фото "</string>
     <string name="ppe_052f828312d7">"Не удалось подтвердить"</string>
     <string name="ppe_d258847ba3b7">"Не удалось скачать видео. Ничего не удалено."</string>

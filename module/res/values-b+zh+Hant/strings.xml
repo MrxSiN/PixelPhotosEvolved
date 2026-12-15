@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"僅限雲端"</string>
     <string name="ppe_572e5236eed2">"僅限雲端的影片"</string>
     <string name="ppe_4d736b9cd0d0">"相容性與診斷"</string>
-    <string name="ppe_ef422694c70a">"相容性掃描未能完成。現有功能保護仍然有效。"</string>
-    <string name="ppe_49d77c63a0d6">"正在進行相容性掃描。"</string>
     <string name="ppe_adc4c503f5aa">"相容於 Google 相簿 "</string>
     <string name="ppe_052f828312d7">"無法確認"</string>
     <string name="ppe_d258847ba3b7">"無法下載影片。未刪除任何內容。"</string>

@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"仅在云端"</string>
     <string name="ppe_572e5236eed2">"仅在云端的视频"</string>
     <string name="ppe_4d736b9cd0d0">"兼容性与诊断"</string>
-    <string name="ppe_ef422694c70a">"兼容性扫描未能完成。现有功能保护仍然有效。"</string>
-    <string name="ppe_49d77c63a0d6">"正在进行兼容性扫描。"</string>
     <string name="ppe_adc4c503f5aa">"兼容 Google 相册 "</string>
     <string name="ppe_052f828312d7">"无法确认"</string>
     <string name="ppe_d258847ba3b7">"无法下载视频。未删除任何内容。"</string>

@@ -1,0 +1,19 @@
+{
+ "version": "1.1.9-dev",
+ "versionCode": 47,
+ "photos": "8.3.0.1035852144 and 8.4.0.1038368332",
+ "storeRoot": "3da886b776ca2fd48bdb321dbea217b65da90c521eddc11443fca81d4de6a887",
+ "sha256": {
+  "module/pixel_photos_module.xax": "f29a1e018696ab56146c898567d96a256881d080f35973111b1d105d338018ae",
+  "module/pixel_photos_module-unsigned.apk": "26576c7b3dfa94a31774cf9eca3bbb0e86fecdbec5cc6eb6ebec77677d25c383",
+  "module/pixel_photos_module-signed.apk": "561f595a1c9edd817f624809d7e1ec64e814ffe985854d806cb3102a67717693"
+ },
+ "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
+ "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
+ "toolchain": "XAX module SDK 890a96c (main, 2026-12-16; was b9108b7 / 0052); BBC unchanged",
+ "notes": "1.1.9-dev: issues #14/#15/#19 (host gate first, Android 13+, policy failure remembered), #16/#17 (DexKit phase 2 per part, rules without obfuscated member names), #18 (Safe Mode counts only crashes with module code on the stack)",
+ "evidence": {
+  "EXECUTED": "2026-12-16, Pixel 8 Pro, Photos 8.4.0.1038368332, this build (versionCode 47, XAX 890a96c): 'Members: 92 of 92 resolved; missing []', 'Symbols: DexKit scan, 184 entries, 1206 ms; missing []', then cache loads with missing []. Issue #18: three 'am crash' (CrashedByAdbException on main, no module frames) within 25 s wrote no safe_mode_* prefs and PPE stayed enabled. A test-only build of the same carrier (a PPE thread throwing NullPointerException at start, xax.P frames on the stack) crashed three times: safe_mode_disabled=true, enabled=false, reports with attribution 0, and the Safe Mode sheet said 'Pixel Photos Evolved code, 3 of 3 crashes'. The real build and the prefs were restored afterwards.",
+  "NOT RUN": "#14/#15 on an unsupported phone, #16 with a missing class, #19 with an unusable policy library (test-only builds not yet installed); Pixel 11 Pro; byte comparison of this build against the previous XAX pin"
+ }
+}

@@ -41,8 +41,6 @@
     <string name="ppe_e4f808ea4e50">"Cloud only"</string>
     <string name="ppe_572e5236eed2">"Cloud-only video"</string>
     <string name="ppe_4d736b9cd0d0">"Compatibility &amp; diagnostics"</string>
-    <string name="ppe_ef422694c70a">"Compatibility scan could not finish. Existing native feature gates remain in effect."</string>
-    <string name="ppe_49d77c63a0d6">"Compatibility scan running."</string>
     <string name="ppe_adc4c503f5aa">"Compatible with Google Photos "</string>
     <string name="ppe_052f828312d7">"Couldn't be confirmed"</string>
     <string name="ppe_d258847ba3b7">"Couldn't download the video. Nothing was deleted."</string>
