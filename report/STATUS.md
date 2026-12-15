@@ -4,7 +4,9 @@
 crashes with module code on the stack (#18). XAX module SDK moved to 890a96c.
 
 - **Pixel 8 Pro, Photos 8.4.0.** EXECUTED: symbols and members `missing []`; three Photos crashes not counted; three PPE
-  crashes (test-only build) turn on Safe Mode with the sheet. NOT RUN: #14/#15/#16/#19 on the phone, Pixel 11 Pro.
+  crashes (test-only build) turn on Safe Mode with the sheet. Test-only builds: an unsupported phone (#14/#15) scans
+  nothing and diagnostics say Not compatible everywhere; a missing class (#16) turns off only Video Boost uploads, retried
+  twice, then saved. NOT RUN: #19 on the phone, an Android 13 to 16 phone, Pixel 11 Pro.
 
 ## 1.1.8 / 46
 
