@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"Awan sahaja"</string>
     <string name="ppe_572e5236eed2">"Video awan sahaja"</string>
     <string name="ppe_4d736b9cd0d0">"Keserasian &amp; diagnostik"</string>
-    <string name="ppe_ef422694c70a">"Imbasan keserasian tidak selesai. Had ciri semasa kekal berkuat kuasa."</string>
-    <string name="ppe_49d77c63a0d6">"Mengimbas keserasian."</string>
     <string name="ppe_adc4c503f5aa">"Serasi dengan Google Foto "</string>
     <string name="ppe_052f828312d7">"Tidak dapat disahkan"</string>
     <string name="ppe_d258847ba3b7">"Tidak dapat memuat turun video. Tiada apa-apa dipadamkan."</string>
@@ -407,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"Kekalkan dimatikan"</string>
     <string name="ppe_e1de1e79dc99">"Foto akan dimulakan semula untuk menggunakannya."</string>
     <string name="ppe_a749a895b0c4">" Tidak serasi"</string>
+    <string name="ppe_d89a0502949d">"Memerlukan Android 13 atau lebih baharu pada ARM 64-bit"</string>
+    <string name="ppe_c1a5f9743bd4">"Tidak aktif"</string>
 </resources>

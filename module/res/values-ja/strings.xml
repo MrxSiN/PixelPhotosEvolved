@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"クラウドのみ"</string>
     <string name="ppe_572e5236eed2">"クラウドのみの動画"</string>
     <string name="ppe_4d736b9cd0d0">"互換性と診断"</string>
-    <string name="ppe_ef422694c70a">"互換性スキャンを完了できませんでした。現在の機能制限は維持されます。"</string>
-    <string name="ppe_49d77c63a0d6">"互換性をスキャン中です。"</string>
     <string name="ppe_adc4c503f5aa">"互換性あり: Google フォト "</string>
     <string name="ppe_052f828312d7">"確認できませんでした"</string>
     <string name="ppe_d258847ba3b7">"動画をダウンロードできませんでした。何も削除していません。"</string>
@@ -407,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"オフのままにする"</string>
     <string name="ppe_e1de1e79dc99">"適用するためにフォトが再起動します。"</string>
     <string name="ppe_a749a895b0c4">" 互換性なし"</string>
+    <string name="ppe_d89a0502949d">"Android 13 以降（64 ビット ARM）が必要です"</string>
+    <string name="ppe_c1a5f9743bd4">"無効"</string>
 </resources>

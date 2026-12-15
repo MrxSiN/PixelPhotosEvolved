@@ -42,8 +42,6 @@
     <string name="ppe_e4f808ea4e50">"Только в облаке"</string>
     <string name="ppe_572e5236eed2">"Видео только в облаке"</string>
     <string name="ppe_4d736b9cd0d0">"Совместимость и диагностика"</string>
-    <string name="ppe_ef422694c70a">"Проверка совместимости не завершена. Текущие ограничения сохраняются."</string>
-    <string name="ppe_49d77c63a0d6">"Идёт проверка совместимости."</string>
     <string name="ppe_adc4c503f5aa">"Совместимо с Google Фото "</string>
     <string name="ppe_052f828312d7">"Не удалось подтвердить"</string>
     <string name="ppe_d258847ba3b7">"Не удалось скачать видео. Ничего не удалено."</string>
@@ -407,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"Оставить выключенным"</string>
     <string name="ppe_e1de1e79dc99">"Фото перезапустится, чтобы применить изменения."</string>
     <string name="ppe_a749a895b0c4">" Несовместимо"</string>
+    <string name="ppe_d89a0502949d">"Требуется Android 13 или новее на 64-битном ARM"</string>
+    <string name="ppe_c1a5f9743bd4">"Неактивно"</string>
 </resources>

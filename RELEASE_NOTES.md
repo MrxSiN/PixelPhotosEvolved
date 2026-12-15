@@ -1,3 +1,72 @@
+## 1.1.9 (in development)
+
+### Changes
+- **Works on Android 13 and newer, not only Android 17.** At start PPE required Android 17 (API 37) exactly, so on
+  Android 16 and older every feature stayed off even when every Photos class was found
+  ([#14](https://github.com/MrxSiN/PixelPhotosEvolved/issues/14)). It now needs Android 13 (API 33, the lowest version the
+  APK installs on) or newer and a 64-bit ARM phone. Each feature still checks the Photos classes it uses, and Safe Mode
+  still switches PPE off after a crash loop. Google Photos itself needs Android 12L or newer, so phones older than that
+  (such as the original Pixel) cannot run current Photos at all.
+
+### Fixes
+- **Diagnostics said "Compatible" on phones where PPE did nothing.** On an unsupported Android version PPE still ran a
+  read-only Video Boost check and the Video Boost status row reported its result, although no feature was on
+  ([#14](https://github.com/MrxSiN/PixelPhotosEvolved/issues/14)). PPE now checks the phone first and does nothing else
+  when it is not supported, so every row says Not compatible; the Android row now shows Compatible or Not compatible too.
+  On such a phone each feature row now says it needs Android 13 or newer on 64-bit ARM (it blamed the Google Photos
+  version), and the Module row says Not active (it said Active).
+- **Slower Photos start on unsupported phones.** The DexKit scan, and a second DexKit instance for that check, ran
+  before the phone check ([#15](https://github.com/MrxSiN/PixelPhotosEvolved/issues/15)). On an unsupported phone PPE
+  now scans nothing.
+- **One missing Photos class could switch off unrelated features until Photos updated.** The second part of the
+  DexKit scan (member lookups, backup snapshot names, map and album helpers) stopped at the first missing class, and the
+  incomplete result was saved as final ([#16](https://github.com/MrxSiN/PixelPhotosEvolved/issues/16)). Each part now
+  runs on its own; a scan with missing symbols is used for that start and tried again on the next two starts before it
+  is saved. The saved result also expires when PPE is updated, as the 1.1.6 notes promised.
+- **Five DexKit rules depended on obfuscated member names** ([#17](https://github.com/MrxSiN/PixelPhotosEvolved/issues/17)),
+  against the project's own rule. They now use strings, signatures and protobuf field numbers; on this Photos version
+  they find the same classes as before.
+- **Safe Mode counted every Photos crash, not only PPE's** ([#18](https://github.com/MrxSiN/PixelPhotosEvolved/issues/18)).
+  Three unrelated Photos crashes within a minute switched PPE off. Only crashes with PPE code on the crash stack now
+  count; others pass to Photos untouched.
+- **The policy helper was started again on every decision when it could not run**
+  ([#19](https://github.com/MrxSiN/PixelPhotosEvolved/issues/19)). After the first failure PPE logs it once and keeps
+  its policy decisions off (Photos' own behaviour) until Photos restarts.
+
+### Testing
+On the Pixel 8 Pro (development phone): Android 17 (API 37), Google Photos 8.4.0.1038368332 (52841751), Vector 2.2,
+build 1.1.9-dev (versionCode 47) compiled with XAX 890a96c. Each issue was forced with a test-only build or a change on
+the phone, then the normal build and PPE's settings were restored. Details are in
+[report/build-1.1.9-dev.json](report/build-1.1.9-dev.json).
+
+Done on the phone:
+- **Photos 8.4.0:** DexKit found all 184 classes and members, and all 92 member lookups; later starts read the saved
+  table.
+- **#14 / #15:** a test build that treats this phone as unsupported (minimum raised to API 38) logged only "Unsupported
+  Android version or CPU (needs Android 13+ and 64-bit ARM)", with no DexKit scan. Diagnostics showed Android ✗ Not
+  compatible, Module Not active, and every feature "Needs Android 13 or newer on 64-bit ARM".
+- **#16:** a test build with one Photos class made impossible to find, symbol table cleared. Starts 1 and 2: "DexKit
+  scan incomplete (1 of 3 / 2 of 3, retried next start), 181 entries; missing [#build #cow coti]"; start 3 saved it;
+  start 4 read it from the cache. Only Video Boost uploads showed Not compatible; every other feature stayed Compatible.
+- **#17:** on the same Photos build, the 1.1.8 rules found 182 entries; the 1.1.9 rules find the same 182 with
+  identical results, plus 2 new ones.
+- **#18:** three Photos crashes forced with `am crash` within 25 seconds were not counted and PPE stayed on. A test
+  build crashing from PPE's own code three times turned Safe Mode on, and the sheet named "Pixel Photos Evolved code,
+  3 of 3 crashes".
+- **#19:** with execute permission removed from the policy helper, PPE logged "Permission denied" and "policy decisions
+  fail closed until Google Photos restarts" once, and Photos kept running without a crash. With the permission back,
+  the policy self-tests passed again.
+- **Supported phone:** diagnostics show Module Active and every feature ✓ Compatible with Google Photos
+  8.4.0.1038368332, as before.
+
+Not tested yet:
+- A real Android 13 to 16 phone (the Android check was tested only by raising its minimum).
+- The Pixel 11 Pro (release validation phone) and the release-signed APK.
+- Real Reclaim or Recover storage runs on Photos 8.4 (they delete cloud copies).
+
+Known limit: since #18, a crash PPE causes only indirectly, inside Photos' own code with no PPE code on the stack, no
+longer counts toward Safe Mode.
+
 ## 1.1.8
 
 Works with Google Photos 8.3.0.1035852144.
