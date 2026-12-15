@@ -14,8 +14,8 @@ Google Photos → your profile picture → **Pixel Photos Evolved**.
 
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
-[![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.3.0-3DDC84?style=for-the-badge)](#compatibility)
+[![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.4.0-3DDC84?style=for-the-badge)](#compatibility)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#build)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -26,7 +26,7 @@ Google Photos → your profile picture → **Pixel Photos Evolved**.
 ---
 
 > [!NOTE]
-> **Tested with Google Photos 8.3.0.1035852144 on Android 17 (API 37),
+> **Tested with Google Photos 8.4.0.1038368332 (1.1.9-dev) and 8.3.0.1035852144 (1.1.8) on Android 17 (API 37),
 > Pixel 8 Pro / Pixel 11 Pro, Vector 2.2 / libxposed API 102.** PPE finds every Photos class it hooks with
 > DexKit, so most Photos updates need no new module build. If a class can't be found, Photos
 > keeps its own behaviour and **Compatibility &amp; diagnostics** shows which features are not compatible.
@@ -125,6 +125,7 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
 
 | Android | Google Photos | Device | Status |
 |---|---|---|---|
+| 17 (API 37) | 8.4.0.1038368332 | Pixel 8 Pro | 1.1.9-dev: every class and member found by DexKit (184 of 184); Safe Mode, the Android check and a missing class checked with test builds |
 | 17 (API 37) | 8.3.0.1035852144 | Pixel 8 Pro | 1.1.8: every class and member found by DexKit (182 of 182); Library Manager search, Add to album and the Reclaim symbols checked |
 | 17 (API 37) | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: every class and member found by DexKit; backup, Video Boost router and Library Manager checked on both phones |
 | 17 (API 37) | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: every class and member found by DexKit; Library Manager (snapshot, albums, Recover storage on one item) checked on the device |
@@ -132,8 +133,11 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
 | 17 (API 37) | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0: all classes found by DexKit, backup probe passes, Reclaim verified on a test video (1.3.2) |
 | 17 QPR1 (CP3A.261005.005) | 7.97.0.1000520730 | Pixel 8 Pro | DexKit rules validated against this build's DEX; last tested on the device with 1.2.2-dev |
 
-- **Gate.** At start the module checks Android API 37 and ARM64. Each feature then checks only the DexKit symbols
-  it uses, so a missing symbol turns off that feature alone and Photos keeps its own behaviour there.
+- **Gate.** At start the module checks for Android 13 (API 33) or newer on a 64-bit ARM phone (only Android 17 has
+  been tested). On any other phone it scans and hooks nothing, and diagnostics say each feature needs Android 13 or
+  newer on 64-bit ARM. Each feature then checks only the DexKit symbols it uses, so a missing symbol turns off that
+  feature alone and Photos keeps its own behaviour there. A scan that misses a class is tried again on the next two
+  starts before its result is kept.
 - **Per-feature hooks.** Backup and Video Boost hooks are found and checked separately. If one is
   missing, its row in diagnostics says *Not compatible with Google Photos …* and the other keeps
   working.
@@ -141,6 +145,8 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
   version, libxposed API and framework, and each feature as ✓ Compatible or ✗ Not compatible with this
   phone and Photos version (a feature you switched off still shows Compatible). **Diagnostic logging**
   adds detail to `adb logcat -s PixelPhotosEvolved`. Logs stay in English.
+- **Safe Mode.** If the module's own code crashes Google Photos 3 times within a minute, it switches itself off and,
+  on the next start, shows the likely cause with the crash details. Crashes in Photos' own code don't count.
 
 <table>
 <tr>
@@ -153,10 +159,10 @@ See [Library Manager](docs/LIBRARY_TOOLS.md).
 
 ## Requirements
 
-- Android 17 (API 37), ARM64. The APK installs from Android 13, but the hooks only switch on for
-  Android 17
+- Android 13 (API 33) or newer, 64-bit ARM; tested on Android 17 (API 37). Before 1.1.9 the hooks only switched on
+  for Android 17
 - An Xposed framework with **libxposed API 102** (tested with Vector 2.2)
-- Google Photos 8.3.0.1035852144 (tested); other builds work when the DexKit rules resolve every required class (Compatibility &amp; diagnostics shows the result)
+- Google Photos 8.4.0.1038368332 (tested with 1.1.9-dev) or 8.3.0.1035852144 (tested with 1.1.8); other builds work when the DexKit rules resolve every required class (Compatibility &amp; diagnostics shows the result)
 
 ## Install
 
