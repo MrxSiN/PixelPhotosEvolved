@@ -405,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"保持關閉"</string>
     <string name="ppe_e1de1e79dc99">"相簿將重新啟動以套用變更。"</string>
     <string name="ppe_a749a895b0c4">" 不相容"</string>
+    <string name="ppe_d89a0502949d">"需要 Android 13 以上版本（64 位元 ARM）"</string>
+    <string name="ppe_c1a5f9743bd4">"未啟用"</string>
 </resources>

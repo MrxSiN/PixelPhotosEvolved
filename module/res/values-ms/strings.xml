@@ -405,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"Kekalkan dimatikan"</string>
     <string name="ppe_e1de1e79dc99">"Foto akan dimulakan semula untuk menggunakannya."</string>
     <string name="ppe_a749a895b0c4">" Tidak serasi"</string>
+    <string name="ppe_d89a0502949d">"Memerlukan Android 13 atau lebih baharu pada ARM 64-bit"</string>
+    <string name="ppe_c1a5f9743bd4">"Tidak aktif"</string>
 </resources>

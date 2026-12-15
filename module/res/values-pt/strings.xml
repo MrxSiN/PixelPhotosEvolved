@@ -405,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"Manter desativado"</string>
     <string name="ppe_e1de1e79dc99">"O Fotos será reiniciado para aplicar."</string>
     <string name="ppe_a749a895b0c4">" Incompatível"</string>
+    <string name="ppe_d89a0502949d">"Requer Android 13 ou mais recente em ARM de 64 bits"</string>
+    <string name="ppe_c1a5f9743bd4">"Inativo"</string>
 </resources>

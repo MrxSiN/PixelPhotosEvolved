@@ -13,6 +13,8 @@
   read-only Video Boost check and the Video Boost status row reported its result, although no feature was on
   ([#14](https://github.com/MrxSiN/PixelPhotosEvolved/issues/14)). PPE now checks the phone first and does nothing else
   when it is not supported, so every row says Not compatible; the Android row now shows Compatible or Not compatible too.
+  On such a phone each feature row now says it needs Android 13 or newer on 64-bit ARM (it blamed the Google Photos
+  version), and the Module row says Not active (it said Active).
 - **Slower Photos start on unsupported phones.** The DexKit scan, and a second DexKit instance for that check, ran
   before the phone check ([#15](https://github.com/MrxSiN/PixelPhotosEvolved/issues/15)). On an unsupported phone PPE
   now scans nothing.

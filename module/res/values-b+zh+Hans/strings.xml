@@ -405,4 +405,6 @@
     <string name="ppe_d3221f2f2abb">"保持关闭"</string>
     <string name="ppe_e1de1e79dc99">"相册将重新启动以应用更改。"</string>
     <string name="ppe_a749a895b0c4">" 不兼容"</string>
+    <string name="ppe_d89a0502949d">"需要 Android 13 或更高版本（64 位 ARM）"</string>
+    <string name="ppe_c1a5f9743bd4">"未启用"</string>
 </resources>
