@@ -1,3 +1,19 @@
+## 1.2.0 (in development)
+
+### New
+- **People & Contacts** (account menu, under Library Manager). Lists the face groups of People & pets with their featured
+  face photos, and links one to a contact (or to your own profile). **Sync contact photo** sets the featured photo as the
+  contact's picture, at the size the Contacts app keeps; Google Contacts writes it, so add **Google Contacts** to the
+  module's scope (it acts only on requests from Google Photos). PPE then checks that the contact's photo really changed
+  before it says "Photo synced". The contact's original photo is kept on the phone the first time, and **Restore original
+  photo** puts it back. People whose featured photo changed after the last sync are marked and are in **Needs sync** and
+  **Sync all**. Name suggestions (same or similar name, never linked without your pick), search, and filters for linked,
+  not linked, needs sync and problems. Every change follows your tap; there is no automatic sync. Nothing is sent
+  anywhere; links stay in Photos' private storage. See [People & Contacts](docs/PEOPLE_CONTACTS.md).
+  The page is built in Google Photos' own Material 3 Expressive style: a summary card with Linked, Needs sync and Problems
+  tiles, one-tap Link and Sync buttons on each row, a sheet per person that shows the face and the contact picture side by
+  side, and a contact picker you can search as you type.
+
 ## 1.1.9 (in development)
 
 ### Changes
