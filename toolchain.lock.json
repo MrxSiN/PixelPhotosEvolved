@@ -1,8 +1,8 @@
 {
   "module_sdk": {
     "repository": "https://github.com/MrxSiN/XAX",
-    "revision": "b9108b768c86eeb1c266f1fbc3ed818e183e3a23",
-    "scope": "Module compiler: compiler/reference (Python reference compiler) of XAX b9108b7 (release 0052); 1.1.6 carrier build (see checkouts_checked_2026_12_06b)",
+    "revision": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
+    "scope": "Module compiler: compiler/reference (Python reference compiler) of XAX 890a96c (main, 2026-12-16); 1.1.9 carrier build (see checkouts_checked_2026_12_16)",
     "files": {
       "compiler/reference/blake3.py": "bc819aaf00be9054a88db0707c94bf0a535a6c538e2ab529788df8630ec7bd03",
       "compiler/reference/xax_aarch64.py": "4f8c8552dd9b4b7e31a18b75d0ce133b3198b047ad858139dfe54781659cb76a",
@@ -45,11 +45,11 @@
       "compiler/reference/xax_pe.py": "6f2f6c84ea83250f76e5f012411cb08cc86b6859783c493e80c8de1da0ba4ac5",
       "compiler/reference/xax_platform.py": "639fbb9f33532afe458ef9d4dddf403110464c9d99bf701f93491aab8d8c8b6d",
       "compiler/reference/xax_prefetch.py": "70eb7ba0344819138f768a17626d28ac01d4b4c8d8dabf3f3fdeda608d6feed0",
-      "compiler/reference/xax_ranges.py": "eb212e92c38bda63c8d5bd4612e67e24c99b6408b94946200b618f20af998d82",
+      "compiler/reference/xax_ranges.py": "81a6fe2961c5de07989173a27d0696c0373349f0b80dd1cc67aa01018f6596f0",
       "compiler/reference/xax_resources.py": "b4f971f49ace577c761a1d0792c0a083ab259968a4541d9d98686056c191e5f1",
       "compiler/reference/xax_riscv64.py": "01794d4d9f1b88765e1b12d9aeec91581b6457bdca93982914f8ce0698dbcb8a",
+      "compiler/reference/xax_selfhost.py": "8bb880a6c6fdb0bdbcf2394941fac399608e0fd8b6ee9bd94d9582b1b711ca2f",
       "compiler/reference/xax_spirv.py": "9d8dae5bf7c160000e9053cec218012750fdc6c22a5a917aa2e4873a1782da05",
-      "compiler/reference/xax_stdlib.py": "be0162ac4de0a44bf6f734a8c48cc9d49b5f72e5f21ea52ec5702561ea3b789f",
       "compiler/reference/xax_strings.py": "f323ebef2d8bb3c54a3660d33ce7dcd1905b3e90f5d0a96267f1219f38774552",
       "compiler/reference/xax_structured.py": "fb3d32abc3f7f808691550756e866a13508c3e1debb3eb152bccd38537715146",
       "compiler/reference/xax_views_lowering.py": "ffe13a7757be28d76138e6804b1e84f5ea0ab5208479fbdbbbfe98659b414a7f",
@@ -57,8 +57,8 @@
       "compiler/reference/xax_wasm_legacy.py": "2df3603426c7f42cb2d15599a23d4afde833a43461cca277bfc40cf5d2685a3a",
       "compiler/reference/xax_web.py": "94df3382ec70c462b0c9cb0f168732d8e11eaed8f8207fac4623a05f3fd93378",
       "compiler/reference/xax_workspace.py": "6725640db58068a022e33df36d1bd8b5aaf3f93f43639fb5d009f0e4ff52ac79",
-      "compiler/reference/xax_x86_64.py": "3196f26976a844c61550305be88a829b6363aa9c0921396556172e68f7c67da0",
-      "compiler/reference/xax_x86_64_regalloc.py": "dd99b97869da9bd492d2eb617c9df8a04bc26b8d5879ffcd6c8f3c98f9b98442",
+      "compiler/reference/xax_x86_64.py": "612fe3b4b6674c75e5223d293703205272385ff1d5958b2c0b12cd0287fb17c2",
+      "compiler/reference/xax_x86_64_regalloc.py": "6ffc58b931d9898f32cc452089f8409b302bd0923aba9ad40c6bdc376cc17629",
       "compiler/reference/xax_x86_64_views.py": "f7c09a85d8b334d1e8a8d0951038b558b80125a8959460f6b5bd53269cf71dac"
     }
   },
@@ -289,6 +289,13 @@
       "latest": "58f7adf8e58c1ae11114f5d217a101ca65c4f6e9",
       "action": "git fetch",
       "pin": "not used by this build"
+    }
+  },
+  "checkouts_checked_2026_12_16": {
+    "XAX": {
+      "latest": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
+      "action": "git fetch; git archive",
+      "pin": "module_sdk moved b9108b7 (0052) -> 890a96c: 3 compiler/reference files changed, xax_stdlib.py removed, xax_selfhost.py added"
     }
   }
 }

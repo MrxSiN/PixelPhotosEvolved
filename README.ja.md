@@ -14,8 +14,8 @@ Google フォト → プロフィール写真 → **Pixel Photos Evolved**
 
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
-[![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.3.0-3DDC84?style=for-the-badge)](#互換性)
+[![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.4.0-3DDC84?style=for-the-badge)](#互換性)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#ビルド)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -27,7 +27,7 @@ Google フォト → プロフィール写真 → **Pixel Photos Evolved**
 
 > [!NOTE]
 > **Android 17（API 37）、Pixel 8 Pro / Pixel 11 Pro、Vector 2.2 / libxposed API 102 上の Google フォト
-> 8.3.0.1035852144（`52801743`）でテスト済み。** PPE はフックするフォトのクラスをすべて DexKit で
+> 8.4.0.1038368332（`52841751`, 1.1.9-dev） / 8.3.0.1035852144（`52801743`, 1.1.8）でテスト済み。** PPE はフックするフォトのクラスをすべて DexKit で
 > 見つけるため、ほとんどのフォトの更新ではモジュールを再ビルドする必要がありません。クラスが見つからない
 > 場合、フォトは本来の動作を維持し、**互換性と診断** に利用できない機能が表示されます。
 > 詳しくは [DexKit レポート](report/dexkit-1.4.1.md)（英語）をご覧ください。
@@ -123,6 +123,7 @@ Google フォト → プロフィール写真 → **Pixel Photos Evolved**
 
 | Android | Google フォト | デバイス | 状態 |
 |---|---|---|---|
+| 17（API 37） | 8.4.0.1038368332 | Pixel 8 Pro | 1.1.9-dev: DexKit ですべてのクラスとメンバーを検出（184/184）。セーフモード、Android の確認、見つからないクラスをテスト用ビルドで確認 |
 | 17（API 37） | 8.3.0.1035852144 | Pixel 8 Pro | 1.1.8: DexKit ですべてのクラスとメンバーを検出（182/182）。Library Manager の検索、アルバムに追加、回収のシンボルを確認 |
 | 17（API 37） | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7: DexKit ですべてのクラスとメンバーを検出。バックアップ、Video Boost ルーター、Library Manager を両方の端末で確認 |
 | 17（API 37） | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4: DexKit ですべてのクラスとメンバーを検出。Library Manager（スナップショット、アルバム、保存容量の回復は 1 件で実行）を実機で確認 |
@@ -130,14 +131,14 @@ Google フォト → プロフィール写真 → **Pixel Photos Evolved**
 | 17（API 37） | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0: すべてのクラスを DexKit で検出、バックアップのプローブに合格、テスト動画で回収を確認済み（1.3.2） |
 | 17 QPR1（CP3A.261005.005） | 7.97.0.1000520730 | Pixel 8 Pro | このビルドの DEX で DexKit ルールを検証済み。実機での最終テストは 1.2.2-dev |
 
-- **有効化の条件。** 起動時に Android API 37 と ARM64 を確認します。その後、各機能は自分が使う DexKit のシンボルだけを
-  確認するため、シンボルが見つからない場合はその機能だけがオフになり、フォトはそこで本来の動作を維持します。
+- **有効化の条件。** 起動時に Android 13（API 33）以降の 64 ビット ARM 端末かを確認します（テスト済みは Android 17 のみ）。それ以外の端末では何もスキャン・フックせず、診断には各機能に Android 13 以降（64 ビット ARM）が必要と表示されます。その後、各機能は自分が使う DexKit のシンボルだけを確認するため、シンボルが見つからない場合はその機能だけがオフになり、フォトはそこで本来の動作を維持します。クラスが見つからなかったスキャンは、結果を保存する前に次の 2 回の起動で再試行されます。
 - **機能ごとのフック。** バックアップと Video Boost のフックは個別に検出・確認されます。一方がない場合、
   診断のその行に *互換性なし: Google フォト …* と表示され、もう一方は引き続き動作します。
 - **互換性と診断** には、モジュールのバージョン、Android、デバイス、Google フォトのバージョン、libxposed API と
   フレームワーク、そしてこのスマートフォンとフォトのバージョンでの各機能の状態（✓ 互換性あり / ✗ 互換性なし）が
   表示されます（オフにした機能も「互換性あり」と表示されます）。**診断ログ** は `adb logcat -s PixelPhotosEvolved` に
   詳細を追加します。ログは英語のままです。
+- **セーフモード。** モジュール自身のコードが 1 分以内に 3 回 Google フォトをクラッシュさせると、モジュールは自動でオフになり、次回の起動時に考えられる原因とクラッシュの詳細を表示します。フォト自身のコードによるクラッシュは数えません。
 
 <table>
 <tr>
@@ -150,9 +151,9 @@ Google フォト → プロフィール写真 → **Pixel Photos Evolved**
 
 ## 要件
 
-- Android 17（API 37）、ARM64。APK は Android 13 以降にインストールできますが、フックが有効になるのは Android 17 のみです
+- Android 13（API 33）以降、64 ビット ARM。Android 17（API 37）でテスト済み。1.1.9 より前はフックが Android 17 でのみ有効でした
 - **libxposed API 102** に対応した Xposed フレームワーク（Vector 2.2 でテスト済み）
-- Google フォト 8.3.0.1035852144（テスト済み）。DexKit ルールで必要なクラスをすべて解決できれば、他のビルドでも動作します（結果は「互換性と診断」に表示されます）
+- Google フォト 8.4.0.1038368332（1.1.9-dev でテスト済み）または 8.3.0.1035852144（1.1.8 でテスト済み）。DexKit ルールで必要なクラスをすべて解決できれば、他のビルドでも動作します（結果は「互換性と診断」に表示されます）
 
 ## インストール
 

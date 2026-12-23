@@ -14,8 +14,8 @@ Google 相簿 → 你的個人資料相片 → **Pixel Photos Evolved**。
 
 [![Release](https://img.shields.io/github/v/release/MrxSiN/PixelPhotosEvolved?include_prereleases&color=5B3DF5&label=release&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
 [![Downloads](https://img.shields.io/github/downloads/MrxSiN/PixelPhotosEvolved/total?color=3DDC84&logo=android&logoColor=fff&style=for-the-badge)](https://github.com/MrxSiN/PixelPhotosEvolved/releases)
-[![Android](https://img.shields.io/badge/Android-17%20QPR1-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
-[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.3.0-3DDC84?style=for-the-badge)](#相容性)
+[![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=fff&style=for-the-badge)](https://developer.android.com)
+[![Google Photos](https://img.shields.io/badge/Google%20Photos-8.4.0-3DDC84?style=for-the-badge)](#相容性)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-5B3DF5?style=for-the-badge)](https://github.com/libxposed/api)
 [![Source](https://img.shields.io/badge/source-XAX%20%2B%20Brainfuck-5B3DF5?style=for-the-badge)](#建置)
 [![Licence](https://img.shields.io/github/license/MrxSiN/PixelPhotosEvolved?color=5B3DF5&style=for-the-badge)](LICENSE)
@@ -27,7 +27,7 @@ Google 相簿 → 你的個人資料相片 → **Pixel Photos Evolved**。
 
 > [!NOTE]
 > **已在 Android 17（API 37）、Pixel 8 Pro / Pixel 11 Pro、Vector 2.2 / libxposed API 102 上搭配 Google 相簿
-> 8.3.0.1035852144（`52801743`）測試。** PPE 透過 DexKit 尋找它要掛鉤的每個相簿類別，因此大多數相簿
+> 8.4.0.1038368332（`52841751`, 1.1.9-dev） / 8.3.0.1035852144（`52801743`, 1.1.8）測試。** PPE 透過 DexKit 尋找它要掛鉤的每個相簿類別，因此大多數相簿
 > 更新不需要重新建置模組。如果找不到某個類別，相簿會維持原本的行為，**相容性與診斷**頁面會顯示哪些功能無法使用。
 > 詳情請參閱 [DexKit 報告](report/dexkit-1.4.1.md)（英文）。
 
@@ -117,6 +117,7 @@ Google 相簿 → 你的個人資料相片 → **Pixel Photos Evolved**。
 
 | Android | Google 相簿 | 裝置 | 狀態 |
 |---|---|---|---|
+| 17（API 37） | 8.4.0.1038368332 | Pixel 8 Pro | 1.1.9-dev：DexKit 找到全部類別和成員（184/184）；以測試版本檢查了安全模式、Android 檢查和缺少類別的情況 |
 | 17（API 37） | 8.3.0.1035852144 | Pixel 8 Pro | 1.1.8：DexKit 找到全部類別和成員（182/182）；檢查了 Library Manager 搜尋、新增至相簿和回收所需的符號 |
 | 17（API 37） | 8.2.1.1030128190 | Pixel 8 Pro, Pixel 11 Pro | 1.1.7：DexKit 找到全部類別和成員；在兩支手機上檢查了備份、Video Boost 路由和 Library Manager |
 | 17（API 37） | 8.1.0.1020990585 | Pixel 8 Pro | 1.1.4：DexKit 找到所有類別和成員；已在裝置上檢查 Library Manager（快照、相簿、對 1 個項目恢復儲存空間） |
@@ -124,10 +125,11 @@ Google 相簿 → 你的個人資料相片 → **Pixel Photos Evolved**。
 | 17（API 37） | 7.98.0.1007591100 | Pixel 8 Pro | 1.5.0：所有類別皆由 DexKit 找到，備份探測通過，回收已在測試影片上驗證（1.3.2） |
 | 17 QPR1（CP3A.261005.005） | 7.97.0.1000520730 | Pixel 8 Pro | DexKit 規則已針對此版本的 DEX 驗證；最後一次實機測試為 1.2.2-dev |
 
-- **啟用條件。** 啟動時模組會檢查 Android API 37 和 ARM64。之後每個功能只檢查自己用到的 DexKit 符號，缺少某個符號只會關閉該功能，Google 相簿在那裡維持原有行為。
+- **啟用條件。** 啟動時模組會檢查是否為 Android 13（API 33）以上版本的 64 位元 ARM 手機（僅測試過 Android 17）。在其他手機上它不掃描也不掛鉤任何內容，診斷頁面會顯示每個功能需要 Android 13 以上版本（64 位元 ARM）。之後每個功能只檢查自己用到的 DexKit 符號，缺少某個符號只會關閉該功能，Google 相簿在那裡維持原有行為。缺少類別的掃描會在接下來兩次啟動時重試，然後才儲存結果。
 - **依功能掛鉤。** 備份和 Video Boost 的掛鉤會分別尋找和檢查。如果其中一個遺失，診斷中對應的一列會顯示 *不相容於 Google 相簿 …*，另一個照常運作。
 - **相容性與診斷** 會顯示模組版本、Android、裝置、Google 相簿版本、libxposed API 和框架，並將每個功能在這支手機和這個相簿版本上標示為 ✓ 相容或 ✗ 不相容（你關閉的功能仍顯示相容）。
   **診斷記錄** 會在 `adb logcat -s PixelPhotosEvolved` 中加入詳細資訊。記錄維持英文。
+- **安全模式。** 如果模組本身的程式碼在一分鐘內讓 Google 相簿當機 3 次，模組會自行關閉，並在下次啟動時顯示可能的原因和當機詳細資訊。相簿本身程式碼造成的當機不列入計算。
 
 <table>
 <tr>
@@ -140,9 +142,9 @@ Google 相簿 → 你的個人資料相片 → **Pixel Photos Evolved**。
 
 ## 需求
 
-- Android 17（API 37），ARM64。APK 可安裝於 Android 13 以上，但掛鉤只會在 Android 17 上啟用
+- Android 13（API 33）以上版本，64 位元 ARM；已在 Android 17（API 37）上測試。1.1.9 之前掛鉤只會在 Android 17 上啟用
 - 支援 **libxposed API 102** 的 Xposed 框架（已使用 Vector 2.2 測試）
-- Google 相簿 8.3.0.1035852144（已測試）；只要 DexKit 規則能解析出所有必要的類別，其他版本也可使用（相容性與診斷頁面會顯示結果）
+- Google 相簿 8.4.0.1038368332（已使用 1.1.9-dev 測試）或 8.3.0.1035852144（已使用 1.1.8 測試）；只要 DexKit 規則能解析出所有必要的類別，其他版本也可使用（相容性與診斷頁面會顯示結果）
 
 ## 安裝
 
