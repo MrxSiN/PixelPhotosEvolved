@@ -8,11 +8,23 @@
   before it says "Photo synced". The contact's original photo is kept on the phone the first time, and **Restore original
   photo** puts it back. People whose featured photo changed after the last sync are marked and are in **Needs sync** and
   **Sync all**. Name suggestions (same or similar name, never linked without your pick), search, and filters for linked,
-  not linked, needs sync and problems. Every change follows your tap; there is no automatic sync. Nothing is sent
+  not linked, needs sync and problems. **Automatic sync** (off by default) updates the contact photo after you link a person
+  or when the featured photo changes, while Photos runs. **Back up links** and **Restore links** keep your links and the
+  original photos in a file you choose. The row is hidden while Google Contacts is not in the scope. Nothing is sent
   anywhere; links stay in Photos' private storage. See [People & Contacts](docs/PEOPLE_CONTACTS.md).
   The page is built in Google Photos' own Material 3 Expressive style: a summary card with Linked, Needs sync and Problems
   tiles, one-tap Link and Sync buttons on each row, a sheet per person that shows the face and the contact picture side by
-  side, and a contact picker you can search as you type.
+  side, and a contact picker with pictures, suggestion cards, search as you type, and an animation that joins the two faces.
+  Its sheets close with a swipe down. **Automatic sync**, links backup, diagnostics and **Remove all links and backups** are
+  behind the overflow button at the top right.
+- **Calling card opens the right person.** For a contact with a synced photo, **Calling card** > **Google Photos** in Phone by
+  Google goes straight to that person's photos. Start from Google Contacts or from **Calling card** in the person's sheet.
+  Add **Phone by Google** to the module's scope and open People & Contacts once. See
+  [People & Contacts](docs/PEOPLE_CONTACTS.md#calling-card-straight-to-the-persons-photos).
+
+### Changes
+- **One page transition.** Backup, Library Manager, People & Contacts, Compatibility & diagnostics and the Reclaim page open and
+  close with the same 300 ms motion, starting at the tap, like Google Photos' own pages.
 
 ## 1.1.9 (in development)
 

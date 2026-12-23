@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"代表相片無法使用"</string>
     <string name="ppe_43dbb803db8e">"聯絡人照片已是最新"</string>
     <string name="ppe_c92ee032d3e5">"無法備份目前的聯絡人照片"</string>
-    <string name="ppe_1c2369a6486c">"在「聯絡人」中輕觸「儲存」以使用此相片"</string>
     <string name="ppe_bc3248827d46">"同步成功"</string>
     <string name="ppe_6e28aa709b0b">"沒有原始相片的備份"</string>
-    <string name="ppe_fdba7bd1c536">"此聯絡人之前沒有相片。你可以在「聯絡人」中移除相片。"</string>
     <string name="ppe_cd1bc2ffe8c5">"「聯絡人」應用程式無法使用"</string>
     <string name="ppe_e179a54d3624">"全部同步"</string>
     <string name="ppe_d8fa92a4acc8">"所有已連結的聯絡人都是最新"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"自動同步"</string>
     <string name="ppe_fae454a653b7">"{n} 個臉部群組"</string>
     <string name="ppe_77c7b4909d39">"已允許"</string>
-    <string name="ppe_51beb8d1836d">"不可用：Google 相簿無法寫入聯絡人"</string>
     <string name="ppe_733006a4027e">"不相容"</string>
     <string name="ppe_305b08eab700">"允許存取聯絡人"</string>
     <string name="ppe_e065f60ff521">"已還原原始相片"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"由 Google 聯絡人寫入。請將 Google 聯絡人加入模組的作用範圍。"</string>
     <string name="ppe_793f699afcb2">"沒有相符的人物"</string>
     <string name="ppe_4210f2777a64">"搜尋聯絡人"</string>
+    <string name="ppe_af126fd2549f">"聯絡人名片"</string>
+    <string name="ppe_643e5b593a4b">"依序輕觸「聯絡人名片」和「Google 相簿」"</string>
+    <string name="ppe_df124a7ec538">"連結人物或精選相片變更時更新聯絡人相片"</string>
+    <string name="ppe_aa42fe1d7b8f">"備份連結"</string>
+    <string name="ppe_debb5de87e7a">"將連結和聯絡人的原始相片儲存到檔案"</string>
+    <string name="ppe_372426984701">"還原連結"</string>
+    <string name="ppe_87789b318a0e">"從備份檔案新增連結。目前的連結會保留"</string>
+    <string name="ppe_592279659b36">"已備份 {n} 個連結"</string>
+    <string name="ppe_ea2b9a63f04c">"已還原 {n} 個連結"</string>
+    <string name="ppe_f868ec1cd0a1">"無法使用這個檔案"</string>
+    <string name="ppe_69073f327160">"沒有可備份的連結"</string>
 </resources>

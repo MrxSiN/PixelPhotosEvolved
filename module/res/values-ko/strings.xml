@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"대표 사진을 사용할 수 없음"</string>
     <string name="ppe_43dbb803db8e">"연락처 사진이 최신 상태임"</string>
     <string name="ppe_c92ee032d3e5">"현재 연락처 사진을 백업할 수 없음"</string>
-    <string name="ppe_1c2369a6486c">"연락처에서 저장을 탭하여 이 사진을 사용하세요"</string>
     <string name="ppe_bc3248827d46">"동기화 완료"</string>
     <string name="ppe_6e28aa709b0b">"원본 사진 백업이 없음"</string>
-    <string name="ppe_fdba7bd1c536">"이 연락처에는 이전에 사진이 없었습니다. 연락처에서 사진을 삭제할 수 있습니다."</string>
     <string name="ppe_cd1bc2ffe8c5">"연락처 앱을 사용할 수 없음"</string>
     <string name="ppe_e179a54d3624">"모두 동기화"</string>
     <string name="ppe_d8fa92a4acc8">"연결된 모든 연락처가 최신 상태임"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"자동 동기화"</string>
     <string name="ppe_fae454a653b7">"얼굴 그룹 {n}개"</string>
     <string name="ppe_77c7b4909d39">"허용됨"</string>
-    <string name="ppe_51beb8d1836d">"사용할 수 없음: 포토에서 연락처를 쓸 수 없음"</string>
     <string name="ppe_733006a4027e">"호환되지 않음"</string>
     <string name="ppe_305b08eab700">"연락처 액세스 허용"</string>
     <string name="ppe_e065f60ff521">"원본 사진 복원됨"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"Google 주소록이 기록합니다. 모듈 범위에 Google 주소록을 추가하세요."</string>
     <string name="ppe_793f699afcb2">"일치하는 인물 없음"</string>
     <string name="ppe_4210f2777a64">"연락처 검색"</string>
+    <string name="ppe_af126fd2549f">"연락처 카드"</string>
+    <string name="ppe_643e5b593a4b">"연락처 카드를 탭한 다음 Google 포토를 탭하세요"</string>
+    <string name="ppe_df124a7ec538">"인물을 연결하거나 대표 사진이 바뀌면 연락처 사진을 업데이트합니다"</string>
+    <string name="ppe_aa42fe1d7b8f">"연결 백업"</string>
+    <string name="ppe_debb5de87e7a">"연결과 연락처의 원본 사진을 파일에 저장합니다"</string>
+    <string name="ppe_372426984701">"연결 복원"</string>
+    <string name="ppe_87789b318a0e">"백업 파일의 연결을 추가합니다. 현재 연결은 유지됩니다"</string>
+    <string name="ppe_592279659b36">"연결 {n}개를 백업했습니다"</string>
+    <string name="ppe_ea2b9a63f04c">"연결 {n}개를 복원했습니다"</string>
+    <string name="ppe_f868ec1cd0a1">"이 파일을 사용할 수 없습니다"</string>
+    <string name="ppe_69073f327160">"백업할 연결이 없습니다"</string>
 </resources>

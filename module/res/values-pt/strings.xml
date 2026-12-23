@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"Foto em destaque indisponível"</string>
     <string name="ppe_43dbb803db8e">"A foto do contato está atualizada"</string>
     <string name="ppe_c92ee032d3e5">"Não foi possível fazer backup da foto atual do contato"</string>
-    <string name="ppe_1c2369a6486c">"Toque em Salvar nos Contatos para usar esta foto"</string>
     <string name="ppe_bc3248827d46">"Sincronização concluída"</string>
     <string name="ppe_6e28aa709b0b">"Sem backup da foto original"</string>
-    <string name="ppe_fdba7bd1c536">"Este contato não tinha foto antes. Você pode remover a foto nos Contatos."</string>
     <string name="ppe_cd1bc2ffe8c5">"O app Contatos não está disponível"</string>
     <string name="ppe_e179a54d3624">"Sincronizar tudo"</string>
     <string name="ppe_d8fa92a4acc8">"Todos os contatos vinculados estão atualizados"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"Sincronização automática"</string>
     <string name="ppe_fae454a653b7">"{n} grupos de rostos"</string>
     <string name="ppe_77c7b4909d39">"Permitido"</string>
-    <string name="ppe_51beb8d1836d">"Não disponível: o Fotos não pode gravar contatos"</string>
     <string name="ppe_733006a4027e">"Não compatível"</string>
     <string name="ppe_305b08eab700">"Permitir acesso aos contatos"</string>
     <string name="ppe_e065f60ff521">"Foto original restaurada"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"Gravado pelo Google Contatos. Adicione o Google Contatos ao escopo do módulo."</string>
     <string name="ppe_793f699afcb2">"Nenhuma pessoa correspondente"</string>
     <string name="ppe_4210f2777a64">"Pesquisar contatos"</string>
+    <string name="ppe_af126fd2549f">"Card de contato"</string>
+    <string name="ppe_643e5b593a4b">"Toque em Card de contato e depois em Google Fotos"</string>
+    <string name="ppe_df124a7ec538">"Atualiza a foto do contato quando você vincula uma pessoa ou a foto em destaque muda"</string>
+    <string name="ppe_aa42fe1d7b8f">"Fazer backup dos vínculos"</string>
+    <string name="ppe_debb5de87e7a">"Salva seus vínculos e as fotos originais dos contatos em um arquivo"</string>
+    <string name="ppe_372426984701">"Restaurar vínculos"</string>
+    <string name="ppe_87789b318a0e">"Adiciona os vínculos de um arquivo de backup. Os atuais são mantidos"</string>
+    <string name="ppe_592279659b36">"{n} vínculos salvos no backup"</string>
+    <string name="ppe_ea2b9a63f04c">"{n} vínculos restaurados"</string>
+    <string name="ppe_f868ec1cd0a1">"Não foi possível usar este arquivo"</string>
+    <string name="ppe_69073f327160">"Não há vínculos para salvar"</string>
 </resources>
