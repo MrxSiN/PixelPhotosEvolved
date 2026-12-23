@@ -2,20 +2,21 @@
  "version": "1.2.0-dev",
  "versionCode": 48,
  "photos": "8.4.0.1038368332",
- "storeRoot": "6fb08b51c76f80ed2f0388e22792e66e2139dbe7c4a9d4c72800b9dbef7ae61b",
+ "storeRoot": "a7945996487a0237cb613faee8b85325f1be03df96eb8182d6f0e8b4ab33eb3f",
  "sha256": {
-  "module/pixel_photos_module.xax": "23f9003639aee20b5cf94afbe7b9074b788159f8cd32faf7d8ceb3b90ca42af0",
-  "module/pixel_photos_module-unsigned.apk": "b29cb56bdc91b22f1a78b0c13f8da3c495596c3dd2c79a0a5a01a833fb743f2a",
-  "module/pixel_photos_module-signed.apk": "094d7c748a5a2577683c80ffca3421b1a676fe97717adb66249625062c90f25f"
+  "module/pixel_photos_module.xax": "196bcc909611ab1522b35d1aefcfdc956f278ef49bf0e6a3ff4e96733c19669a",
+  "module/pixel_photos_module-unsigned.apk": "3691b741e6b627f2a54cf53cfeff0943d050e7f32a246ac378524fbaf12e31c2",
+  "module/pixel_photos_module-signed.apk": "2319f0e05f8f195b7aba3a592d8a6c28bce812045504345d9ab45907bd4fc369"
  },
  "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
  "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
  "toolchain": "XAX module SDK e1920f9 (release 0059) and BBC 1999904; upstream heads checked 2026-12-23",
- "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends; it is a page of the account menu with its motion, all PPE pages share one 300 ms transition, the contact picker has pictures and a link animation, sheets close with a swipe down, the row is hidden without Google Contacts, optional automatic sync, links backup and restore; Phone by Google added as an optional third scope, where a hook opens the linked person in the calling-card photo sheet",
+ "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends; it is a page of the account menu with its motion, all PPE pages share one 300 ms transition, the contact picker has pictures and a link animation, sheets close with a swipe down, the row is hidden without Google Contacts, Android's permission dialog when contacts access is missing, optional automatic sync, links backup and restore; Phone by Google added as an optional third scope, where a hook opens the linked person in the calling-card photo sheet",
  "evidence": [
   "docs/PEOPLE_CONTACTS.md#evidence",
   "docs/PEOPLE_CONTACTS.md#evidence-options-sheet-page-opening-calling-card-pixel-8-pro-android-17-photos-840-google-contacts-494-phone-by-google-250-dark-theme-2026-12-23-storeroot-13b576bf",
   "docs/PEOPLE_CONTACTS.md#evidence-page-motion-swipe-automatic-sync-links-backup-pixel-8-pro-android-17-photos-840-google-contacts-494-dark-theme-2026-12-23-storeroot-24fad6c7",
-  "docs/PEOPLE_CONTACTS.md#evidence-page-timing-and-the-contact-picker-pixel-8-pro-android-17-photos-840-dark-theme-2026-12-23-storeroot-6fb08b51"
+  "docs/PEOPLE_CONTACTS.md#evidence-page-timing-and-the-contact-picker-pixel-8-pro-android-17-photos-840-dark-theme-2026-12-23-storeroot-6fb08b51",
+  "docs/PEOPLE_CONTACTS.md#evidence-permission-dialog-and-restore-on-another-phone-android-17-photos-840-google-contacts-494-2026-12-23-storeroot-a7945996"
  ]
 }

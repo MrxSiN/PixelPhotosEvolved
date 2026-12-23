@@ -4,12 +4,13 @@ Link a Google Photos face group (People & pets) to a phone contact and use the g
 contact's picture. Photos' account menu > Pixel Photos Evolved > **People & Contacts** (under Library Manager).
 The module needs **Google Photos and Google Contacts** in its scope: Google Contacts is the app that writes the photo.
 Without Google Contacts the row is not shown (see [When the row is hidden](#when-the-row-is-hidden)).
-**Phone by Google** is optional: with it, the calling-card editor opens the linked person's photos (see below).
+**Phone by Google** is optional and used for one thing: with it, the calling-card editor opens the linked person's photos (see
+below). It needs no permission from PPE, and every other part works without it.
 
 Generators: `build/tools/ui192.py` (strings `build/tools/ui192_strings.py`), then `build/tools/ui194.py` for the options
 sheet and the calling card, then `build/tools/ui195.py` for the page motion, swipe to dismiss, the provider writer, automatic
 sync, the hidden row and the links backup, then `build/tools/ui196.py` for the shared page timing, the switch in the options
-sheet and the contact picker. Everything below was checked on the Pixel 8
+sheet and the contact picker, then `build/tools/ui197.py` for the permission dialog. Everything below was checked on the Pixel 8
 Pro with Google Photos 8.4.0 (versionCode 52841751) and Google Contacts 4.94 on 2026-12-19, unless it says NOT RUN.
 
 ## What Photos keeps about face groups
@@ -42,6 +43,9 @@ Not used, and why:
 
 Checked with `dumpsys package` on Photos 8.4:
 - Photos declares and holds **READ_CONTACTS** (granted by the user). Reading contacts inside Photos is therefore allowed.
+- Without READ_CONTACTS, PPE shows Android's own permission dialog when People & Contacts opens (once per run of Photos), when
+  an action needs contacts (link, sync, restore), and from **Allow contacts access**. After two refusals Android shows no
+  dialog any more; the message "Contact permissions required" stays, and the user can allow it in Android's app settings.
 - Photos declares **no WRITE_CONTACTS**. Code running in the Photos process may not write contacts, and PPE does not try.
 - The PPE APK has no activities, services or providers of its own (its manifest only has `<application hasCode>`); an
   own component with its own contacts permission would need component support in the XAX Android target first.
@@ -349,3 +353,14 @@ Times are from screen recordings, one run per page: first to last visible motion
 - EXECUTED: no crash of Photos in the log during these checks.
 - NOT RUN: linking a new contact with the new picker (it would write that contact's photo while automatic sync is on); the light theme;
   TalkBack; a phone with animations switched off; Android 13 to 16.
+
+## Evidence: permission dialog and restore on another phone (Android 17, Photos 8.4.0, Google Contacts 4.94, 2026-12-23, storeRoot a7945996...)
+
+- EXECUTED (Pixel 8 Pro): with contacts access allowed no dialog appears. With it removed and never asked before, the dialog appears when the
+  page opens; after a refusal the page stays usable and shows the links as problems; **Link to contact** shows the dialog again; after
+  **Allow** all 12 links are back without a problem. No contact photo changed.
+- EXECUTED (Pixel 8 Pro): after two refusals Android shows no dialog.
+- EXECUTED (build before this one, storeRoot 6fb08b51...): a links backup from the Pixel 8 Pro restored on a Pixel 11 Pro with no
+  links and automatic sync off: the same 12 people, each linked to a contact of the same name, and 12 original photos, byte for byte. All 12
+  are in **Needs sync**, because the photo ids of the other phone cannot confirm the synced photo. No contact photo changed.
+- NOT RUN: the permission dialog on the Pixel 11 Pro; syncing or restoring an original photo there.
