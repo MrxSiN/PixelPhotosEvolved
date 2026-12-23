@@ -64,7 +64,7 @@
   },
   "bbc": {
     "repository": "https://github.com/MrxSiN/BBC",
-    "revision": "1999904fa74f35b400321426b922575686533499",
+    "revision": "8fdf3bb507757ed0cee63dae1b2b8ff6dda5aefc",
     "bbc_exe_sha256": "5865ff54903eef64a059e75fc847c62a06e22178821e863cc4c0f79dd22f6b68",
     "bbc_android_arm64_xax_sha256": "edebd63e0da60d79f6eaec2fc19155e19a341daaf74cd1761b50b3c278345606",
     "command": "bbc.exe compile android-arm64 -O1 ppepolicy < policy/pixel_photos_policy.bf; bbc.exe emit-bfx -O1",
@@ -74,7 +74,7 @@
       "policy/pixel_photos_policy.xax": "4fdbe2b166d4a570cc6dab6748c3d1d58ee607bb5354470fe34a3651275c177c"
     },
     "format": "BFX format 3 (-O1 fold; id 03 + profile byte), 1,602 instructions",
-    "equivalence": "BBC 1999904 (pins XAX release 0059; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the b1c7e0f build and bbc-android-arm64.xax is unchanged (2026-12-23). BBC b1c7e0f (pins XAX release 0052; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the c8c6a89 build and the bbc-*.xax target files are unchanged (2026-12-06). BBC c8c6a89 (pins XAX release 0050; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): android-arm64 libppepolicy.so and the policy store are byte-identical to the d40aede build, so the 6,000-vector device equivalence of 2026-11-19 carries over; the BFX record changed only by the format-3 header (id 03 + profile byte), its body is byte-identical to the format-2 record (2026-12-06). Earlier: d40aede matched d18339c on 6,000 device vectors, which matched 53783953, which matched the retired BFX-1 build on 21,480"
+    "equivalence": "BBC 8fdf3bb (XAX_PIN.json unchanged since 1999904; bbc.exe rebuilt here with the pinned xaxc, SHA-256 equal to XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the 1999904 build (2026-12-23). BBC 1999904 (pins XAX release 0059; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the b1c7e0f build and bbc-android-arm64.xax is unchanged (2026-12-23). BBC b1c7e0f (pins XAX release 0052; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the c8c6a89 build and the bbc-*.xax target files are unchanged (2026-12-06). BBC c8c6a89 (pins XAX release 0050; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): android-arm64 libppepolicy.so and the policy store are byte-identical to the d40aede build, so the 6,000-vector device equivalence of 2026-11-19 carries over; the BFX record changed only by the format-3 header (id 03 + profile byte), its body is byte-identical to the format-2 record (2026-12-06). Earlier: d40aede matched d18339c on 6,000 device vectors, which matched 53783953, which matched the retired BFX-1 build on 21,480"
   },
   "references": {
     "pixelify": "c4094f597ad6f8e0eab3a3653c4108279470cf62",
@@ -305,12 +305,12 @@
       "pin": "module_sdk moved 890a96c -> e1920f9 (release 0059): 5 compiler/reference files changed; the 1.2.0-dev carrier builds a byte-identical store, unsigned APK and signed APK"
     },
     "BBC": {
-      "latest": "1999904fa74f35b400321426b922575686533499",
+      "latest": "8fdf3bb507757ed0cee63dae1b2b8ff6dda5aefc",
       "action": "git fetch; bbc.exe built from XAX e1920f9 bbc_request.xax (sha256 equal to XAX_PIN.json)",
-      "pin": "bbc moved b1c7e0f -> 1999904: policy outputs identical"
+      "pin": "bbc moved b1c7e0f -> 1999904 -> 8fdf3bb: policy outputs identical"
     },
     "XAX-MCP": {
-      "latest": "86323fa284d0297aafffa71bc6c397d4bfdb7c51",
+      "latest": "d308e793b7fca497c4a5a9d177076dcae6b0b4c2",
       "action": "git fetch",
       "pin": "not used by this build"
     }

@@ -87,7 +87,7 @@ Identity changes apply when Google Photos starts. After a change, PPE offers **R
 | Setting | What it does |
 |---|---|
 | **Video Boost** | Detects Video Boost recordings and uploads them with the phone's real identity, so Google can process them while other backups keep the backup identity. Only on phones that record Video Boost: Pixel 8 Pro and the Pixel 9–11 Pro series, including XL and Fold models. |
-| **Video Boost Storage Reclaim** | Scan for boosted videos that use storage, select them, and reclaim: PPE downloads each one, deletes the cloud copy (also from Trash) and uploads it again with your Backup setting. Reuploaded videos lose their Video Boost tags and links. |
+| **Video Boost Storage Reclaim** | Lists the boosted videos that use storage; select them and re-upload: PPE downloads each one, deletes the cloud copy (also from Trash) and uploads it again with your Backup setting. Reuploaded videos lose their Video Boost tags and links. |
 
 Videos processed with Video Boost count toward your Google Account storage, even when an
 unlimited backup option is on. See [Video Boost](docs/VIDEO_BOOST.md) for how an upload is
@@ -95,9 +95,9 @@ recognised and routed.
 
 The current release is **1.1.8** (versionCode 46). The [Reclaim page](docs/VIDEO_BOOST_RECLAIM.md)
 asks for confirmation, then works one video at a time: download → check → delete the cloud copy
-→ clear it from Trash → upload again → check storage. A progress card shows the current video and
+→ clear it from Trash → upload again → check storage. The page shows the current video and
 step, and a history list keeps past results. A safe copy stays on the phone until each video is
-done, and an interrupted run can be resumed. The scan uses Photos' cache, so it cannot prove full
+done, and an interrupted run can be resumed. The list uses Photos' cache, so it cannot prove full
 library coverage. See the [reclaim report](report/reclaim-7.98-1.3.2.md).
 
 </details>
@@ -111,7 +111,7 @@ library coverage. See the [reclaim report](report/reclaim-7.98-1.3.2.md).
 | **Smart Filter** | Filters the whole library by type, storage, size, format, kind (screenshots, creations, favorites), camera, location, upload date and album, with a search bar at the bottom for names, dates, albums and cameras, with the total size and the account storage each selection uses. Reads a snapshot of Photos' own cache on the phone, so it opens in about a second even with 32,000 items. |
 | **Grid and viewer** | A Photos-style grid and viewer: Share, Edit, Add to album, Trash and Download, and an Info sheet with People, Albums and the place (each opens Photos' own page). Photos' scrubber with the year column, and pull to refresh to re-read the library without losing the filters. |
 | **Albums** | Photos' album picker for the album filter and Add to: All / Shared with me / My albums, Photos' sorts, and a grid or list view. Shared albums included. |
-| **Recover storage** | For selected items that use account storage: re-upload them through the Reclaim engine (download, delete the cloud copy, upload again with your Backup setting, check the result) or move them to trash. |
+| **Recover storage** | [Its own page](docs/RECOVER_STORAGE.md) in the account menu lists every photo and video that uses account storage, with filters, sorting and thumbnails, and shows progress and history. Also in Library Manager, for selected items that use account storage: re-upload them through the Reclaim engine (download, delete the cloud copy, upload again with your Backup setting, check the result) or move them to trash. |
 | **Find duplicates** | Exact copies, same name and date, and visually similar photos side by side, with the suggested best version. RAW + JPEG pairs stay whole; you pick what goes to trash. |
 | **Export** | What the filters match, as originals, in one folder, year / month folders or per album, with CSV / JSON manifests, SHA-256 checksums and a failure report. Pause and resume. |
 | **People & Contacts** | Link a face group from People & pets to a contact and use its featured face photo as the contact's picture. Its own row in the account menu, under Library Manager; Google Contacts writes the photo, so add it to the module's scope. PPE checks that the photo really changed, keeps the original photo so you can restore it, and marks people whose featured photo changed since. Name suggestions, search and filters. Optional automatic sync, and a backup file for your links. The row is hidden while Google Contacts is not in the scope. With Phone by Google in the scope too, a synced contact's Calling card opens that person's photos. Nothing leaves the phone. |
