@@ -10,7 +10,8 @@
   **Sync all**. Name suggestions (same or similar name, never linked without your pick), search, and filters for linked,
   not linked, needs sync and problems. **Automatic sync** (off by default) updates the contact photo after you link a person
   or when the featured photo changes, while Photos runs. **Back up links** and **Restore links** keep your links and the
-  original photos in a file you choose. The row is hidden while Google Contacts is not in the scope. Nothing is sent
+  original photos in a file you choose. The row is hidden while Google Contacts is not in the scope.
+  Without contacts access, Android's permission dialog appears when the page opens. Nothing is sent
   anywhere; links stay in Photos' private storage. See [People & Contacts](docs/PEOPLE_CONTACTS.md).
   The page is built in Google Photos' own Material 3 Expressive style: a summary card with Linked, Needs sync and Problems
   tiles, one-tap Link and Sync buttons on each row, a sheet per person that shows the face and the contact picture side by

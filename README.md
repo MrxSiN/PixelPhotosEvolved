@@ -170,8 +170,9 @@ See [Library Manager](docs/LIBRARY_TOOLS.md) and [People & Contacts](docs/PEOPLE
 1. Install the APK from the [latest release](https://github.com/MrxSiN/PixelPhotosEvolved/releases/latest)
    or the [Xposed Modules Repository](https://modules.lsposed.org/module/io.github.mrxsin.pixelphotosevolved).
 2. Enable **Pixel Photos Evolved** in your Xposed manager, scoped to **Google Photos**
-   (`com.google.android.apps.photos`).
-3. Force-stop Google Photos and open it again.
+   (`com.google.android.apps.photos`). Add **Google Contacts** for People & Contacts, and **Phone by Google** only if you
+   want its calling cards to open the right person.
+3. Force-stop the apps you selected and open Google Photos again.
 4. Profile picture → **Pixel Photos Evolved**.
 
 To turn it off, disable the module in your Xposed manager and restart Google Photos. More in
