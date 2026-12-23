@@ -1,48 +1,31 @@
-# Pixel Photos Evolved: rules for agents
+<!-- ecosystem-policy:begin version=2.0.0 repository=PixelPhotosEvolved -->
 
-## Languages
-- The whole project is written in **Brainfuck and XAX only**. Module code is an XAX carrier
-  (`module/pixel_photos_module.xax`); the backup policy is Brainfuck compiled with BBC
-  (`policy/`, `module/libppepolicy.so`). Add no other source language to this repository.
-- Build and porting helpers are transport tooling: they live in the git-ignored `build/` folder
-  (`build/build.sh`), never in a commit.
+Canonical: https://github.com/MrxSiN/.github/blob/main/ECOSYSTEM_POLICY.md (verify current version).
 
-## No hard-coded Photos names
-- Never hard-code obfuscated Google Photos names (classes, methods, fields, builder letters,
-  stack-trace allowlists) anywhere in the project.
-- Find every Photos symbol at runtime: DexKit rules (anchored on strings, kept class names,
-  signatures, enum constant names), the declared type of a field on a class already found,
-  or a protobuf field number read from the message's own message info.
-- A symbol that is not found stays missing and its feature fails closed (logged, pass-through).
-- Kept (non-obfuscated) framework, SDK and protobuf runtime names are fine.
+## Universal rules
 
-## Core principles (SOLID)
-- **Single Responsibility:** a function or module has one, and only one, reason to change.
-- **Open/Closed:** open for extension, closed for modification.
-- **Liskov Substitution:** subtypes must be substitutable for their base types.
-- **Interface Segregation:** clients do not depend on interfaces they do not use.
-- **Dependency Inversion:** depend on abstractions, not on concrete implementations.
+- **Authority:** All humans, agents and automation MUST follow this policy, applicable project/family rules and scoped `AGENTS.md`. Local rules may strengthen but not weaken it; stop and ask on conflicts. Classify unknown repositories before development.
+- **Ownership:** XAX owns semantic graphs, verification, compilation, ABI and backends; BBC owns Brainfuck frontend, BFX and optimization; XAX-MCP owns MCP transport, tools, permissions and agent integration. Consumers own domain logic. No duplicated toolchains, reversed ownership or circular dependencies.
+- **Languages:** New/replaced production logic MUST use the project's designated XAX/Brainfuck architecture. Existing legacy code is not permission to extend it. No alternative language, hidden executable tooling or generated-source workaround. Assets, declarative formats and authorized retained code follow project rules.
+- **No hardcoding:** Discover, derive or configure dynamic values; prohibit secrets, machine/toolchain paths, device IDs, obfuscated host symbols, brittle offsets, undocumented magic numbers, duplicated settings and assumed capabilities. Validate discovery; reject ambiguity safely. Define documented invariant specification/ABI/protocol constants, stable public identifiers, test fixtures and exact dependency pins once; never disguise dynamic values as constants.
+- **Upstream issue → STOP → ASK:** If required XAX, BBC or XAX-MCP functionality is missing, unsupported, incomplete, incorrect or regressed, verify against latest upstream, identify its owner, search existing reports and open an issue (or reference/update an equivalent one). Include exact SHAs, reproduction, expected/actual behavior, evidence and impact. Record the URL, mark the entire task `BLOCKED-UPSTREAM`, stop implementation and ask the owner whether to continue. No automatic fixes, shims, private patches, language fallback, feature omission or downgrades. If reporting fails, supply proposed issue text and remain blocked; report security issues privately. Resume only with explicit recorded authorization; approval to resume does not waive other rules.
+- **Always latest, always pinned:** Every BBC/XAX consumer (and XAX-MCP where used) MUST use the latest official default-branch commit, pinned by exact SHA in an authoritative machine-readable manifest. Check upstream at task start, before completion and release; update pins, rebuild and verify actual artifact identities. No stale pins, floating refs or silent downgrades. Recheck and retest if upstream advances; stop if freshness is unverifiable. Incompatibility invokes the upstream stop rule. Historical pins are for labeled historical replay only.
+- **Three-repository development:** Any development task in XAX, BBC or XAX-MCP MUST include all three: obtain latest heads, read instructions/specs, assess impact, implement necessary changes in owning repos, synchronize pins/interfaces/docs/examples/artifacts and run relevant regression and integration tests. Record tested SHAs and justify unchanged repos; no artificial edits or commits. Use linked PRs and exact candidate SHAs for pre-merge integration; merge in dependency order, then repin to actual latest upstream heads, rebuild and reverify. Do not declare completion until all three are consistent and verified. Newly discovered upstream blockers trigger the stop rule even within an owner-requested task; explicit authorization to resolve a reported issue covers only that issue.
+- **Engineering:** Apply SOLID, DRY, KISS, YAGNI, Law of Demeter, Separation of Concerns and Boy Scout Rule. Prefer correctness, compatibility and safety before optimization; avoid scope creep. Measure performance against comparable baselines and verify behavior parity.
+- **Security:** Private vulnerability reporting, least privilege, input validation, sandbox integrity, sanitized logs and user privacy. No secret exposure, concealment, attestation spoofing or security bypass. Fail safely; preserve legitimate host behavior, fail closed for authorization/integrity checks.
+- **Evidence:** Record exact source/toolchain SHAs, artifact hashes, environment, commands, results and limitations. Distinguish EXECUTED, MEASURED, NOT RUN and BLOCKED; distinguish compile, emulator and physical-device results. Preserve historical evidence; no fabricated results or readiness claims based on builds alone. Verify provenance, signing and reproducibility where applicable.
+- **Git:** Work on branches; preserve unrelated edits. Use configured identity, plain commit/PR titles and no AI attribution. Link issues and PRs, document checks and blockers; owner reviews/merges. No direct default-branch pushes, force pushes, history rewrites or unauthorized releases. Update specs/docs at their authoritative source.
+- **Policy sync:** Keep applicable canonical sections in marked root `AGENTS.md` blocks; preserve and reconcile local instructions. Synchronize affected repos in linked PRs. Exceptions require explicit owner approval, scope, rationale, approval link and expiry/review condition; no self-approved exceptions or weakening security, evidence or integrity.
 
-## General practices
-- **DRY:** every piece of knowledge has one unambiguous representation.
-- **KISS:** keep it simple; avoid unnecessary cleverness.
-- **YAGNI:** do not add functionality until it is necessary.
-- **Law of Demeter:** talk only to immediate friends, not to the innards of other objects.
-- **Boy Scout Rule:** leave the code cleaner than you found it.
-- **Separation of Concerns:** each part addresses one concern.
+## Family: Android runtime modules
+- Preserve host behavior outside enabled features, package/signing identity, settings, recovery and clean rollback. Validate host compatibility; reject ambiguous discovery, contain failures and protect user data.
+- Keep hot paths bounded; minimize allocations, reflection, IPC and blocking. Test affected host versions on physical devices, including disablement and recovery; no device-acceptance claims from desk tests.
 
-<!-- ecosystem-policy v1 (2026-11-13): identical in every MrxSiN first-party repository. Change it everywhere in one coordinated set of PRs, never in one repository alone. -->
-## Ecosystem rules (v1)
+## Family: Pixel Evolved
+- Integrate with native host UI, settings and lifecycle; protect user data, persistent state and recovery. Contain feature failures; measure frame-sensitive work and test upgrades/disablement.
 
-Shared by MrxSiN's first-party repositories. Any other rule in this file that is stricter or more specific to this repository wins.
+## Project: PixelPhotosEvolved
+- Brainfuck backup policy and XAX module only; no alternative committed source language. Preserve original media, account privacy, backup integrity and reversible operations.
+- Verify policy parity, settings, generated artifacts and actual local/cloud effects and device behavior; no guessed host symbols.
 
-- **Who owns what.** XAX owns the semantic graph, verifier, compiler, ABIs, backends, targets and artifacts. BBC owns the Brainfuck frontend, BFX and Brainfuck-specific optimization. XAX-MCP owns MCP transport, tool schemas, sandbox and permissions. Dependencies point one way: consumers -> XAX-MCP / BBC -> XAX.
-- **New production logic** is XAX, or Brainfuck + XAX, wherever the toolchains reach the target; this repository's own language rules say where that is. Existing code in other languages is tracked migration debt, not permission to add more. Declarative config, assets, fixtures and licenses are not code to convert.
-- **Upstream first.** When a toolchain lacks something this repository needs: reproduce it on the toolchain's latest `main`, search its issues and PRs, then fix a small bounded gap with a PR in the owning repository, or open (or link) an issue for a large one and mark only the affected work blocked-upstream. No consumer-side shims, private toolchain forks or local toolchain patches.
-- **Pins.** Build against exact toolchain commits, recorded in one machine-readable place. Check the toolchains' latest commits before nontrivial work; move a pin by reviewed PR once checks pass, and write down why when an older pin stays.
-- **No hardcoding** of secrets, personal or machine paths, toolchain locations, obfuscated host names or version-specific offsets. Machine-local paths belong in your own `~/.claude/CLAUDE.md` or `CLAUDE.local.md`, never in the repository. Specification constants (opcodes, ABI layouts, protocol markers, security limits) are fine when named and documented.
-- **Design.** SOLID, DRY, KISS, YAGNI, Law of Demeter, Boy Scout Rule and Separation of Concerns, applied with judgment. They never override correctness, safety, verified state or evidence quality.
-- **Evidence.** Report only what actually ran: EXECUTED, MEASURED, NOT RUN or BLOCKED, with the reason. Emulator, Wine or qemu runs are not device runs. Never rewrite old evidence; add new.
-- **Git.** Work on a branch from the default branch and land it by pull request; the owner reviews and merges. No force-push to the default branch, no history rewrites. No AI attribution in commits, PRs or comments; commits use the repository's git identity. PR titles say what changed in plain words.
-- **Security.** Report vulnerabilities privately, never in a public issue. Never print or commit tokens.
-<!-- /ecosystem-policy v1 -->
+<!-- ecosystem-policy:end -->

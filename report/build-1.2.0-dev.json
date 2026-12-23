@@ -1,0 +1,18 @@
+{
+ "version": "1.2.0-dev",
+ "versionCode": 48,
+ "photos": "8.4.0.1038368332",
+ "storeRoot": "3e47c852ca6472cc684e58bc4e9f24181daf1b8eaf2790836bd2993d29c6ffcc",
+ "sha256": {
+  "module/pixel_photos_module.xax": "114ebd9a3ecefe285168868bf6d66a1778961b6e7d98f0da0db660395c157045",
+  "module/pixel_photos_module-unsigned.apk": "f10bf29f857ff784cc09083d71e7f3e4591d606bc4793e61c783e54ea0cab0bf",
+  "module/pixel_photos_module-signed.apk": "f021a784c7789bf9e7e83bb7504b666f2051ab1bd111ee47f7cc88f5c89ddfc4"
+ },
+ "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
+ "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
+ "toolchain": "XAX module SDK 890a96c (unchanged); BBC unchanged",
+ "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends",
+ "evidence": [
+  "docs/PEOPLE_CONTACTS.md#evidence"
+ ]
+}

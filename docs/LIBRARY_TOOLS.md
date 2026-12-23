@@ -416,6 +416,10 @@ confirms; nothing runs on its own.
   SHA256SUMS.txt` all OK; no partial file left. Fixed during this test: counters and layout are now restored from the
   journal after a restart. Originals can take about 90 s each.
 
+### People & Contacts (account menu, under Library Manager, 1.2.0-dev)
+
+Face groups linked to contacts, with the featured face photo as the contact picture: see [People & Contacts](PEOPLE_CONTACTS.md).
+
 ### Organize albums (removed 2026-11-20)
 - Taken out of the tools menu (the generator no longer runs): the Albums filter chip already offers "No album" and "In 2
   or more albums", and Add to album is in the selection sheet. Remove from album and add-to-several went with it. The
