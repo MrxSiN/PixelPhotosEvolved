@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"代表照片不可用"</string>
     <string name="ppe_43dbb803db8e">"联系人照片已是最新"</string>
     <string name="ppe_c92ee032d3e5">"无法备份当前联系人照片"</string>
-    <string name="ppe_1c2369a6486c">"在“通讯录”中点按“保存”以使用此照片"</string>
     <string name="ppe_bc3248827d46">"同步成功"</string>
     <string name="ppe_6e28aa709b0b">"没有原始照片的备份"</string>
-    <string name="ppe_fdba7bd1c536">"此联系人之前没有照片。你可以在“通讯录”中删除照片。"</string>
     <string name="ppe_cd1bc2ffe8c5">"“通讯录”应用不可用"</string>
     <string name="ppe_e179a54d3624">"全部同步"</string>
     <string name="ppe_d8fa92a4acc8">"所有已关联的联系人均已是最新"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"自动同步"</string>
     <string name="ppe_fae454a653b7">"{n} 个人脸组"</string>
     <string name="ppe_77c7b4909d39">"已允许"</string>
-    <string name="ppe_51beb8d1836d">"不可用：Google 相册无法写入联系人"</string>
     <string name="ppe_733006a4027e">"不兼容"</string>
     <string name="ppe_305b08eab700">"允许访问联系人"</string>
     <string name="ppe_e065f60ff521">"已恢复原始照片"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"由 Google 通讯录写入。请将 Google 通讯录添加到模块的作用域。"</string>
     <string name="ppe_793f699afcb2">"没有匹配的人物"</string>
     <string name="ppe_4210f2777a64">"搜索联系人"</string>
+    <string name="ppe_af126fd2549f">"通话名片"</string>
+    <string name="ppe_643e5b593a4b">"依次点按“通话名片”和“Google 相册”"</string>
+    <string name="ppe_df124a7ec538">"关联人物或精选照片发生变化时更新联系人照片"</string>
+    <string name="ppe_aa42fe1d7b8f">"备份关联"</string>
+    <string name="ppe_debb5de87e7a">"将关联和联系人的原始照片保存到文件"</string>
+    <string name="ppe_372426984701">"恢复关联"</string>
+    <string name="ppe_87789b318a0e">"从备份文件添加关联。当前关联保持不变"</string>
+    <string name="ppe_592279659b36">"已备份 {n} 个关联"</string>
+    <string name="ppe_ea2b9a63f04c">"已恢复 {n} 个关联"</string>
+    <string name="ppe_f868ec1cd0a1">"无法使用此文件"</string>
+    <string name="ppe_69073f327160">"没有可备份的关联"</string>
 </resources>

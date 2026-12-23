@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"Foto pilihan tidak tersedia"</string>
     <string name="ppe_43dbb803db8e">"Foto kenalan sudah terkini"</string>
     <string name="ppe_c92ee032d3e5">"Tidak dapat membuat sandaran foto kenalan semasa"</string>
-    <string name="ppe_1c2369a6486c">"Ketik Simpan dalam Kenalan untuk menggunakan foto ini"</string>
     <string name="ppe_bc3248827d46">"Penyegerakan berjaya"</string>
     <string name="ppe_6e28aa709b0b">"Tiada sandaran foto asal"</string>
-    <string name="ppe_fdba7bd1c536">"Kenalan ini tiada foto sebelum ini. Anda boleh mengalih keluar foto dalam Kenalan."</string>
     <string name="ppe_cd1bc2ffe8c5">"Apl Kenalan tidak tersedia"</string>
     <string name="ppe_e179a54d3624">"Segerakkan semua"</string>
     <string name="ppe_d8fa92a4acc8">"Semua kenalan yang dipautkan sudah terkini"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"Penyegerakan automatik"</string>
     <string name="ppe_fae454a653b7">"{n} kumpulan wajah"</string>
     <string name="ppe_77c7b4909d39">"Dibenarkan"</string>
-    <string name="ppe_51beb8d1836d">"Tidak tersedia: Foto tidak boleh menulis kenalan"</string>
     <string name="ppe_733006a4027e">"Tidak serasi"</string>
     <string name="ppe_305b08eab700">"Benarkan akses kenalan"</string>
     <string name="ppe_e065f60ff521">"Foto asal dipulihkan"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"Ditulis oleh Google Kenalan. Tambahkan Google Kenalan pada skop modul."</string>
     <string name="ppe_793f699afcb2">"Tiada orang yang sepadan"</string>
     <string name="ppe_4210f2777a64">"Cari kenalan"</string>
+    <string name="ppe_af126fd2549f">"Kad panggilan"</string>
+    <string name="ppe_643e5b593a4b">"Ketik Kad panggilan, kemudian Google Photos"</string>
+    <string name="ppe_df124a7ec538">"Mengemas kini foto kenalan apabila anda memautkan seseorang atau foto pilihan berubah"</string>
+    <string name="ppe_aa42fe1d7b8f">"Sandarkan pautan"</string>
+    <string name="ppe_debb5de87e7a">"Menyimpan pautan anda dan foto asal kenalan ke fail"</string>
+    <string name="ppe_372426984701">"Pulihkan pautan"</string>
+    <string name="ppe_87789b318a0e">"Menambah pautan daripada fail sandaran. Pautan semasa dikekalkan"</string>
+    <string name="ppe_592279659b36">"{n} pautan disandarkan"</string>
+    <string name="ppe_ea2b9a63f04c">"{n} pautan dipulihkan"</string>
+    <string name="ppe_f868ec1cd0a1">"Fail ini tidak dapat digunakan"</string>
+    <string name="ppe_69073f327160">"Tiada pautan untuk disandarkan"</string>
 </resources>

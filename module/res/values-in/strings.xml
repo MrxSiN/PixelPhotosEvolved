@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"Foto unggulan tidak tersedia"</string>
     <string name="ppe_43dbb803db8e">"Foto kontak sudah terbaru"</string>
     <string name="ppe_c92ee032d3e5">"Tidak dapat mencadangkan foto kontak saat ini"</string>
-    <string name="ppe_1c2369a6486c">"Ketuk Simpan di Kontak untuk menggunakan foto ini"</string>
     <string name="ppe_bc3248827d46">"Sinkronisasi berhasil"</string>
     <string name="ppe_6e28aa709b0b">"Tidak ada cadangan foto asli"</string>
-    <string name="ppe_fdba7bd1c536">"Kontak ini sebelumnya tidak memiliki foto. Anda dapat menghapus foto di Kontak."</string>
     <string name="ppe_cd1bc2ffe8c5">"Aplikasi Kontak tidak tersedia"</string>
     <string name="ppe_e179a54d3624">"Sinkronkan semua"</string>
     <string name="ppe_d8fa92a4acc8">"Semua kontak yang ditautkan sudah terbaru"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"Sinkronisasi otomatis"</string>
     <string name="ppe_fae454a653b7">"{n} grup wajah"</string>
     <string name="ppe_77c7b4909d39">"Diizinkan"</string>
-    <string name="ppe_51beb8d1836d">"Tidak tersedia: Foto tidak dapat menulis kontak"</string>
     <string name="ppe_733006a4027e">"Tidak kompatibel"</string>
     <string name="ppe_305b08eab700">"Izinkan akses kontak"</string>
     <string name="ppe_e065f60ff521">"Foto asli dipulihkan"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"Ditulis oleh Google Kontak. Tambahkan Google Kontak ke cakupan modul."</string>
     <string name="ppe_793f699afcb2">"Tidak ada orang yang cocok"</string>
     <string name="ppe_4210f2777a64">"Cari kontak"</string>
+    <string name="ppe_af126fd2549f">"Kartu kontak"</string>
+    <string name="ppe_643e5b593a4b">"Ketuk Kartu kontak, lalu Google Foto"</string>
+    <string name="ppe_df124a7ec538">"Memperbarui foto kontak saat Anda menautkan seseorang atau foto unggulan berubah"</string>
+    <string name="ppe_aa42fe1d7b8f">"Cadangkan tautan"</string>
+    <string name="ppe_debb5de87e7a">"Menyimpan tautan dan foto kontak asli ke file"</string>
+    <string name="ppe_372426984701">"Pulihkan tautan"</string>
+    <string name="ppe_87789b318a0e">"Menambahkan tautan dari file cadangan. Tautan saat ini tetap ada"</string>
+    <string name="ppe_592279659b36">"{n} tautan dicadangkan"</string>
+    <string name="ppe_ea2b9a63f04c">"{n} tautan dipulihkan"</string>
+    <string name="ppe_f868ec1cd0a1">"Tidak dapat menggunakan file ini"</string>
+    <string name="ppe_69073f327160">"Tidak ada tautan untuk dicadangkan"</string>
 </resources>

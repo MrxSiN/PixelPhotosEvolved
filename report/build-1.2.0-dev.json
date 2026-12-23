@@ -2,17 +2,20 @@
  "version": "1.2.0-dev",
  "versionCode": 48,
  "photos": "8.4.0.1038368332",
- "storeRoot": "3e47c852ca6472cc684e58bc4e9f24181daf1b8eaf2790836bd2993d29c6ffcc",
+ "storeRoot": "6fb08b51c76f80ed2f0388e22792e66e2139dbe7c4a9d4c72800b9dbef7ae61b",
  "sha256": {
-  "module/pixel_photos_module.xax": "114ebd9a3ecefe285168868bf6d66a1778961b6e7d98f0da0db660395c157045",
-  "module/pixel_photos_module-unsigned.apk": "f10bf29f857ff784cc09083d71e7f3e4591d606bc4793e61c783e54ea0cab0bf",
-  "module/pixel_photos_module-signed.apk": "f021a784c7789bf9e7e83bb7504b666f2051ab1bd111ee47f7cc88f5c89ddfc4"
+  "module/pixel_photos_module.xax": "23f9003639aee20b5cf94afbe7b9074b788159f8cd32faf7d8ceb3b90ca42af0",
+  "module/pixel_photos_module-unsigned.apk": "b29cb56bdc91b22f1a78b0c13f8da3c495596c3dd2c79a0a5a01a833fb743f2a",
+  "module/pixel_photos_module-signed.apk": "094d7c748a5a2577683c80ffca3421b1a676fe97717adb66249625062c90f25f"
  },
  "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
  "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
- "toolchain": "XAX module SDK e1920f9 (release 0059) and BBC 1999904; module and policy byte-identical to the 890a96c / b1c7e0f build tested on the device",
- "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends",
+ "toolchain": "XAX module SDK e1920f9 (release 0059) and BBC 1999904; upstream heads checked 2026-12-23",
+ "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends; it is a page of the account menu with its motion, all PPE pages share one 300 ms transition, the contact picker has pictures and a link animation, sheets close with a swipe down, the row is hidden without Google Contacts, optional automatic sync, links backup and restore; Phone by Google added as an optional third scope, where a hook opens the linked person in the calling-card photo sheet",
  "evidence": [
-  "docs/PEOPLE_CONTACTS.md#evidence"
+  "docs/PEOPLE_CONTACTS.md#evidence",
+  "docs/PEOPLE_CONTACTS.md#evidence-options-sheet-page-opening-calling-card-pixel-8-pro-android-17-photos-840-google-contacts-494-phone-by-google-250-dark-theme-2026-12-23-storeroot-13b576bf",
+  "docs/PEOPLE_CONTACTS.md#evidence-page-motion-swipe-automatic-sync-links-backup-pixel-8-pro-android-17-photos-840-google-contacts-494-dark-theme-2026-12-23-storeroot-24fad6c7",
+  "docs/PEOPLE_CONTACTS.md#evidence-page-timing-and-the-contact-picker-pixel-8-pro-android-17-photos-840-dark-theme-2026-12-23-storeroot-6fb08b51"
  ]
 }

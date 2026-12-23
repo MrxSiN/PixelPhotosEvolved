@@ -3,8 +3,13 @@
 Link a Google Photos face group (People & pets) to a phone contact and use the group's featured face photo as the
 contact's picture. Photos' account menu > Pixel Photos Evolved > **People & Contacts** (under Library Manager).
 The module needs **Google Photos and Google Contacts** in its scope: Google Contacts is the app that writes the photo.
+Without Google Contacts the row is not shown (see [When the row is hidden](#when-the-row-is-hidden)).
+**Phone by Google** is optional: with it, the calling-card editor opens the linked person's photos (see below).
 
-Generator: `build/tools/ui192.py` (strings `build/tools/ui192_strings.py`). Everything below was checked on the Pixel 8
+Generators: `build/tools/ui192.py` (strings `build/tools/ui192_strings.py`), then `build/tools/ui194.py` for the options
+sheet and the calling card, then `build/tools/ui195.py` for the page motion, swipe to dismiss, the provider writer, automatic
+sync, the hidden row and the links backup, then `build/tools/ui196.py` for the shared page timing, the switch in the options
+sheet and the contact picker. Everything below was checked on the Pixel 8
 Pro with Google Photos 8.4.0 (versionCode 52841751) and Google Contacts 4.94 on 2026-12-19, unless it says NOT RUN.
 
 ## What Photos keeps about face groups
@@ -42,31 +47,65 @@ Checked with `dumpsys package` on Photos 8.4:
   own component with its own contacts permission would need component support in the XAX Android target first.
 
 Google Contacts declares and holds WRITE_CONTACTS, and it is the module's second scope (`META-INF/xposed/scope.list`:
-`com.google.android.apps.photos`, `com.google.android.contacts`). **Sync contact photo** starts `ACTION_EDIT` on the
-linked contact's lookup URI, for a result, aimed at Google Contacts, with the photo bytes in the extra
-`io.github.mrxsin.pixelphotosevolved.people.PHOTO` (empty bytes = remove the photo). In Google Contacts one hook on
-`Activity.onCreate` (exception mode protective) handles that extra:
-- it acts only when `getCallingPackage()` is `com.google.android.apps.photos`. The system sets that from the caller's uid
-  for a request started for a result, so another app cannot use the hook (checked: the same intent sent from `adb` is
-  logged "photo request not from Google Photos, ignored" and the photo stays as it was);
+`com.google.android.apps.photos`, `com.google.android.contacts`, `com.google.android.dialer`). PPE asks it through a call to
+one of Google Contacts' own exported content providers: method `io.github.mrxsin.pixelphotosevolved.people`, argument
+`ping` or `write`, extras `uri` (the linked contact's lookup URI) and `photo` (image bytes; empty = remove the photo). No
+screen opens. PPE finds the provider at run time: it lists the exported providers of the installed Google Contacts and keeps
+the first one that answers `ping`. In Google Contacts one hook on `ContentProvider.call` (exception mode protective) handles
+that method and passes every other call on unchanged:
+- it acts only when the packages of `Binder.getCallingUid()` contain `com.google.android.apps.photos`. The system sets that
+  uid, so another app cannot use the hook ("photo request not from Google Photos, ignored");
 - it picks the contact's raw contact (a Google account's first, else a local one such as the profile, else the first),
   checks that the bytes decode as an image, and writes them as that raw contact's Photo row (`data15`, primary and super
   primary; an existing Photo row is updated, an empty request deletes it). The Contacts Provider makes the thumbnail and
-  display photo in the same call and the change syncs like an edit in the app;
-- it sets RESULT_OK and finishes the activity before it is shown.
+  display photo in the same call and the change syncs like an edit in the app.
 
-The user's tap on **Sync contact photo**, **Restore original photo** or the confirmed **Sync all** is the consent for each
-write. Back on the page, PPE reads the contact's `photo_id` and `photo_file_id`: only a change there counts as success
+The user's tap on **Sync contact photo**, **Restore original photo** or the confirmed **Sync all**, or the **Automatic sync**
+switch, is the consent for each write. After the call, PPE reads the contact's `photo_id` and `photo_file_id`: only a change there counts as success
 ("Photo synced"); otherwise the row says "Photo not applied".
 
 Why not the Contacts editor: Google Contacts 4.94 drops a Photo row passed as `ContactsContract.Intents.Insert.DATA` in
 both its quick editor and its full editor (checked: the editors open without the new photo, and the profile's photo ids
-did not change after Save). Without Google Contacts in the module's scope, Sync therefore opens that editor and the row
-ends at "Photo not applied". When Google Contacts is not installed, any other editor gets the photo as `Insert.DATA`
-(NOT RUN). `ACTION_ATTACH_DATA` makes the user pick the contact again, so it is not used.
+did not change after Save). `ACTION_ATTACH_DATA` makes the user pick the contact again. Builds before this one started the
+editor with an extra that the hook picked up; that needed Photos in front, so it could not work for automatic sync.
 
-**Automatic sync** (writes without a tap) is not added; the page reports it as not available. A linked person whose
-featured photo URL changed since the last sync is marked **Featured photo changed** and is in **Needs sync** and **Sync all**.
+## Automatic sync
+
+A switch at the top of the overflow sheet, off by default (preference `people_auto_sync`). When it is on, PPE syncs without a tap:
+- links that were never synced, and links whose featured photo URL changed since the last sync (**Needs sync**);
+- after a person is linked, when the page loads, when the switch is turned on, and when Photos comes to the front (at most
+  every 15 minutes, 5 seconds after the start).
+
+It does not touch a contact photo that was changed by hand or an original that was restored. Each featured photo is tried
+once per run of Photos, so a failing one cannot loop (after a network failure it is tried again when Photos has restarted). Every sync follows the steps below, with the backup of the original
+first. Photos has to run: there is no background job while Photos is closed.
+
+## When the row is hidden
+
+PPE cannot read the module's scope, so it asks Google Contacts (`ping`) each time the account menu is built. Without an answer
+the **People & Contacts** row is hidden and nothing is loaded or synced; links stay stored. The last answer is kept in
+`people_contacts_seen`, so the row does not flicker. After Google Contacts is added to the scope it has to restart once (force
+stop it, or restart the phone) before it answers.
+
+## Back up and restore links
+
+Overflow button > **Back up links** saves one JSON file where the user chooses, through Android's file picker.
+**Restore links** reads such a file. Use it after clearing Photos' data, reinstalling, or on a new phone.
+
+```
+{"ppe_people_links": 1, "links": [{"k": face group key, "m": mapping, "p": original contact photo, base64}]}
+```
+
+- It holds the links of the account Photos shows. The file contains contact names and photos and is not encrypted: keep it
+  private.
+- Restore adds links and never replaces one: a face group or a contact that is linked already is skipped. The file is limited to
+  64 MB, only the known mapping fields are taken, and an original must decode as an image. An unusable file says "Couldn't
+  use this file" and changes nothing.
+- A link stays "Photo synced" only when the contact still has the photo of that sync; otherwise it is linked and in **Needs
+  sync**. "Original photo restored" stays as it is. The original photos are written back, so **Restore original photo** works
+  after a restore.
+- The contact is found by its lookup key, as on every load. On another phone that works for contacts synced with the same
+  Google account.
 
 ## Mappings
 
@@ -98,8 +137,8 @@ mapping; the contact and any backup stay. **Remove all links and backups** delet
 4. First sync of this contact: its current full-size photo is saved to `files/ppe-people/<account>-<sha256(lookup key)>.jpg`
    (`none` when it has no photo). An existing backup file of that contact is never overwritten. If saving fails, the sync
    stops ("Couldn't back up the current contact photo").
-5. The pending apply is recorded and the request goes to Google Contacts, which writes the photo and returns.
-6. Back in Photos (`ActivityLifecycleCallbacks.onActivityResumed`, registered once): the page reloads and the photo key
+5. The pending apply is recorded and the request goes to Google Contacts, which writes the photo and answers.
+6. The page reloads and the photo key
    decides between "Photo synced" and "Photo not applied". A "not applied" row is checked again on every load for 10
    minutes and turns into "Photo synced" if a write arrives late.
 
@@ -112,6 +151,36 @@ All work runs on one background thread per page (never two at once); every worke
 never ends Photos. Logs (`PixelPhotosEvolved`, in both apps) carry counts and states only, never names, numbers or keys; a
 failure logs only the exception's class (`People & Contacts failed: <class>`), because messages can contain a contact URI.
 Sync, Restore and Link say "Contact permissions required" when Photos may not read contacts.
+
+## Calling card: straight to the person's photos
+
+For a contact with a synced photo, **Calling card** > **Google Photos** opens that person's photos instead of the overview.
+**Calling card** in the person's sheet opens the contact in the contacts app with the hint "Tap Calling card, then Google
+Photos"; starting from Google Contacts works the same. PPE picks no photo and saves no card.
+
+Phone's **Google Photos** button does not open the Photos app. It opens Phone's own `GooglePhotosBottomSheetActivity`,
+which gets the library from Google's server and lists the named people under **People & pets**.
+
+1. **In Photos**, every load of the People & Contacts page writes `{contact name: face group name}` for the links in state
+   "Photo synced" to `<cache>/<path>/ppe-people.json`, where `<path>` is the first `cache-path` of Photos' own
+   `FileProvider`, read from its metadata at run time. Contact names are trimmed, with single spaces, in lower case. Two
+   linked contacts with one name, unnamed groups and names used by two groups are left out. Phone alone gets read access
+   (persistable, so it survives a restart once Phone has used it). Without synced links the file is deleted.
+2. **In Phone**, one hook before `OnboardingFlowActivity.onCreate` reads the contact's name from field 1 of the launch
+   argument (`OnboardingFlowArgument`, protobuf) and looks it up on a background thread. The launch is not changed.
+3. A hook after `GooglePhotosBottomSheetActivity.onCreate` acts only when the calling-card editor started the sheet and the
+   name was found. It reads the sheet's own accessibility nodes (public `AccessibilityNodeInfo` calls, no obfuscated
+   names) and taps the person's tile. If the person is not among the first tiles it opens the people list and pages
+   through it. It works from the tiles' structure, not their language, and stops at the first hit, at the end of the list,
+   when the sheet closes, or after 150 steps. **Back** goes to the people
+   list, then to the overview, and nothing is opened again.
+
+Every hook is contained: without the file, the grant or a match, Phone behaves as it does without PPE.
+
+Limits: Open the People & Contacts page once after installing, and after a restart if Phone had not used the file yet. The
+match is by name on both sides, so another contact with exactly the same name opens the same person. The links are those of
+the account Photos shows; Phone's sheet uses the account of the contact card. If Android clears Photos' cache, open the
+page again.
 
 ## Suggestions
 
@@ -139,17 +208,28 @@ account menu, Photos' own icons, colours from Photos' theme (so it follows light
 - The row's sheet: the featured face and the contact's picture joined by a link icon, the name, the contact and status,
   the main action as a large button (Sync contact photo, or Link to contact) and the other actions as one group, Unlink
   in the error colour.
-- The contact picker is a sheet too: the person's name, a **Search contacts** field that filters names, numbers and
-  emails as you type, and two-line rows (name, then the suggestion or a phone number or email).
-- Diagnostics and **Remove all links and backups** sit at the end of the page.
-
-## Diagnostics on the page
+- The contact picker is an almost full-height sheet. On top, the person's face in a wavy shape and an open place (or the
+  contact linked now) with a link between them; the shapes slide together when the sheet opens and turn slowly. Suggestions are
+  large cards with the contact's picture and the reason. All other contacts follow as one list with their pictures, or a letter
+  on a colour when there is none. The **Search contacts** field floats at the bottom, above the keyboard, and filters names,
+  numbers and emails as you type.
+- A contact that belongs to another person is dimmed and has no link button; a tap says so and changes nothing.
+- After a pick the contact's picture flies from its place, meets the person's face in the middle, and "Linked to contact"
+  appears; then the sheet closes. The link is stored at the tap, not at the end of the motion.
+- The overflow button at the top right opens a sheet with **Automatic sync**, **Back up links**, **Restore links**, the diagnostics and **Remove all
+  links and backups**, so none is behind the list.
+- It is a page of the account menu with the same motion as every other PPE page (Backup, its Reclaim page, Library Manager, Compatibility):
+  Material's shared axis, 300 ms in all. The old page leaves in 90 ms, starting at the tap, then the new page is built and enters in
+  210 ms; Back reverses it. The list is loaded when the menu opens. The page enters with the first six people, and the rows up
+  to 100 are added in small steps after it has arrived, so a long list does not delay it.
+- The person's sheet, the contact picker and the options sheet follow a finger pulled down and close past a third of
+  their height or on a fast swipe. A list inside scrolls to its top first.
+## Diagnostics (overflow button)
 
 - People data: Compatible with the number of face groups, or Not compatible when Photos' table does not answer.
 - Contacts access: Allowed, or "Contact permissions required" (the **Allow contacts access** button in the summary card
   opens Photos' own permission dialog).
 - Contact photos: written by Google Contacts, with a reminder that it must be in the module's scope.
-- Automatic sync: not available (Photos cannot write contacts).
 
 ## Evidence (Pixel 8 Pro, Photos 8.4.0, Google Contacts 4.94, 2026-12-19, build 1.2.0-dev storeRoot 5eeeed7c…)
 
@@ -200,3 +280,72 @@ Report: faces looked low resolution.
   photo_file_id …165 → …166, stored photo 720x720, 48.5 KB (36–37 KB at the 1x fetch). It is still soft because of the source crop.
 
 NOT RUN: memory use with a long list scrolled fast (the loader keeps no cache beyond `ppeThFetchD`'s disk cache).
+
+## Evidence: options sheet, page opening, calling card (Pixel 8 Pro, Android 17, Photos 8.4.0, Google Contacts 4.94, Phone by Google 250, dark theme, 2026-12-23, storeRoot 13b576bf...)
+
+- EXECUTED: screen recording of the page opening: only the title until the load is done, then the whole page fades in; no
+  part moves and the remove button is no longer on the page.
+- EXECUTED: the overflow button opens the options sheet, also a second time; **Remove all links and backups** asks first, and
+  Cancel keeps all links.
+- EXECUTED: **Calling card** in the person's sheet opens the contact with the hint. **Calling card** > **Google Photos** opens
+  the linked person's photos: started from Photos and from Google Contacts, two people, both outside the first tiles.
+  About half a second after the sheet has loaded.
+- EXECUTED: Back returns to the people list and the overview; closing and reopening the sheet opens the person again; for a
+  contact without a link the overview stays untouched. No card was saved. No module failure in the log.
+- EXECUTED: Phone's read access is persistable and persisted after its first use (`dumpsys activity permissions`).
+- EXECUTED on the PC, module graph with a simulated sheet: a person near the end of 201 people, a person who is missing, seven
+  or fewer people, another language for "More", malformed launch arguments, same names.
+- NOT RUN: a phone restart; paging the people list on the phone; an existing calling card; choosing and saving a card; two
+  accounts; the light theme; other languages on the phone; Phone by Google not in the module's scope.
+
+## Evidence: page motion, swipe, automatic sync, links backup (Pixel 8 Pro, Android 17, Photos 8.4.0, Google Contacts 4.94, dark theme, 2026-12-23, storeRoot 24fad6c7...)
+
+Every contact write went to the phone owner's own profile, with the owner's approval. "One of 361" compares the photo ids of all contacts
+before and after. The items marked * ran on the build before the last one (storeRoot a011cf64...); the last build differs only
+in how the file picker's result is received.
+
+- EXECUTED*: screen recordings of the page and of Library Manager, opening and Back: the same slide and easing, and the page enters
+  with its list complete.
+- EXECUTED*: a pull down closes the person's sheet, the contact picker and the options sheet; a short slow pull does not; the
+  picker's list scrolls to its top before the sheet moves.
+- EXECUTED*: with Google Contacts not answering (it still ran the previous build) the row is hidden and nothing is loaded. After its restart
+  the row is back and the provider answers.
+- EXECUTED: automatic sync with the stored featured photo URL of one link changed on purpose: nothing with the switch off*; one of 361
+  after turning it on*; one of 361 five seconds after Photos started, without opening the menu.
+- EXECUTED: the same without network (sleeping phone): "featured photo unavailable", no contact changed, synced after the next start
+  of Photos.
+- EXECUTED: Restore original photo and Sync contact photo through the provider, both verified; automatic sync left the restored
+  original alone.
+- EXECUTED: Back up links: 12 links, equal to the stored ones, and 12 original photos, byte for byte. The build before saved an empty file:
+  Android 17 delivers results through `Activity.dispatchActivityResult` with six parameters, not five.
+- EXECUTED: Restore links: another JSON file says "Couldn't use this file" and changes nothing; the backup over existing links says "0
+  links restored" and changes nothing; after unlinking one person the link came back with its state, contact and original, and no
+  contact photo changed.
+- NOT RUN: Google Contacts really switched off in Vector's scope; restore after clearing Photos' data or on another phone; a real change
+  of a featured photo in Google Photos; automatic sync right after linking a new person; Sync all over several contacts; Android 13 to
+  16; two accounts; the light theme; the calling card on this build (its code is unchanged); a call from another app to the provider method.
+
+## Evidence: page timing and the contact picker (Pixel 8 Pro, Android 17, Photos 8.4.0, dark theme, 2026-12-23, storeRoot 6fb08b51...)
+
+Times are from screen recordings, one run per page: first to last visible motion.
+
+| Page | Open before | Open now | Back now |
+|---|---|---|---|
+| Backup | 357 ms | 314 ms | 292 ms |
+| Library Manager | 90 ms out + 400 ms in (set in code) | 90 ms out + 210 ms in (set in code); the page appears 124 ms after the touch, its end is hidden by content that loads | not separable |
+| Compatibility & diagnostics | about 458 ms | 288 ms | 281 ms |
+| People & Contacts | about 650 ms after the touch | 339 ms | 241 ms |
+| Photos settings (stock) | 275 ms | | 350 ms |
+| Free up space (stock) | 440 ms | | 374 ms |
+
+- MEASURED: the table. The longest gap between two frames while People & Contacts opens is 57 ms (building the page).
+- EXECUTED: Reclaim opens from Backup and Back returns to Backup, then to the menu; a double tap opens one page; two rows tapped at once
+  open the first one; Back during the first 90 ms closes the account menu, and the menu and page open normally afterwards.
+- EXECUTED: the rows after the first six arrive on their own; **Show more** adds the next ones.
+- EXECUTED: the Automatic sync switch in the overflow sheet turns off and on.
+- EXECUTED: picker: pictures and letters, scrolling, search with matches and without, swipe down to close, Back closes the keyboard, then the
+  sheet. A contact linked to another person is dimmed, and a tap says why and changes nothing.
+- EXECUTED: the phone owner's own profile picked again for the person it was already linked to: the link animation played, still 12 links.
+- EXECUTED: no crash of Photos in the log during these checks.
+- NOT RUN: linking a new contact with the new picker (it would write that contact's photo while automatic sync is on); the light theme;
+  TalkBack; a phone with animations switched off; Android 13 to 16.

@@ -437,10 +437,8 @@
     <string name="ppe_ab3a64826fbf">"Featured photo unavailable"</string>
     <string name="ppe_43dbb803db8e">"Contact photo is up to date"</string>
     <string name="ppe_c92ee032d3e5">"Couldn\'t back up the current contact photo"</string>
-    <string name="ppe_1c2369a6486c">"Tap Save in Contacts to use this photo"</string>
     <string name="ppe_bc3248827d46">"Synchronization successful"</string>
     <string name="ppe_6e28aa709b0b">"No backup of the original photo"</string>
-    <string name="ppe_fdba7bd1c536">"This contact had no photo before. You can remove the photo in Contacts."</string>
     <string name="ppe_cd1bc2ffe8c5">"Contacts app not available"</string>
     <string name="ppe_e179a54d3624">"Sync all"</string>
     <string name="ppe_d8fa92a4acc8">"All linked contacts are up to date"</string>
@@ -457,7 +455,6 @@
     <string name="ppe_084644b229ca">"Automatic sync"</string>
     <string name="ppe_fae454a653b7">"{n} face groups"</string>
     <string name="ppe_77c7b4909d39">"Allowed"</string>
-    <string name="ppe_51beb8d1836d">"Not available: Photos cannot write contacts"</string>
     <string name="ppe_733006a4027e">"Not compatible"</string>
     <string name="ppe_305b08eab700">"Allow contacts access"</string>
     <string name="ppe_e065f60ff521">"Original photo restored"</string>
@@ -466,4 +463,15 @@
     <string name="ppe_55e777c007d0">"Written by Google Contacts. Add Google Contacts to the module\'s scope."</string>
     <string name="ppe_793f699afcb2">"No matching people"</string>
     <string name="ppe_4210f2777a64">"Search contacts"</string>
+    <string name="ppe_af126fd2549f">"Calling card"</string>
+    <string name="ppe_643e5b593a4b">"Tap Calling card, then Google Photos"</string>
+    <string name="ppe_df124a7ec538">"Updates the contact photo when you link a person or the featured photo changes"</string>
+    <string name="ppe_aa42fe1d7b8f">"Back up links"</string>
+    <string name="ppe_debb5de87e7a">"Saves your links and the original contact photos to a file"</string>
+    <string name="ppe_372426984701">"Restore links"</string>
+    <string name="ppe_87789b318a0e">"Adds the links from a backup file. Current links stay"</string>
+    <string name="ppe_592279659b36">"{n} links backed up"</string>
+    <string name="ppe_ea2b9a63f04c">"{n} links restored"</string>
+    <string name="ppe_f868ec1cd0a1">"Couldn't use this file"</string>
+    <string name="ppe_69073f327160">"No links to back up"</string>
 </resources>

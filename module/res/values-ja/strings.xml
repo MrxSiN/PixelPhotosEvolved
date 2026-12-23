@@ -438,10 +438,8 @@
     <string name="ppe_ab3a64826fbf">"代表の写真は利用できません"</string>
     <string name="ppe_43dbb803db8e">"連絡先の写真は最新です"</string>
     <string name="ppe_c92ee032d3e5">"現在の連絡先の写真をバックアップできませんでした"</string>
-    <string name="ppe_1c2369a6486c">"連絡先で「保存」をタップしてこの写真を使用します"</string>
     <string name="ppe_bc3248827d46">"同期が完了しました"</string>
     <string name="ppe_6e28aa709b0b">"元の写真のバックアップはありません"</string>
-    <string name="ppe_fdba7bd1c536">"この連絡先には以前写真がありませんでした。連絡先アプリで写真を削除できます。"</string>
     <string name="ppe_cd1bc2ffe8c5">"連絡先アプリは利用できません"</string>
     <string name="ppe_e179a54d3624">"すべて同期"</string>
     <string name="ppe_d8fa92a4acc8">"リンク済みの連絡先はすべて最新です"</string>
@@ -458,7 +456,6 @@
     <string name="ppe_084644b229ca">"自動同期"</string>
     <string name="ppe_fae454a653b7">"顔グループ {n} 件"</string>
     <string name="ppe_77c7b4909d39">"許可済み"</string>
-    <string name="ppe_51beb8d1836d">"利用できません：フォトは連絡先に書き込めません"</string>
     <string name="ppe_733006a4027e">"非対応"</string>
     <string name="ppe_305b08eab700">"連絡先へのアクセスを許可"</string>
     <string name="ppe_e065f60ff521">"元の写真を復元しました"</string>
@@ -467,4 +464,15 @@
     <string name="ppe_55e777c007d0">"Google コンタクトが書き込みます。モジュールのスコープに Google コンタクトを追加してください。"</string>
     <string name="ppe_793f699afcb2">"一致する人物はいません"</string>
     <string name="ppe_4210f2777a64">"連絡先を検索"</string>
+    <string name="ppe_af126fd2549f">"コーリング カード"</string>
+    <string name="ppe_643e5b593a4b">"「コーリング カード」、「Google フォト」の順にタップしてください"</string>
+    <string name="ppe_df124a7ec538">"人物をリンクしたとき、またはカバー写真が変わったときに連絡先の写真を更新します"</string>
+    <string name="ppe_aa42fe1d7b8f">"リンクをバックアップ"</string>
+    <string name="ppe_debb5de87e7a">"リンクと連絡先の元の写真をファイルに保存します"</string>
+    <string name="ppe_372426984701">"リンクを復元"</string>
+    <string name="ppe_87789b318a0e">"バックアップ ファイルのリンクを追加します。現在のリンクはそのまま残ります"</string>
+    <string name="ppe_592279659b36">"{n} 件のリンクをバックアップしました"</string>
+    <string name="ppe_ea2b9a63f04c">"{n} 件のリンクを復元しました"</string>
+    <string name="ppe_f868ec1cd0a1">"このファイルは使用できませんでした"</string>
+    <string name="ppe_69073f327160">"バックアップするリンクがありません"</string>
 </resources>
