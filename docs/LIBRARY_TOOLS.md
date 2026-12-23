@@ -269,13 +269,13 @@ A tile still loading is a square grey cell, as in Photos (the rounded shape is o
     [Video Boost Reclaim](VIDEO_BOOST_RECLAIM.md)): one item at a time, journaled and resumable, download the original (a
     safe local copy stays until the item is done), delete the cloud copy and only its own Trash copy, upload the same
     bytes again with the Backup setting, then check Photos' records for the new copy's storage use. Progress, pause /
-    resume and History are on the Backup page's Reclaim card. The engine was video-only in three places (the safe copy's
+    resume and History are on the [Recover storage page](RECOVER_STORAGE.md) (since 1.2.0). The engine was video-only in three places (the safe copy's
     `.mp4` name, the MediaStore video table and `video/mp4` it is published with, and the upload's `video/mp4`); they now
     come from the item (extension and MIME type from its file name; Video Boost items keep the old values). New copies
     leave their albums, shared links and edits behind, which the dialog says.
   - **Move to trash** runs Photos' MoveToTrash for each item (device and Google Account), as the viewer's Trash.
-  - Nothing starts while a reclaim is running or can be resumed (the dialog says so). The toast names where progress is:
-    Backup > Video Boost Storage Reclaim.
+  - Nothing starts while a reclaim is running or can be resumed (the dialog says so). The toast says to follow it on the
+    Recover storage page.
   - Run on the phone on ONE item (2026-11-18/19, Photos 8.1): `P1374376-ANIMATION.gif`, 3,391,061 bytes, charged 3,391,061.
     Download, cloud + own-Trash delete and MediaStore publish worked; PPE's finalization then failed with
     `NON_MATCHING_GAIA_BACKEND_GAIA_ID_INVALID`, because the owner-verifier hook looked the class up by a 7.98 name that

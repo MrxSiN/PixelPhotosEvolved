@@ -4,7 +4,7 @@ Release **1.1.1 / 37** on Google Photos **7.98.0.1007591100**.
 
 Videos processed with Video Boost count toward your Google Account storage, even when an
 unlimited backup option is on. Since 1.1.4 the same engine also re-uploads ordinary photos and videos that use
-storage, started from Library Manager's **Recover storage** (see [Library Manager](LIBRARY_TOOLS.md)); their file
+storage, from their own page: [Recover storage](RECOVER_STORAGE.md). This page shows Video Boost jobs only. Their file
 name, MediaStore table and MIME type come from the item. Reclaim downloads each selected video, deletes its cloud copy
 (also from Trash) and uploads the same bytes again with your Backup setting, so the new copy
 stops using storage. Reuploaded videos keep their full quality but lose their Video Boost tags

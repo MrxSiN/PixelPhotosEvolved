@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. Memeriksa bahwa video tidak memakai penyimpanan"</string>
     <string name="ppe_cdc5dfb6437c">"Tentang klaim"</string>
     <string name="ppe_d31e02f0368f">"Akun berubah. Pindai lagi."</string>
-    <string name="ppe_c90184bfcde2">"Akun berubah. Beralih kembali untuk melanjutkan. Video Anda aman."</string>
     <string name="ppe_a733b809d2f1">"Aktif"</string>
     <string name="ppe_cf43ca99c17c">"Tambahkan detail ke log sistem untuk pemecahan masalah"</string>
     <string name="ppe_1a2ee2a45a2c">"Semua video Video Boost sudah tidak memakai penyimpanan."</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"Jeda klaim sebelum memindai."</string>
     <string name="ppe_aaaa45f3cca7">"Dijeda "</string>
     <string name="ppe_7eba52823d13">"Dijeda. "</string>
-    <string name="ppe_03144ff5ba8b">"Dijeda. Ketuk Lanjutkan untuk melanjutkan. Video Anda aman."</string>
-    <string name="ppe_78f2228b48d2">"Dijeda. Video Anda aman."</string>
     <string name="ppe_4aaae4f37a47">"Menjeda setelah langkah ini"</string>
     <string name="ppe_b84f94cd14b4">"Foto belum mengonfirmasi penghapusan. Ketuk Lanjutkan untuk mencoba lagi."</string>
-    <string name="ppe_8c98d6616f0b">"Foto belum menemukan salinan baru. Video Anda aman."</string>
     <string name="ppe_39d289614162">"Foto masih mengindeks salinan baru. Ketuk Lanjutkan sebentar lagi."</string>
     <string name="ppe_a7144b792a3f">"Foto masih menyinkronkan. Ketuk Lanjutkan setelah selesai."</string>
     <string name="ppe_f3345cfc771c">"Model Pixel"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"Tampilkan video yang tidak memakai penyimpanan"</string>
     <string name="ppe_6e270fe5fe32">"Tampilkan video yang memakai penyimpanan"</string>
     <string name="ppe_4455a32fa5be">"Terkecil dulu"</string>
-    <string name="ppe_b911276d94e3">"Terjadi masalah. Video Anda aman. Periksa koneksi Anda, lalu ketuk Lanjutkan."</string>
     <string name="ppe_c9b3416957a6">"Urutkan dan filter"</string>
     <string name="ppe_7a2cad249efc">"Menyamar sebagai model Pixel pilihan untuk mengaktifkan pencadangan tanpa batas dalam kualitas Penghemat penyimpanan"</string>
     <string name="ppe_6f636fe73e8c">"Menyamar sebagai Pixel XL asli untuk mengaktifkan pencadangan foto dan video tanpa batas dalam kualitas asli"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"Salinan baru berubah. Dihentikan. Video Anda aman."</string>
     <string name="ppe_afa65caf505d">"Pemeriksaan status tidak selesai. Google Foto memakai perilaku standarnya."</string>
     <string name="ppe_c4e2a85de97d">"Versi Google Foto ini tidak didukung."</string>
-    <string name="ppe_20d2c3dfb958">"Video ini berubah. Pindai lagi."</string>
     <string name="ppe_5f595ce483cd">"Video ini tidak ada lagi di galeri Anda. Tidak ada yang dihapus."</string>
     <string name="ppe_217c031aa4cc">"Aktifkan pencadangan Google Foto terlebih dahulu."</string>
     <string name="ppe_1eecf8af357d">"Aktifkan Kualitas Asli Tanpa Batas, lalu mulai ulang Foto."</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"Memakai "</string>
     <string name="ppe_b7112e8cfbc6">"Memakai penyimpanan: "</string>
     <string name="ppe_2da600bf9404">"Versi"</string>
-    <string name="ppe_4779e0153266">"Video "</string>
     <string name="ppe_080a5f40e846">"Klaim Ulang Penyimpanan Video Boost"</string>
     <string name="ppe_0d7350ad045c">"Status Video Boost"</string>
     <string name="ppe_6aed05d92998">"Upload Video Boost"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"Pengelola Pustaka"</string>
     <string name="ppe_56e3badc4e6c">"Muat ulang"</string>
     <string name="ppe_e7ee9622a2cb">"{n} item yang dipilih menggunakan {size} penyimpanan Anda."</string>
-    <string name="ppe_34603d4a2a50">"Upload ulang mempertahankan item: setiap item didownload, dihapus dari Google Foto (juga dari Sampah), lalu diupload lagi dengan setelan Cadangan Anda, sehingga salinan baru tidak menggunakan penyimpanan. Salinan baru tidak membawa album, link bersama, dan editannya. Satu per satu; pantau di halaman Cadangan."</string>
     <string name="ppe_bca36e436287">"Upload ulang"</string>
     <string name="ppe_5d33d2a5a391">"Tidak ada item yang dipilih yang menggunakan penyimpanan."</string>
-    <string name="ppe_32ad51fc90bb">"Pemulihan sedang berjalan atau dijeda. Selesaikan dulu di halaman Cadangan."</string>
     <string name="ppe_c3254da5d3e1">"{n} item dipindahkan ke sampah"</string>
-    <string name="ppe_c26a6822056b">"Memulihkan penyimpanan untuk 1 item. Progres: Cadangan &gt; Klaim Ulang Penyimpanan Video Boost."</string>
-    <string name="ppe_fefd87b767fc">"Memulihkan penyimpanan untuk {n} item. Progres: Cadangan &gt; Klaim Ulang Penyimpanan Video Boost."</string>
     <string name="ppe_e00ac23f2ac2">"Jenis"</string>
     <string name="ppe_8cb2cddf35a7">"Jenis apa pun"</string>
     <string name="ppe_597b6356e6ce">"Screenshot"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"{n} tautan dipulihkan"</string>
     <string name="ppe_f868ec1cd0a1">"Tidak dapat menggunakan file ini"</string>
     <string name="ppe_69073f327160">"Tidak ada tautan untuk dicadangkan"</string>
+    <string name="ppe_bb71faf0b4c9">"Upload ulang foto dan video yang memakai penyimpanan Anda agar salinan barunya tidak memakai penyimpanan."</string>
+    <string name="ppe_88607f67eb96">"Mencari foto dan video yang memakai penyimpanan Anda"</string>
+    <string name="ppe_241c0141d93b">"Tidak ada foto atau video di galeri Anda yang memakai penyimpanan."</string>
+    <string name="ppe_e185048ce3c0">"Periksa lagi"</string>
+    <string name="ppe_decbe8825476">"Ketuk item untuk memilih"</string>
+    <string name="ppe_4919143c0314">"Selesaikan dulu pemulihan penyimpanan di halamannya."</string>
+    <string name="ppe_d42df5152ce1">"Selesaikan dulu tugas Video Boost di halamannya."</string>
+    <string name="ppe_90ccd6497400">"Histori"</string>
+    <string name="ppe_9658484889f1">"Memulihkan 1 item. Pantau di halaman Pulihkan penyimpanan."</string>
+    <string name="ppe_44c8ebc2d394">"Memulihkan {n} item. Pantau di halaman Pulihkan penyimpanan."</string>
+    <string name="ppe_286a3c7487dd">"Upload ulang mempertahankan item: setiap item didownload, dihapus dari Google Foto (juga dari Sampah), lalu diupload lagi dengan setelan Cadangan Anda, sehingga salinan baru tidak menggunakan penyimpanan. Salinan baru tidak membawa album, link bersama, dan editannya. Satu per satu; pantau di halaman Pulihkan penyimpanan."</string>
+    <string name="ppe_284e12472db8">"Item "</string>
+    <string name="ppe_182ee7506d68">"Terjadi masalah. File Anda aman. Periksa koneksi Anda, lalu ketuk Lanjutkan."</string>
+    <string name="ppe_4352e6ab2c52">"Akun berubah. Beralih kembali untuk melanjutkan. File Anda aman."</string>
+    <string name="ppe_7199c7b42a1c">"Dijeda. File Anda aman."</string>
+    <string name="ppe_33af02d3bc6a">"Item ini berubah. Periksa lagi."</string>
+    <string name="ppe_2bb77a4ce7aa">"Foto belum menemukan salinan baru. File Anda aman."</string>
+    <string name="ppe_bb75e0adb894">"Dijeda. Ketuk Lanjutkan untuk melanjutkan. File Anda aman."</string>
 </resources>

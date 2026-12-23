@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. Menyemak bahawa video tidak menggunakan storan"</string>
     <string name="ppe_cdc5dfb6437c">"Perihal tuntutan"</string>
     <string name="ppe_d31e02f0368f">"Akaun berubah. Imbas semula."</string>
-    <string name="ppe_c90184bfcde2">"Akaun berubah. Tukar semula untuk menyambung. Video anda selamat."</string>
     <string name="ppe_a733b809d2f1">"Aktif"</string>
     <string name="ppe_cf43ca99c17c">"Tambahkan butiran pada log sistem untuk penyelesaian masalah"</string>
     <string name="ppe_1a2ee2a45a2c">"Semua video Video Boost sudah tidak menggunakan storan."</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"Jeda tuntutan sebelum mengimbas."</string>
     <string name="ppe_aaaa45f3cca7">"Dijeda "</string>
     <string name="ppe_7eba52823d13">"Dijeda. "</string>
-    <string name="ppe_03144ff5ba8b">"Dijeda. Ketik Sambung semula untuk meneruskan. Video anda selamat."</string>
-    <string name="ppe_78f2228b48d2">"Dijeda. Video anda selamat."</string>
     <string name="ppe_4aaae4f37a47">"Menjeda selepas langkah ini"</string>
     <string name="ppe_b84f94cd14b4">"Foto belum mengesahkan pemadaman. Ketik Sambung semula untuk mencuba lagi."</string>
-    <string name="ppe_8c98d6616f0b">"Foto belum menemui salinan baharu. Video anda selamat."</string>
     <string name="ppe_39d289614162">"Foto masih mengindeks salinan baharu. Ketik Sambung semula sebentar lagi."</string>
     <string name="ppe_a7144b792a3f">"Foto masih menyegerak. Ketik Sambung semula apabila selesai."</string>
     <string name="ppe_f3345cfc771c">"Model Pixel"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"Tunjukkan video yang tidak menggunakan storan"</string>
     <string name="ppe_6e270fe5fe32">"Tunjukkan video yang menggunakan storan"</string>
     <string name="ppe_4455a32fa5be">"Terkecil dahulu"</string>
-    <string name="ppe_b911276d94e3">"Ada masalah. Video anda selamat. Semak sambungan anda, kemudian ketik Sambung semula."</string>
     <string name="ppe_c9b3416957a6">"Isih dan tapis"</string>
     <string name="ppe_7a2cad249efc">"Menyamar sebagai model Pixel yang dipilih untuk mendayakan sandaran tanpa had dalam kualiti Penjimat storan"</string>
     <string name="ppe_6f636fe73e8c">"Menyamar sebagai Pixel XL asal untuk mendayakan sandaran foto dan video tanpa had dalam kualiti asal"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"Salinan baharu berubah. Dihentikan. Video anda selamat."</string>
     <string name="ppe_afa65caf505d">"Semakan status tidak selesai. Google Foto menggunakan tingkah laku standardnya."</string>
     <string name="ppe_c4e2a85de97d">"Versi Google Foto ini tidak disokong."</string>
-    <string name="ppe_20d2c3dfb958">"Video ini berubah. Imbas semula."</string>
     <string name="ppe_5f595ce483cd">"Video ini tiada lagi dalam pustaka anda. Tiada apa-apa dipadamkan."</string>
     <string name="ppe_217c031aa4cc">"Hidupkan sandaran Google Foto dahulu."</string>
     <string name="ppe_1eecf8af357d">"Hidupkan Kualiti Asal Tanpa Had, kemudian mulakan semula Foto."</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"Menggunakan "</string>
     <string name="ppe_b7112e8cfbc6">"Menggunakan storan: "</string>
     <string name="ppe_2da600bf9404">"Versi"</string>
-    <string name="ppe_4779e0153266">"Video "</string>
     <string name="ppe_080a5f40e846">"Tuntut Semula Storan Video Boost"</string>
     <string name="ppe_0d7350ad045c">"Status Video Boost"</string>
     <string name="ppe_6aed05d92998">"Muat naik Video Boost"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"Pengurus Pustaka"</string>
     <string name="ppe_56e3badc4e6c">"Muat semula"</string>
     <string name="ppe_e7ee9622a2cb">"{n} item yang dipilih menggunakan {size} storan anda."</string>
-    <string name="ppe_34603d4a2a50">"Muat naik semula mengekalkan item: setiap item dimuat turun, dipadamkan daripada Google Photos (juga daripada Sampah) dan dimuat naik semula dengan tetapan Sandaran anda, jadi salinan baharu tidak menggunakan storan. Salinan baharu tidak membawa album, pautan kongsi dan suntingannya. Satu demi satu; ikuti di halaman Sandaran."</string>
     <string name="ppe_bca36e436287">"Muat naik semula"</string>
     <string name="ppe_5d33d2a5a391">"Tiada item yang dipilih menggunakan storan."</string>
-    <string name="ppe_32ad51fc90bb">"Tuntutan semula sedang berjalan atau dijeda. Selesaikannya dahulu di halaman Sandaran."</string>
     <string name="ppe_c3254da5d3e1">"{n} item dialihkan ke sampah"</string>
-    <string name="ppe_c26a6822056b">"Memulihkan storan untuk 1 item. Kemajuan: Sandaran &gt; Tuntut Semula Storan Video Boost."</string>
-    <string name="ppe_fefd87b767fc">"Memulihkan storan untuk {n} item. Kemajuan: Sandaran &gt; Tuntut Semula Storan Video Boost."</string>
     <string name="ppe_e00ac23f2ac2">"Jenis"</string>
     <string name="ppe_8cb2cddf35a7">"Sebarang jenis"</string>
     <string name="ppe_597b6356e6ce">"Tangkapan skrin"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"{n} pautan dipulihkan"</string>
     <string name="ppe_f868ec1cd0a1">"Fail ini tidak dapat digunakan"</string>
     <string name="ppe_69073f327160">"Tiada pautan untuk disandarkan"</string>
+    <string name="ppe_bb71faf0b4c9">"Muat naik semula foto dan video yang menggunakan storan anda supaya salinan baharu tidak menggunakannya."</string>
+    <string name="ppe_88607f67eb96">"Mencari foto dan video yang menggunakan storan anda"</string>
+    <string name="ppe_241c0141d93b">"Tiada foto atau video dalam pustaka anda yang menggunakan storan."</string>
+    <string name="ppe_e185048ce3c0">"Semak semula"</string>
+    <string name="ppe_decbe8825476">"Ketik item untuk memilih"</string>
+    <string name="ppe_4919143c0314">"Selesaikan pemulihan storan dahulu di halamannya."</string>
+    <string name="ppe_d42df5152ce1">"Selesaikan tugas Video Boost dahulu di halamannya."</string>
+    <string name="ppe_90ccd6497400">"Sejarah"</string>
+    <string name="ppe_9658484889f1">"Memulihkan 1 item. Ikuti di halaman Pulihkan storan."</string>
+    <string name="ppe_44c8ebc2d394">"Memulihkan {n} item. Ikuti di halaman Pulihkan storan."</string>
+    <string name="ppe_286a3c7487dd">"Muat naik semula mengekalkan item: setiap item dimuat turun, dipadamkan daripada Google Photos (juga daripada Sampah) dan dimuat naik semula dengan tetapan Sandaran anda, jadi salinan baharu tidak menggunakan storan. Salinan baharu tidak membawa album, pautan kongsi dan suntingannya. Satu demi satu; ikuti di halaman Pulihkan storan."</string>
+    <string name="ppe_284e12472db8">"Item "</string>
+    <string name="ppe_182ee7506d68">"Ada masalah. Fail anda selamat. Semak sambungan anda, kemudian ketik Sambung semula."</string>
+    <string name="ppe_4352e6ab2c52">"Akaun berubah. Tukar semula untuk menyambung. Fail anda selamat."</string>
+    <string name="ppe_7199c7b42a1c">"Dijeda. Fail anda selamat."</string>
+    <string name="ppe_33af02d3bc6a">"Item ini berubah. Semak semula."</string>
+    <string name="ppe_2bb77a4ce7aa">"Foto belum menemui salinan baharu. Fail anda selamat."</string>
+    <string name="ppe_bb75e0adb894">"Dijeda. Ketik Sambung semula untuk meneruskan. Fail anda selamat."</string>
 </resources>

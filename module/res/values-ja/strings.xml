@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. 容量を使用していないことを確認"</string>
     <string name="ppe_cdc5dfb6437c">"回収について"</string>
     <string name="ppe_d31e02f0368f">"アカウントが変更されました。もう一度スキャンしてください。"</string>
-    <string name="ppe_c90184bfcde2">"アカウントが変更されました。元のアカウントに戻すと再開できます。動画は安全です。"</string>
     <string name="ppe_a733b809d2f1">"有効"</string>
     <string name="ppe_cf43ca99c17c">"トラブルシューティング用にシステムログに詳細を追加します"</string>
     <string name="ppe_1a2ee2a45a2c">"すべての Video Boost 動画が容量を使用していません。"</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"スキャンする前に回収を一時停止してください。"</string>
     <string name="ppe_aaaa45f3cca7">"一時停止中 "</string>
     <string name="ppe_7eba52823d13">"一時停止中。"</string>
-    <string name="ppe_03144ff5ba8b">"一時停止中です。[再開] をタップして続行します。動画は安全です。"</string>
-    <string name="ppe_78f2228b48d2">"一時停止中です。動画は安全です。"</string>
     <string name="ppe_4aaae4f37a47">"このステップの後で一時停止します"</string>
     <string name="ppe_b84f94cd14b4">"フォトはまだ削除を確認していません。[再開] をタップして再試行してください。"</string>
-    <string name="ppe_8c98d6616f0b">"フォトはまだ新しいコピーを見つけていません。動画は安全です。"</string>
     <string name="ppe_39d289614162">"フォトが新しいコピーをインデックス登録中です。しばらくしてから [再開] をタップしてください。"</string>
     <string name="ppe_a7144b792a3f">"フォトは同期中です。完了したら [再開] をタップしてください。"</string>
     <string name="ppe_f3345cfc771c">"Pixel のモデル"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"容量を使用していない動画を表示"</string>
     <string name="ppe_6e270fe5fe32">"容量を使用している動画を表示"</string>
     <string name="ppe_4455a32fa5be">"小さい順"</string>
-    <string name="ppe_b911276d94e3">"問題が発生しました。動画は安全です。接続を確認してから [再開] をタップしてください。"</string>
     <string name="ppe_c9b3416957a6">"並べ替えとフィルタ"</string>
     <string name="ppe_7a2cad249efc">"選択した Pixel モデルを装い、保存容量の節約画質で無制限にバックアップします"</string>
     <string name="ppe_6f636fe73e8c">"初代 Pixel XL を装い、写真と動画を元の画質で無制限にバックアップします"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"新しいコピーが変更されました。停止しました。動画は安全です。"</string>
     <string name="ppe_afa65caf505d">"ステータスの確認を完了できませんでした。Google フォトは標準動作を使用しています。"</string>
     <string name="ppe_c4e2a85de97d">"このバージョンの Google フォトはサポートされていません。"</string>
-    <string name="ppe_20d2c3dfb958">"この動画は変更されました。もう一度スキャンしてください。"</string>
     <string name="ppe_5f595ce483cd">"この動画はライブラリにありません。何も削除していません。"</string>
     <string name="ppe_217c031aa4cc">"先に Google フォトのバックアップをオンにしてください。"</string>
     <string name="ppe_1eecf8af357d">"[無制限の元の画質] をオンにしてから、フォトを再起動してください。"</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"使用量 "</string>
     <string name="ppe_b7112e8cfbc6">"容量を使用中: "</string>
     <string name="ppe_2da600bf9404">"バージョン"</string>
-    <string name="ppe_4779e0153266">"動画 "</string>
     <string name="ppe_080a5f40e846">"Video Boost のストレージ回収"</string>
     <string name="ppe_0d7350ad045c">"Video Boost のステータス"</string>
     <string name="ppe_6aed05d92998">"Video Boost のアップロード"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"ライブラリ マネージャー"</string>
     <string name="ppe_56e3badc4e6c">"更新"</string>
     <string name="ppe_e7ee9622a2cb">"選択したアイテムのうち {n} 件が {size} の保存容量を使用しています。"</string>
-    <string name="ppe_34603d4a2a50">"再アップロードするとアイテムは残ります。1 件ずつダウンロードし、Google フォトから削除（ゴミ箱からも削除）してからバックアップ設定で再度アップロードするため、新しいコピーは保存容量を使いません。新しいコピーにはアルバム、共有リンク、編集は引き継がれません。進行状況は［バックアップ］ページで確認できます。"</string>
     <string name="ppe_bca36e436287">"再アップロード"</string>
     <string name="ppe_5d33d2a5a391">"選択したアイテムは保存容量を使用していません。"</string>
-    <string name="ppe_32ad51fc90bb">"回収が実行中または一時停止中です。先に［バックアップ］ページで完了してください。"</string>
     <string name="ppe_c3254da5d3e1">"{n} 件をゴミ箱に移動しました"</string>
-    <string name="ppe_c26a6822056b">"1 件の保存容量を回復しています。進行状況: バックアップ &gt; Video Boost のストレージ回収"</string>
-    <string name="ppe_fefd87b767fc">"{n} 件の保存容量を回復しています。進行状況: バックアップ &gt; Video Boost のストレージ回収"</string>
     <string name="ppe_e00ac23f2ac2">"種類"</string>
     <string name="ppe_8cb2cddf35a7">"すべての種類"</string>
     <string name="ppe_597b6356e6ce">"スクリーンショット"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"{n} 件のリンクを復元しました"</string>
     <string name="ppe_f868ec1cd0a1">"このファイルは使用できませんでした"</string>
     <string name="ppe_69073f327160">"バックアップするリンクがありません"</string>
+    <string name="ppe_bb71faf0b4c9">"保存容量を使用している写真と動画を再アップロードして、新しいコピーが容量を使わないようにします。"</string>
+    <string name="ppe_88607f67eb96">"保存容量を使用している写真と動画を探しています"</string>
+    <string name="ppe_241c0141d93b">"ライブラリに保存容量を使用している写真や動画はありません。"</string>
+    <string name="ppe_e185048ce3c0">"もう一度確認"</string>
+    <string name="ppe_decbe8825476">"アイテムをタップして選択"</string>
+    <string name="ppe_4919143c0314">"先に［保存容量の回復］ページで処理を完了してください。"</string>
+    <string name="ppe_d42df5152ce1">"先に Video Boost のページで処理を完了してください。"</string>
+    <string name="ppe_90ccd6497400">"履歴"</string>
+    <string name="ppe_9658484889f1">"1 件を回復しています。［保存容量の回復］ページで確認できます。"</string>
+    <string name="ppe_44c8ebc2d394">"{n} 件を回復しています。［保存容量の回復］ページで確認できます。"</string>
+    <string name="ppe_286a3c7487dd">"再アップロードするとアイテムは残ります。1 件ずつダウンロードし、Google フォトから削除（ゴミ箱からも削除）してからバックアップ設定で再度アップロードするため、新しいコピーは保存容量を使いません。新しいコピーにはアルバム、共有リンク、編集は引き継がれません。進行状況は［保存容量の回復］ページで確認できます。"</string>
+    <string name="ppe_284e12472db8">"アイテム "</string>
+    <string name="ppe_182ee7506d68">"問題が発生しました。ファイルは安全です。接続を確認してから [再開] をタップしてください。"</string>
+    <string name="ppe_4352e6ab2c52">"アカウントが変更されました。元のアカウントに戻すと再開できます。ファイルは安全です。"</string>
+    <string name="ppe_7199c7b42a1c">"一時停止中です。ファイルは安全です。"</string>
+    <string name="ppe_33af02d3bc6a">"このアイテムは変更されました。もう一度確認してください。"</string>
+    <string name="ppe_2bb77a4ce7aa">"フォトはまだ新しいコピーを見つけていません。ファイルは安全です。"</string>
+    <string name="ppe_bb75e0adb894">"一時停止中です。[再開] をタップして続行します。ファイルは安全です。"</string>
 </resources>

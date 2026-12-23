@@ -26,7 +26,6 @@
     <string name="ppe_0e3fe47d69ff">"4. Check that it uses no storage"</string>
     <string name="ppe_cdc5dfb6437c">"About reclaim"</string>
     <string name="ppe_d31e02f0368f">"Account changed. Scan again."</string>
-    <string name="ppe_c90184bfcde2">"Account changed. Switch back to resume. Your video is safe."</string>
     <string name="ppe_a733b809d2f1">"Active"</string>
     <string name="ppe_cf43ca99c17c">"Add details to the system log for troubleshooting"</string>
     <string name="ppe_1a2ee2a45a2c">"All Video Boost videos already use no storage."</string>
@@ -97,11 +96,8 @@
     <string name="ppe_473e7fb66a67">"Pause reclaim before scanning."</string>
     <string name="ppe_aaaa45f3cca7">"Paused "</string>
     <string name="ppe_7eba52823d13">"Paused. "</string>
-    <string name="ppe_03144ff5ba8b">"Paused. Tap Resume to continue. Your video is safe."</string>
-    <string name="ppe_78f2228b48d2">"Paused. Your videos are safe."</string>
     <string name="ppe_4aaae4f37a47">"Pausing after this step"</string>
     <string name="ppe_b84f94cd14b4">"Photos hasn't confirmed the delete yet. Tap Resume to retry."</string>
-    <string name="ppe_8c98d6616f0b">"Photos hasn't found the new copy yet. Your video is safe."</string>
     <string name="ppe_39d289614162">"Photos is still indexing the new copy. Tap Resume in a moment."</string>
     <string name="ppe_a7144b792a3f">"Photos is still syncing. Tap Resume when it finishes."</string>
     <string name="ppe_f3345cfc771c">"Pixel model"</string>
@@ -151,7 +147,6 @@
     <string name="ppe_5f9c1ca78763">"Show videos using no storage"</string>
     <string name="ppe_6e270fe5fe32">"Show videos using storage"</string>
     <string name="ppe_4455a32fa5be">"Smallest first"</string>
-    <string name="ppe_b911276d94e3">"Something went wrong. Your videos are safe. Check your connection, then tap Resume."</string>
     <string name="ppe_c9b3416957a6">"Sort and filter"</string>
     <string name="ppe_7a2cad249efc">"Spoof a selected Pixel model to enable unlimited backups in Storage Saver quality"</string>
     <string name="ppe_6f636fe73e8c">"Spoof the original Pixel XL to enable unlimited photo and video backups at original quality"</string>
@@ -171,7 +166,6 @@
     <string name="ppe_77059f90790f">"The new copy changed. Stopped. Your video is safe."</string>
     <string name="ppe_afa65caf505d">"The status check couldn't finish. Google Photos is using its standard behavior."</string>
     <string name="ppe_c4e2a85de97d">"This Google Photos version isn't supported."</string>
-    <string name="ppe_20d2c3dfb958">"This video changed. Scan again."</string>
     <string name="ppe_5f595ce483cd">"This video is no longer in your library. Nothing was deleted."</string>
     <string name="ppe_217c031aa4cc">"Turn on Google Photos backup first."</string>
     <string name="ppe_1eecf8af357d">"Turn on Unlimited Original Quality, then restart Photos."</string>
@@ -189,7 +183,6 @@
     <string name="ppe_9c63f3f943e5">"Uses "</string>
     <string name="ppe_b7112e8cfbc6">"Using storage: "</string>
     <string name="ppe_2da600bf9404">"Version"</string>
-    <string name="ppe_4779e0153266">"Video "</string>
     <string name="ppe_080a5f40e846">"Video Boost Storage Reclaim"</string>
     <string name="ppe_0d7350ad045c">"Video Boost status"</string>
     <string name="ppe_6aed05d92998">"Video Boost uploads"</string>
@@ -283,13 +276,9 @@
     <string name="ppe_384bb07f4f9f">"Library Manager"</string>
     <string name="ppe_56e3badc4e6c">"Refresh"</string>
     <string name="ppe_e7ee9622a2cb">"{n} of the selected items use {size} of your storage."</string>
-    <string name="ppe_34603d4a2a50">"Re-upload keeps them: each is downloaded, deleted from Google Photos (also from Trash) and uploaded again with your Backup setting, so the new copy uses no storage. New copies leave their albums, shared links and edits behind. One at a time; follow it on the Backup page."</string>
     <string name="ppe_bca36e436287">"Re-upload"</string>
     <string name="ppe_5d33d2a5a391">"None of the selected items use storage."</string>
-    <string name="ppe_32ad51fc90bb">"A reclaim is running or paused. Finish it on the Backup page first."</string>
     <string name="ppe_c3254da5d3e1">"Moved {n} items to trash"</string>
-    <string name="ppe_c26a6822056b">"Recovering storage for 1 item. Progress: Backup &gt; Video Boost Storage Reclaim."</string>
-    <string name="ppe_fefd87b767fc">"Recovering storage for {n} items. Progress: Backup &gt; Video Boost Storage Reclaim."</string>
     <string name="ppe_e00ac23f2ac2">"Kind"</string>
     <string name="ppe_8cb2cddf35a7">"Any kind"</string>
     <string name="ppe_597b6356e6ce">"Screenshots"</string>
@@ -474,4 +463,22 @@
     <string name="ppe_ea2b9a63f04c">"{n} links restored"</string>
     <string name="ppe_f868ec1cd0a1">"Couldn't use this file"</string>
     <string name="ppe_69073f327160">"No links to back up"</string>
+    <string name="ppe_bb71faf0b4c9">"Re-upload photos and videos that use your storage, so the new copies use none."</string>
+    <string name="ppe_88607f67eb96">"Looking for photos and videos that use your storage"</string>
+    <string name="ppe_241c0141d93b">"No photo or video in your library uses your storage."</string>
+    <string name="ppe_e185048ce3c0">"Check again"</string>
+    <string name="ppe_decbe8825476">"Tap items to select"</string>
+    <string name="ppe_4919143c0314">"Finish the Recover storage job first, on its own page."</string>
+    <string name="ppe_d42df5152ce1">"Finish the Video Boost job first, on its own page."</string>
+    <string name="ppe_90ccd6497400">"History"</string>
+    <string name="ppe_9658484889f1">"Recovering 1 item. Follow it on the Recover storage page."</string>
+    <string name="ppe_44c8ebc2d394">"Recovering {n} items. Follow it on the Recover storage page."</string>
+    <string name="ppe_286a3c7487dd">"Re-upload keeps them: each is downloaded, deleted from Google Photos (also from Trash) and uploaded again with your Backup setting, so the new copy uses no storage. New copies leave their albums, shared links and edits behind. One at a time; follow it on the Recover storage page."</string>
+    <string name="ppe_284e12472db8">"Item "</string>
+    <string name="ppe_182ee7506d68">"Something went wrong. Your files are safe. Check your connection, then tap Resume."</string>
+    <string name="ppe_4352e6ab2c52">"Account changed. Switch back to resume. Your file is safe."</string>
+    <string name="ppe_7199c7b42a1c">"Paused. Your files are safe."</string>
+    <string name="ppe_33af02d3bc6a">"This item changed. Check again."</string>
+    <string name="ppe_2bb77a4ce7aa">"Photos hasn't found the new copy yet. Your file is safe."</string>
+    <string name="ppe_bb75e0adb894">"Paused. Tap Resume to continue. Your file is safe."</string>
 </resources>

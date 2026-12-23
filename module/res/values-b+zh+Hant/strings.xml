@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. 確認它不佔用儲存空間"</string>
     <string name="ppe_cdc5dfb6437c">"關於回收"</string>
     <string name="ppe_d31e02f0368f">"帳戶已變更。請重新掃描。"</string>
-    <string name="ppe_c90184bfcde2">"帳戶已變更。請切換回原帳戶後繼續。你的影片很安全。"</string>
     <string name="ppe_a733b809d2f1">"已啟用"</string>
     <string name="ppe_cf43ca99c17c">"在系統記錄中加入詳細資訊以便排解問題"</string>
     <string name="ppe_1a2ee2a45a2c">"所有 Video Boost 影片都已不佔用儲存空間。"</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"掃描前請先暫停回收。"</string>
     <string name="ppe_aaaa45f3cca7">"已暫停 "</string>
     <string name="ppe_7eba52823d13">"已暫停。"</string>
-    <string name="ppe_03144ff5ba8b">"已暫停。輕觸「繼續」即可繼續。你的影片很安全。"</string>
-    <string name="ppe_78f2228b48d2">"已暫停。你的影片很安全。"</string>
     <string name="ppe_4aaae4f37a47">"將在此步驟後暫停"</string>
     <string name="ppe_b84f94cd14b4">"相簿尚未確認刪除。輕觸「繼續」重試。"</string>
-    <string name="ppe_8c98d6616f0b">"相簿尚未找到新副本。你的影片很安全。"</string>
     <string name="ppe_39d289614162">"相簿仍在為新副本建立索引。請稍後輕觸「繼續」。"</string>
     <string name="ppe_a7144b792a3f">"相簿仍在同步。同步完成後請輕觸「繼續」。"</string>
     <string name="ppe_f3345cfc771c">"Pixel 型號"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"顯示不佔用儲存空間的影片"</string>
     <string name="ppe_6e270fe5fe32">"顯示佔用儲存空間的影片"</string>
     <string name="ppe_4455a32fa5be">"最小優先"</string>
-    <string name="ppe_b911276d94e3">"發生錯誤。你的影片很安全。請檢查網路連線，然後輕觸「繼續」。"</string>
     <string name="ppe_c9b3416957a6">"排序和篩選"</string>
     <string name="ppe_7a2cad249efc">"偽裝成所選的 Pixel 型號，以節省空間畫質無限備份"</string>
     <string name="ppe_6f636fe73e8c">"偽裝成初代 Pixel XL，以原始畫質無限備份相片和影片"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"新副本已變更。已停止。你的影片很安全。"</string>
     <string name="ppe_afa65caf505d">"狀態檢查未能完成。Google 相簿正在使用標準行為。"</string>
     <string name="ppe_c4e2a85de97d">"不支援這個版本的 Google 相簿。"</string>
-    <string name="ppe_20d2c3dfb958">"這部影片已變更。請重新掃描。"</string>
     <string name="ppe_5f595ce483cd">"這部影片已不在你的媒體庫中。未刪除任何內容。"</string>
     <string name="ppe_217c031aa4cc">"請先開啟 Google 相簿備份。"</string>
     <string name="ppe_1eecf8af357d">"請開啟「無限原始畫質」，然後重新啟動相簿。"</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"佔用 "</string>
     <string name="ppe_b7112e8cfbc6">"佔用儲存空間："</string>
     <string name="ppe_2da600bf9404">"版本"</string>
-    <string name="ppe_4779e0153266">"影片 "</string>
     <string name="ppe_080a5f40e846">"Video Boost 儲存空間回收"</string>
     <string name="ppe_0d7350ad045c">"Video Boost 狀態"</string>
     <string name="ppe_6aed05d92998">"Video Boost 上傳"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"媒體庫管理"</string>
     <string name="ppe_56e3badc4e6c">"重新整理"</string>
     <string name="ppe_e7ee9622a2cb">"所選項目中有 {n} 項占用了 {size} 儲存空間。"</string>
-    <string name="ppe_34603d4a2a50">"重新上傳會保留這些項目：每項都會先下載，再從 Google 相簿中刪除（包括垃圾桶），然後按您的備份設定重新上傳，新副本不占用儲存空間。新副本不會保留原來的相簿、共用連結和編輯。一次處理一項；可在「備份」頁面查看進度。"</string>
     <string name="ppe_bca36e436287">"重新上傳"</string>
     <string name="ppe_5d33d2a5a391">"所選項目均未占用儲存空間。"</string>
-    <string name="ppe_32ad51fc90bb">"有一項回收工作正在進行或已暫停。請先在「備份」頁面完成。"</string>
     <string name="ppe_c3254da5d3e1">"已將 {n} 項移至垃圾桶"</string>
-    <string name="ppe_c26a6822056b">"正在為 1 個項目恢復儲存空間。進度：備份 &gt; Video Boost 儲存空間回收。"</string>
-    <string name="ppe_fefd87b767fc">"正在為 {n} 個項目恢復儲存空間。進度：備份 &gt; Video Boost 儲存空間回收。"</string>
     <string name="ppe_e00ac23f2ac2">"類型"</string>
     <string name="ppe_8cb2cddf35a7">"任何類型"</string>
     <string name="ppe_597b6356e6ce">"螢幕截圖"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"已還原 {n} 個連結"</string>
     <string name="ppe_f868ec1cd0a1">"無法使用這個檔案"</string>
     <string name="ppe_69073f327160">"沒有可備份的連結"</string>
+    <string name="ppe_bb71faf0b4c9">"重新上傳占用儲存空間的相片和影片，讓新副本不再占用空間。"</string>
+    <string name="ppe_88607f67eb96">"正在尋找占用儲存空間的相片和影片"</string>
+    <string name="ppe_241c0141d93b">"你的相片庫中沒有占用儲存空間的相片或影片。"</string>
+    <string name="ppe_e185048ce3c0">"重新檢查"</string>
+    <string name="ppe_decbe8825476">"輕觸項目即可選取"</string>
+    <string name="ppe_4919143c0314">"請先在「恢復儲存空間」頁面完成目前的工作。"</string>
+    <string name="ppe_d42df5152ce1">"請先在 Video Boost 頁面完成目前的工作。"</string>
+    <string name="ppe_90ccd6497400">"記錄"</string>
+    <string name="ppe_9658484889f1">"正在恢復 1 個項目。可在「恢復儲存空間」頁面查看。"</string>
+    <string name="ppe_44c8ebc2d394">"正在恢復 {n} 個項目。可在「恢復儲存空間」頁面查看。"</string>
+    <string name="ppe_286a3c7487dd">"重新上傳會保留這些項目：每項都會先下載，再從 Google 相簿中刪除（包括垃圾桶），然後按您的備份設定重新上傳，新副本不占用儲存空間。新副本不會保留原來的相簿、共用連結和編輯。一次處理一項；可在「恢復儲存空間」頁面查看進度。"</string>
+    <string name="ppe_284e12472db8">"項目 "</string>
+    <string name="ppe_182ee7506d68">"發生錯誤。你的檔案很安全。請檢查網路連線，然後輕觸「繼續」。"</string>
+    <string name="ppe_4352e6ab2c52">"帳戶已變更。請切換回原帳戶後繼續。你的檔案很安全。"</string>
+    <string name="ppe_7199c7b42a1c">"已暫停。你的檔案很安全。"</string>
+    <string name="ppe_33af02d3bc6a">"這個項目已變更。請重新檢查。"</string>
+    <string name="ppe_2bb77a4ce7aa">"相簿尚未找到新副本。你的檔案很安全。"</string>
+    <string name="ppe_bb75e0adb894">"已暫停。輕觸「繼續」即可繼續。你的檔案很安全。"</string>
 </resources>

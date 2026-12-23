@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. Verifica se não usa armazenamento"</string>
     <string name="ppe_cdc5dfb6437c">"Sobre a recuperação"</string>
     <string name="ppe_d31e02f0368f">"A conta mudou. Verifique de novo."</string>
-    <string name="ppe_c90184bfcde2">"A conta mudou. Volte para a anterior para retomar. Seu vídeo está seguro."</string>
     <string name="ppe_a733b809d2f1">"Ativo"</string>
     <string name="ppe_cf43ca99c17c">"Adiciona detalhes ao registro do sistema para solução de problemas"</string>
     <string name="ppe_1a2ee2a45a2c">"Nenhum vídeo do Video Boost usa mais armazenamento."</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"Pause a recuperação antes de verificar."</string>
     <string name="ppe_aaaa45f3cca7">"Pausado "</string>
     <string name="ppe_7eba52823d13">"Pausado. "</string>
-    <string name="ppe_03144ff5ba8b">"Pausado. Toque em Retomar para continuar. Seu vídeo está seguro."</string>
-    <string name="ppe_78f2228b48d2">"Pausado. Seus vídeos estão seguros."</string>
     <string name="ppe_4aaae4f37a47">"Pausando após esta etapa"</string>
     <string name="ppe_b84f94cd14b4">"O Fotos ainda não confirmou a exclusão. Toque em Retomar para tentar de novo."</string>
-    <string name="ppe_8c98d6616f0b">"O Fotos ainda não encontrou a nova cópia. Seu vídeo está seguro."</string>
     <string name="ppe_39d289614162">"O Fotos ainda está indexando a nova cópia. Toque em Retomar daqui a pouco."</string>
     <string name="ppe_a7144b792a3f">"O Fotos ainda está sincronizando. Toque em Retomar quando terminar."</string>
     <string name="ppe_f3345cfc771c">"Modelo do Pixel"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"Mostrar vídeos que não usam armazenamento"</string>
     <string name="ppe_6e270fe5fe32">"Mostrar vídeos que usam armazenamento"</string>
     <string name="ppe_4455a32fa5be">"Menores primeiro"</string>
-    <string name="ppe_b911276d94e3">"Algo deu errado. Seus vídeos estão seguros. Verifique sua conexão e toque em Retomar."</string>
     <string name="ppe_c9b3416957a6">"Classificar e filtrar"</string>
     <string name="ppe_7a2cad249efc">"Simula o modelo de Pixel escolhido para ativar backups ilimitados com economia de armazenamento"</string>
     <string name="ppe_6f636fe73e8c">"Simula o Pixel XL original para ativar backups ilimitados de fotos e vídeos em qualidade original"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"A nova cópia mudou. Parado. Seu vídeo está seguro."</string>
     <string name="ppe_afa65caf505d">"A verificação de status não terminou. O Google Fotos está usando o comportamento padrão."</string>
     <string name="ppe_c4e2a85de97d">"Esta versão do Google Fotos não é compatível."</string>
-    <string name="ppe_20d2c3dfb958">"Este vídeo mudou. Verifique de novo."</string>
     <string name="ppe_5f595ce483cd">"Este vídeo não está mais na sua biblioteca. Nada foi excluído."</string>
     <string name="ppe_217c031aa4cc">"Ative o backup do Google Fotos primeiro."</string>
     <string name="ppe_1eecf8af357d">"Ative Qualidade original ilimitada e reinicie o Fotos."</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"Usa "</string>
     <string name="ppe_b7112e8cfbc6">"Usando armazenamento: "</string>
     <string name="ppe_2da600bf9404">"Versão"</string>
-    <string name="ppe_4779e0153266">"Vídeo "</string>
     <string name="ppe_080a5f40e846">"Recuperar armazenamento do Video Boost"</string>
     <string name="ppe_0d7350ad045c">"Status do Video Boost"</string>
     <string name="ppe_6aed05d92998">"Envios do Video Boost"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"Gerenciador da biblioteca"</string>
     <string name="ppe_56e3badc4e6c">"Atualizar"</string>
     <string name="ppe_e7ee9622a2cb">"{n} dos itens selecionados usam {size} do seu armazenamento."</string>
-    <string name="ppe_34603d4a2a50">"Reenviar mantém os itens: cada um é baixado, excluído do Google Fotos (também da lixeira) e enviado de novo com sua configuração de backup, então a nova cópia não usa armazenamento. As novas cópias não mantêm álbuns, links compartilhados nem edições. Um de cada vez; acompanhe na página Backup."</string>
     <string name="ppe_bca36e436287">"Reenviar"</string>
     <string name="ppe_5d33d2a5a391">"Nenhum dos itens selecionados usa armazenamento."</string>
-    <string name="ppe_32ad51fc90bb">"Há uma recuperação em andamento ou pausada. Conclua-a primeiro na página Backup."</string>
     <string name="ppe_c3254da5d3e1">"{n} itens movidos para a lixeira"</string>
-    <string name="ppe_c26a6822056b">"Recuperando armazenamento de 1 item. Progresso: Backup &gt; Recuperar armazenamento do Video Boost."</string>
-    <string name="ppe_fefd87b767fc">"Recuperando armazenamento de {n} itens. Progresso: Backup &gt; Recuperar armazenamento do Video Boost."</string>
     <string name="ppe_e00ac23f2ac2">"Tipo"</string>
     <string name="ppe_8cb2cddf35a7">"Qualquer tipo"</string>
     <string name="ppe_597b6356e6ce">"Capturas de tela"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"{n} vínculos restaurados"</string>
     <string name="ppe_f868ec1cd0a1">"Não foi possível usar este arquivo"</string>
     <string name="ppe_69073f327160">"Não há vínculos para salvar"</string>
+    <string name="ppe_bb71faf0b4c9">"Reenvie as fotos e os vídeos que usam seu armazenamento para que as novas cópias não usem nada."</string>
+    <string name="ppe_88607f67eb96">"Procurando fotos e vídeos que usam seu armazenamento"</string>
+    <string name="ppe_241c0141d93b">"Nenhuma foto ou vídeo da sua biblioteca usa seu armazenamento."</string>
+    <string name="ppe_e185048ce3c0">"Verificar de novo"</string>
+    <string name="ppe_decbe8825476">"Toque nos itens para selecionar"</string>
+    <string name="ppe_4919143c0314">"Conclua primeiro a recuperação de armazenamento na página dela."</string>
+    <string name="ppe_d42df5152ce1">"Conclua primeiro a tarefa do Video Boost na página dela."</string>
+    <string name="ppe_90ccd6497400">"Histórico"</string>
+    <string name="ppe_9658484889f1">"Recuperando 1 item. Acompanhe em Recuperar armazenamento."</string>
+    <string name="ppe_44c8ebc2d394">"Recuperando {n} itens. Acompanhe em Recuperar armazenamento."</string>
+    <string name="ppe_286a3c7487dd">"Reenviar mantém os itens: cada um é baixado, excluído do Google Fotos (também da lixeira) e enviado de novo com sua configuração de backup, então a nova cópia não usa armazenamento. As novas cópias não mantêm álbuns, links compartilhados nem edições. Um de cada vez; acompanhe na página Recuperar armazenamento."</string>
+    <string name="ppe_284e12472db8">"Item "</string>
+    <string name="ppe_182ee7506d68">"Algo deu errado. Seus arquivos estão seguros. Verifique sua conexão e toque em Retomar."</string>
+    <string name="ppe_4352e6ab2c52">"A conta mudou. Volte para a anterior para retomar. Seu arquivo está seguro."</string>
+    <string name="ppe_7199c7b42a1c">"Pausado. Seus arquivos estão seguros."</string>
+    <string name="ppe_33af02d3bc6a">"Este item mudou. Verifique de novo."</string>
+    <string name="ppe_2bb77a4ce7aa">"O Fotos ainda não encontrou a nova cópia. Seu arquivo está seguro."</string>
+    <string name="ppe_bb75e0adb894">"Pausado. Toque em Retomar para continuar. Seu arquivo está seguro."</string>
 </resources>

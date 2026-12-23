@@ -8,8 +8,8 @@
 | Earlier XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 to 1.1.8 module compile; output byte-identical to 0050 (`9cddcd7`) |
 | Historical XAX construction SDK | `0876b591f39908e98aa31f746ae2e26bb88c837e` | Initial construction only; the policy is now built by current BBC |
 | DexKit 2.3.0 | tag `2.3.0`, `c9cd12a14b75409bebd2f73e4dfc5ff575df3eb8` | Published AAR/JNI plus D8 dependency DEX; exact artifact hashes in lock |
-| BBC checkout | `1999904fa74f35b400321426b922575686533499` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`b1c7e0f`) |
-| XAX-MCP checkout | `86323fa284d0297aafffa71bc6c397d4bfdb7c51` | Checked 2026-12-23; not used by this build |
+| BBC checkout | `8fdf3bb507757ed0cee63dae1b2b8ff6dda5aefc` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`1999904`) |
+| XAX-MCP checkout | `d308e793b7fca497c4a5a9d177076dcae6b0b4c2` | Checked 2026-12-23; not used by this build |
 | BBC | `compiler/compiler.bf`, SHA-256 `89e87c42d870e879c4dbbf2ec578da2823351566d3e7d25801f29b5804446b2a` | Reproducible bounded BF → BFX frontend; historical producer pin; current Git checkout recorded separately |
 | XAX BFX importer | entry `cbbd3d0c7dcc26908b6b967d8792b2dbc7c4cda8d3180276588ae04a8e1c50b5` | Historical BFX → canonical decision import |
 | Vector | v2.2 / 3080, `88f8e1faa8b4e7ce20aefabe9c295cd746ea038e` | Actual device runtime, API 102 |

@@ -22,10 +22,17 @@
   Google goes straight to that person's photos. Start from Google Contacts or from **Calling card** in the person's sheet.
   Add **Phone by Google** to the module's scope and open People & Contacts once. See
   [People & Contacts](docs/PEOPLE_CONTACTS.md#calling-card-straight-to-the-persons-photos).
+- **Recover storage has its own page** (account menu, under Library Manager). It lists every photo and video that uses
+  account storage, with photos/videos filters, sorting and thumbnails, and re-uploads the ones you select. Progress, Pause,
+  Resume and history for these items are on this page, also for jobs started in Library Manager. See
+  [Recover storage](docs/RECOVER_STORAGE.md).
 
 ### Changes
 - **One page transition.** Backup, Library Manager, People & Contacts, Compatibility & diagnostics and the Reclaim page open and
   close with the same 300 ms motion, starting at the tap, like Google Photos' own pages.
+- **The Video Boost Storage Reclaim page is for Video Boost only.** It no longer shows or resumes Recover storage jobs, and
+  its history lists Video Boost videos only. One job still runs at a time; starting a second one says which page to finish.
+- **A new Recover storage job from Library Manager keeps the previous job's results in the history.**
 
 ## 1.1.9 (in development)
 

@@ -27,7 +27,6 @@
     <string name="ppe_0e3fe47d69ff">"4. 检查其不占用存储空间"</string>
     <string name="ppe_cdc5dfb6437c">"关于回收"</string>
     <string name="ppe_d31e02f0368f">"账号已更改。请重新扫描。"</string>
-    <string name="ppe_c90184bfcde2">"账号已更改。请切换回原账号后继续。您的视频很安全。"</string>
     <string name="ppe_a733b809d2f1">"已启用"</string>
     <string name="ppe_cf43ca99c17c">"在系统日志中添加详细信息以便排查问题"</string>
     <string name="ppe_1a2ee2a45a2c">"所有 Video Boost 视频都已不占用存储空间。"</string>
@@ -98,11 +97,8 @@
     <string name="ppe_473e7fb66a67">"扫描前请先暂停回收。"</string>
     <string name="ppe_aaaa45f3cca7">"已暂停 "</string>
     <string name="ppe_7eba52823d13">"已暂停。"</string>
-    <string name="ppe_03144ff5ba8b">"已暂停。点按“继续”即可继续。您的视频很安全。"</string>
-    <string name="ppe_78f2228b48d2">"已暂停。您的视频很安全。"</string>
     <string name="ppe_4aaae4f37a47">"将在此步骤后暂停"</string>
     <string name="ppe_b84f94cd14b4">"相册尚未确认删除。点按“继续”重试。"</string>
-    <string name="ppe_8c98d6616f0b">"相册尚未找到新副本。您的视频很安全。"</string>
     <string name="ppe_39d289614162">"相册仍在为新副本建立索引。请稍后点按“继续”。"</string>
     <string name="ppe_a7144b792a3f">"相册仍在同步。同步完成后请点按“继续”。"</string>
     <string name="ppe_f3345cfc771c">"Pixel 型号"</string>
@@ -152,7 +148,6 @@
     <string name="ppe_5f9c1ca78763">"显示不占用存储空间的视频"</string>
     <string name="ppe_6e270fe5fe32">"显示占用存储空间的视频"</string>
     <string name="ppe_4455a32fa5be">"最小优先"</string>
-    <string name="ppe_b911276d94e3">"出了点问题。您的视频很安全。请检查网络连接，然后点按“继续”。"</string>
     <string name="ppe_c9b3416957a6">"排序和筛选"</string>
     <string name="ppe_7a2cad249efc">"伪装成所选的 Pixel 型号，以节省存储空间画质无限备份"</string>
     <string name="ppe_6f636fe73e8c">"伪装成初代 Pixel XL，以原图画质无限备份照片和视频"</string>
@@ -172,7 +167,6 @@
     <string name="ppe_77059f90790f">"新副本已变化。已停止。您的视频很安全。"</string>
     <string name="ppe_afa65caf505d">"状态检查未能完成。Google 相册正在使用标准行为。"</string>
     <string name="ppe_c4e2a85de97d">"不支持此版本的 Google 相册。"</string>
-    <string name="ppe_20d2c3dfb958">"此视频已变化。请重新扫描。"</string>
     <string name="ppe_5f595ce483cd">"此视频已不在您的媒体库中。未删除任何内容。"</string>
     <string name="ppe_217c031aa4cc">"请先开启 Google 相册备份。"</string>
     <string name="ppe_1eecf8af357d">"请开启“无限原图画质”，然后重启相册。"</string>
@@ -190,7 +184,6 @@
     <string name="ppe_9c63f3f943e5">"占用 "</string>
     <string name="ppe_b7112e8cfbc6">"占用存储空间："</string>
     <string name="ppe_2da600bf9404">"版本"</string>
-    <string name="ppe_4779e0153266">"视频 "</string>
     <string name="ppe_080a5f40e846">"Video Boost 存储空间回收"</string>
     <string name="ppe_0d7350ad045c">"Video Boost 状态"</string>
     <string name="ppe_6aed05d92998">"Video Boost 上传"</string>
@@ -284,13 +277,9 @@
     <string name="ppe_384bb07f4f9f">"媒体库管理"</string>
     <string name="ppe_56e3badc4e6c">"刷新"</string>
     <string name="ppe_e7ee9622a2cb">"所选项目中有 {n} 项占用了 {size} 存储空间。"</string>
-    <string name="ppe_34603d4a2a50">"重新上传会保留这些项目：每项都会先下载，再从 Google 相册中删除（包括回收站），然后按您的备份设置重新上传，新副本不占用存储空间。新副本不会保留原来的影集、共享链接和修改。一次处理一项；可在“备份”页面查看进度。"</string>
     <string name="ppe_bca36e436287">"重新上传"</string>
     <string name="ppe_5d33d2a5a391">"所选项目均未占用存储空间。"</string>
-    <string name="ppe_32ad51fc90bb">"有一项回收任务正在进行或已暂停。请先在“备份”页面完成它。"</string>
     <string name="ppe_c3254da5d3e1">"已将 {n} 项移至回收站"</string>
-    <string name="ppe_c26a6822056b">"正在为 1 个项目恢复存储空间。进度：备份 &gt; Video Boost 存储空间回收。"</string>
-    <string name="ppe_fefd87b767fc">"正在为 {n} 个项目恢复存储空间。进度：备份 &gt; Video Boost 存储空间回收。"</string>
     <string name="ppe_e00ac23f2ac2">"类型"</string>
     <string name="ppe_8cb2cddf35a7">"任意类型"</string>
     <string name="ppe_597b6356e6ce">"屏幕截图"</string>
@@ -475,4 +464,22 @@
     <string name="ppe_ea2b9a63f04c">"已恢复 {n} 个关联"</string>
     <string name="ppe_f868ec1cd0a1">"无法使用此文件"</string>
     <string name="ppe_69073f327160">"没有可备份的关联"</string>
+    <string name="ppe_bb71faf0b4c9">"重新上传占用存储空间的照片和视频，让新副本不再占用空间。"</string>
+    <string name="ppe_88607f67eb96">"正在查找占用存储空间的照片和视频"</string>
+    <string name="ppe_241c0141d93b">"您的图库中没有占用存储空间的照片或视频。"</string>
+    <string name="ppe_e185048ce3c0">"重新检查"</string>
+    <string name="ppe_decbe8825476">"点按项目即可选择"</string>
+    <string name="ppe_4919143c0314">"请先在“恢复存储空间”页面完成当前任务。"</string>
+    <string name="ppe_d42df5152ce1">"请先在 Video Boost 页面完成当前任务。"</string>
+    <string name="ppe_90ccd6497400">"历史记录"</string>
+    <string name="ppe_9658484889f1">"正在恢复 1 个项目。可在“恢复存储空间”页面查看。"</string>
+    <string name="ppe_44c8ebc2d394">"正在恢复 {n} 个项目。可在“恢复存储空间”页面查看。"</string>
+    <string name="ppe_286a3c7487dd">"重新上传会保留这些项目：每项都会先下载，再从 Google 相册中删除（包括回收站），然后按您的备份设置重新上传，新副本不占用存储空间。新副本不会保留原来的影集、共享链接和修改。一次处理一项；可在“恢复存储空间”页面查看进度。"</string>
+    <string name="ppe_284e12472db8">"项目 "</string>
+    <string name="ppe_182ee7506d68">"出了点问题。您的文件很安全。请检查网络连接，然后点按“继续”。"</string>
+    <string name="ppe_4352e6ab2c52">"账号已更改。请切换回原账号后继续。您的文件很安全。"</string>
+    <string name="ppe_7199c7b42a1c">"已暂停。您的文件很安全。"</string>
+    <string name="ppe_33af02d3bc6a">"此项目已变化。请重新检查。"</string>
+    <string name="ppe_2bb77a4ce7aa">"相册尚未找到新副本。您的文件很安全。"</string>
+    <string name="ppe_bb75e0adb894">"已暂停。点按“继续”即可继续。您的文件很安全。"</string>
 </resources>
