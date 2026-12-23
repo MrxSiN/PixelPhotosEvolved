@@ -3,12 +3,13 @@
 | Component | Exact pin | Use |
 |---|---|---|
 | Google Photos Toolkit research | `6db9ab355e4797327e4078cf87a2b6994d36cf73` | Web enumeration/metadata identity and quota concepts inspected for Reclaim; no code or browser authentication copied; Android cache access independently verified |
-| Current XAX module SDK | `890a96c89a5c69c196a587a0c18a43acc999fbd1` (`main`, checked 2026-12-16) | 1.1.9 module compile; `module_sdk` file hashes in [toolchain.lock.json](../toolchain.lock.json) |
-| Previous XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 to 1.1.8 module compile; output byte-identical to 0050 (`9cddcd7`) |
+| Current XAX module SDK | `e1920f9b5898ff4da6e574c735a54e2585ae8ee9` (`main`, release 0059, checked 2026-12-23) | 1.2.0-dev module compile; output byte-identical to `890a96c`; `module_sdk` file hashes in [toolchain.lock.json](../toolchain.lock.json) |
+| Previous XAX module SDK | `890a96c89a5c69c196a587a0c18a43acc999fbd1` (`main`, 2026-12-16) | 1.1.9 module compile |
+| Earlier XAX module SDK | `b9108b768c86eeb1c266f1fbc3ed818e183e3a23` (release 0052) | 1.1.6 to 1.1.8 module compile; output byte-identical to 0050 (`9cddcd7`) |
 | Historical XAX construction SDK | `0876b591f39908e98aa31f746ae2e26bb88c837e` | Initial construction only; the policy is now built by current BBC |
 | DexKit 2.3.0 | tag `2.3.0`, `c9cd12a14b75409bebd2f73e4dfc5ff575df3eb8` | Published AAR/JNI plus D8 dependency DEX; exact artifact hashes in lock |
-| BBC checkout | `b1c7e0fc118317fc003190b2d8cad5f585519d3b` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`c8c6a89`) |
-| XAX-MCP checkout | `58f7adf8e58c1ae11114f5d217a101ca65c4f6e9` | Checked 2026-12-06; not used by this build |
+| BBC checkout | `1999904fa74f35b400321426b922575686533499` | Policy build (BFX format 3, `bbc_exe_sha256` in the lock); `libppepolicy.so` byte-identical to the previous pin (`b1c7e0f`) |
+| XAX-MCP checkout | `86323fa284d0297aafffa71bc6c397d4bfdb7c51` | Checked 2026-12-23; not used by this build |
 | BBC | `compiler/compiler.bf`, SHA-256 `89e87c42d870e879c4dbbf2ec578da2823351566d3e7d25801f29b5804446b2a` | Reproducible bounded BF → BFX frontend; historical producer pin; current Git checkout recorded separately |
 | XAX BFX importer | entry `cbbd3d0c7dcc26908b6b967d8792b2dbc7c4cda8d3180276588ae04a8e1c50b5` | Historical BFX → canonical decision import |
 | Vector | v2.2 / 3080, `88f8e1faa8b4e7ce20aefabe9c295cd746ea038e` | Actual device runtime, API 102 |
