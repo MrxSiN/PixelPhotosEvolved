@@ -2,22 +2,23 @@
  "version": "1.2.0-dev",
  "versionCode": 48,
  "photos": "8.4.0.1038368332",
- "storeRoot": "3906bf0f9efe817966df40c83b9f9d7a081e84d540b1b3aafc44f9a530c94a55",
+ "storeRoot": "be142f8989b1c2060c8984b86d9cb770461eda6cdeeb4b7aa59aca64f94eef94",
  "sha256": {
-  "module/pixel_photos_module.xax": "ed4bf5a759dd38982e5e65c1622c55b1e7513f38ab403464d21b092e6345dee3",
-  "module/pixel_photos_module-unsigned.apk": "665b39521af8b2af609577471420118b86777209e9a62ce8a36b75e5b13ab459",
-  "module/pixel_photos_module-signed.apk": "7116a8b77be9077a5f6bf2ea7744bbc097a217da240d8d34ee58afa648394bf6"
+  "module/pixel_photos_module.xax": "0d088044f3344f01c05fdff0b8ea9ddbc3c67356b99e25ee92b94944e2f900a2",
+  "module/pixel_photos_module-unsigned.apk": "3526fa866e723060d0cd886d80b7b918e8c7a83f6f1bd0699928186573ececb3",
+  "module/pixel_photos_module-signed.apk": "443eed250396486e79f90a5966d260edd327ea6dded68da644a67f17456981ba"
  },
  "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
  "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
  "toolchain": "XAX module SDK e1920f9 (release 0059) and BBC 8fdf3bb; upstream heads checked 2026-12-23",
- "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends; it is a page of the account menu with its motion, all PPE pages share one 300 ms transition, the contact picker has pictures and a link animation, sheets close with a swipe down, the row is hidden without Google Contacts, Android's permission dialog when contacts access is missing, optional automatic sync, links backup and restore; Phone by Google added as an optional third scope, where a hook opens the linked person in the calling-card photo sheet; Recover storage is a page of its own for every media type, and the Video Boost Reclaim page shows Video Boost jobs and history only",
+ "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends; it is a page of the account menu with its motion, all PPE pages share one 300 ms transition, the contact picker has pictures and a link animation, sheets close with a swipe down, the row is hidden without Google Contacts, Android's permission dialog when contacts access is missing, optional automatic sync, links backup and restore; Phone by Google added as an optional third scope, where a hook opens the linked person in the calling-card photo sheet; Recover storage is a page of its own for every media type, and Video Boost is a page of its own under Backup, with the detection switch, the same banner and list, and its own jobs and history",
  "evidence": [
   "docs/PEOPLE_CONTACTS.md#evidence",
   "docs/PEOPLE_CONTACTS.md#evidence-options-sheet-page-opening-calling-card-pixel-8-pro-android-17-photos-840-google-contacts-494-phone-by-google-250-dark-theme-2026-12-23-storeroot-13b576bf",
   "docs/PEOPLE_CONTACTS.md#evidence-page-motion-swipe-automatic-sync-links-backup-pixel-8-pro-android-17-photos-840-google-contacts-494-dark-theme-2026-12-23-storeroot-24fad6c7",
   "docs/PEOPLE_CONTACTS.md#evidence-page-timing-and-the-contact-picker-pixel-8-pro-android-17-photos-840-dark-theme-2026-12-23-storeroot-6fb08b51",
   "docs/PEOPLE_CONTACTS.md#evidence-permission-dialog-and-restore-on-another-phone-android-17-photos-840-google-contacts-494-2026-12-23-storeroot-a7945996",
-  "docs/RECOVER_STORAGE.md#evidence-pixel-8-pro-android-17-photos-840-2026-12-23-storeroot-3906bf0f"
+  "docs/RECOVER_STORAGE.md#evidence-small-banner-and-the-video-boost-page-pixel-8-pro-android-17-photos-840-2026-12-23-storeroot-be142f89",
+  "docs/RECOVER_STORAGE.md#evidence-first-version-of-the-page-pixel-8-pro-android-17-photos-840-2026-12-23-storeroot-3906bf0f"
  ]
 }

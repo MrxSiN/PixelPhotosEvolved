@@ -87,7 +87,7 @@ Identity changes apply when Google Photos starts. After a change, PPE offers **R
 | Setting | What it does |
 |---|---|
 | **Video Boost** | Detects Video Boost recordings and uploads them with the phone's real identity, so Google can process them while other backups keep the backup identity. Only on phones that record Video Boost: Pixel 8 Pro and the Pixel 9–11 Pro series, including XL and Fold models. |
-| **Video Boost Storage Reclaim** | Scan for boosted videos that use storage, select them, and reclaim: PPE downloads each one, deletes the cloud copy (also from Trash) and uploads it again with your Backup setting. Reuploaded videos lose their Video Boost tags and links. |
+| **Video Boost Storage Reclaim** | Lists the boosted videos that use storage; select them and re-upload: PPE downloads each one, deletes the cloud copy (also from Trash) and uploads it again with your Backup setting. Reuploaded videos lose their Video Boost tags and links. |
 
 Videos processed with Video Boost count toward your Google Account storage, even when an
 unlimited backup option is on. See [Video Boost](docs/VIDEO_BOOST.md) for how an upload is
@@ -95,9 +95,9 @@ recognised and routed.
 
 The current release is **1.1.8** (versionCode 46). The [Reclaim page](docs/VIDEO_BOOST_RECLAIM.md)
 asks for confirmation, then works one video at a time: download → check → delete the cloud copy
-→ clear it from Trash → upload again → check storage. A progress card shows the current video and
+→ clear it from Trash → upload again → check storage. The page shows the current video and
 step, and a history list keeps past results. A safe copy stays on the phone until each video is
-done, and an interrupted run can be resumed. The scan uses Photos' cache, so it cannot prove full
+done, and an interrupted run can be resumed. The list uses Photos' cache, so it cannot prove full
 library coverage. See the [reclaim report](report/reclaim-7.98-1.3.2.md).
 
 </details>

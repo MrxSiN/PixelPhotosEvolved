@@ -28,7 +28,7 @@ Activity. Preferences persist in Photos' pixel_photos_evolved namespace.
 |---|---|
 | Unlimited Original Quality | Pixel XL startup identity, local backup offer, property reads and additive feature flags; changes require a Photos restart |
 | Unlimited Storage Saver | Same, with the identity of the selected **Pixel model** (Pixel 2 to Pixel 5a); turns Unlimited Original Quality off and the reverse |
-| Video Boost | Detection, native state observation and operation-scoped native routing for verified temporary Video Boost uploads |
+| Video Boost (its own page) | Detection, native state observation and operation-scoped native routing for verified temporary Video Boost uploads |
 | Latest video | Last Video Boost state Photos reported |
 | Compatibility & diagnostics | Module, system and per-feature compatibility; **Diagnostic logging** adds sanitized policy messages |
 

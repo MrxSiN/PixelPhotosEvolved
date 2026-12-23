@@ -2,17 +2,20 @@
 
 **Recover storage** in the Pixel Photos Evolved menu (under Library Manager) lists every photo and video that uses
 account storage and re-uploads the ones you select, so the new copies use none. It works with any media type Photos
-records a charge for. The [Video Boost Storage Reclaim page](VIDEO_BOOST_RECLAIM.md) handles Video Boost videos only.
+records a charge for. The [Video Boost page](VIDEO_BOOST_RECLAIM.md) has the same design and handles Video Boost videos only.
 
 ## What the page shows
 
 | State | Page |
 |---|---|
-| Looking | The hero shape spins while PPE takes a fresh snapshot of Photos' records |
-| Found | The storage in use, a photos/videos bar, All / Photos / Videos filters, Largest or Newest first, and a thumbnail grid |
+| Looking | The banner's shape spins while PPE takes a fresh snapshot of Photos' records |
+| Found | The storage in use, the number of items and Largest or Newest first in the banner; below it All / Photos / Videos filters with their sizes and a thumbnail grid |
 | Nothing found | A check mark and **Check again** |
 | Running, paused | Items done, the current step, and Pause or Resume |
 | Done | The storage freed, and **Check again** |
+
+The banner is small and has one size in every state, and each part has a fixed place in it. The history appears together
+with the first result, so nothing on the page is pushed around. Every page of the menu opens at its top.
 
 Tap items to select them, or use select all in the toolbar; it selects what the current filter shows. **Re-upload**
 opens a sheet with the selected size, the steps and what is lost. Nothing is changed before **Re-upload** is tapped in
@@ -30,10 +33,29 @@ that sheet.
   a job while the other page has an unfinished one shows which page to finish it on.
 - **Library Manager.** Its Recover storage action is unchanged, except that its progress is on this page.
 
-The thumbnail grid is built four rows at a time and 48 items at a time (**Show more**). The hero shapes stop spinning
+The thumbnail grid is built four rows at a time and 48 items at a time (**Show more**). The banner's shapes stop spinning
 when the page closes. Motion follows Android's animation setting.
 
-## Evidence (Pixel 8 Pro, Android 17, Photos 8.4.0, 2026-12-23, storeRoot 3906bf0f...)
+## Evidence: small banner and the Video Boost page (Pixel 8 Pro, Android 17, Photos 8.4.0, 2026-12-23, storeRoot be142f89...)
+
+Filled pages were checked with a **test-only build** (root 6497e779..., and the build before two
+spacing changes; not committed). It has the same stand-in for the engine as described below, and its Video Boost page lists the 40
+newest ordinary videos.
+
+- EXECUTED (this build): menu order (Video Boost under Backup); Recover storage looking and then empty with **Check again**,
+  about 8 s after a cold start with 33,097 items; the Video Boost page with its switch on top, empty state and its seven
+  history items; that switch turned off and on again, each value kept after reopening the page; the Backup page without a Video Boost section; Library Manager opening. Installed APK equal to the
+  committed one.
+- EXECUTED (test-only build): both pages opened from a scrolled menu at their top; looking, found, select all, the sheet,
+  running, Pause, Resume and done with the banner at one size and place; the filter **Videos** and Newest; a paused Recover
+  storage job, during which the Video Boost page says to finish that job first. Dark theme; light theme at font size 130%.
+- MEASURED (test-only build): 0 of 290 frames janky, 99th percentile 16 ms, while flinging the filled Video Boost page.
+- EXECUTED: no crash of Photos in the log during these checks.
+- NOT RUN: a real re-upload (it deletes cloud copies); a paused
+  Video Boost job blocking Recover storage; TalkBack; animations switched off; other languages on the phone; Android 13 to
+  16; the Pixel 11 Pro.
+
+## Evidence: first version of the page (Pixel 8 Pro, Android 17, Photos 8.4.0, 2026-12-23, storeRoot 3906bf0f...)
 
 The account on the test phone has no item with charged bytes, so the filled page was checked with a **test-only build**
 (root 4db30855..., not committed): items count as charged by their file size (newest 300), and the engine is replaced by a

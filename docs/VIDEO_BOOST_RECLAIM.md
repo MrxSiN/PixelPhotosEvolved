@@ -12,22 +12,20 @@ and links. Videos are not re-encoded.
 
 ## Use
 
-1. Open Photos → profile picture → **Pixel Photos Evolved** → **Video Boost Storage Reclaim**.
-2. Tap **Scan Video Boost**. A wavy indicator runs while Photos' cached cloud records are read;
-   afterwards the summary shows how many photos and videos were checked.
-3. The **Videos** section appears when the scan finds boosted videos that use storage. Sort them
-   with **Newest**, **Oldest**, **Largest** or **Smallest**.
-4. Select videos. The bottom bar has **Select all**, **Deselect all** and **Invert selection**
-   (long-press an icon to see its name) and **Reclaim selected**, which is enabled once a video is
-   selected. The summary shows **Using storage** and, with a selection, **Selected**.
-5. **Reclaim selected** opens a confirmation with the amount to free, the four steps and the
-   cautions. **Start reclaim** begins the job.
-6. The **Progress** card shows the current video's thumbnail, its step (of seven) and the bytes
-   being copied. Its circular indicator fills during download and upload and spins on steps
-   that have no measurable amount. **Pause reclaim** and **Resume reclaim** are in the card;
-   the bottom bar is hidden while a job runs or can be resumed.
-7. **History** lists finished videos with their date, size, whether a copy is on the phone and
-   the result.
+1. Open Photos → profile picture → **Pixel Photos Evolved** → **Video Boost**. The page has the same design as
+   [Recover storage](RECOVER_STORAGE.md), with the **Video Boost** detection switch on top.
+2. The page looks for videos by itself: Photos' cached records of cloud videos with Video Boost, one per dedup key, that
+   use storage. The videos appear below the banner, which has their total. The button in the banner switches between
+   **Newest** and **Largest**.
+3. Tap videos to select them, or use select all. **Re-upload** opens a sheet with the size, the four steps and what is
+   lost. Nothing changes before **Re-upload** is tapped in that sheet.
+4. While it runs, the banner shows the videos done, the current step and **Pause**; after a stop, **Resume**.
+   **Check again** looks again.
+5. **History** lists the videos of this job and earlier ones with their result. Tap one for its steps and details.
+
+Until 1.1.9 this page opened from the Backup page and had a **Scan Video Boost** button, a sort and filter menu
+(also for videos that use no storage) and a selection bar. Those are gone; the descriptions below of the
+**Progress** card are from those versions.
 
 ## Safety
 
@@ -107,6 +105,8 @@ before hooking; no match or no symbol leaves Photos' check in place.
 
 After the cloud delete, PPE now waits up to 30 seconds for Photos' records to drop the old copy before
 it reports "Delete not finished yet" (once it stopped a job that would have passed a few seconds later).
+
+Evidence for the page itself is in [Recover storage](RECOVER_STORAGE.md).
 
 ## Results
 
