@@ -10,7 +10,7 @@
  },
  "signing": "public XAX fixture key in the repository; the Release workflow re-signs it with the release key",
  "device": "Pixel 8 Pro (development), Photos 8.4.0.1038368332 (52841751), Android 17 (API 37)",
- "toolchain": "XAX module SDK 890a96c (unchanged); BBC unchanged",
+ "toolchain": "XAX module SDK e1920f9 (release 0059) and BBC 1999904; module and policy byte-identical to the 890a96c / b1c7e0f build tested on the device",
  "notes": "1.2.0-dev: People & Contacts (account menu, under Library Manager); Google Contacts added as a second module scope, where a hook writes the photo Google Photos sends",
  "evidence": [
   "docs/PEOPLE_CONTACTS.md#evidence"

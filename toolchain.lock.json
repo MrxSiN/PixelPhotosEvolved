@@ -1,8 +1,8 @@
 {
   "module_sdk": {
     "repository": "https://github.com/MrxSiN/XAX",
-    "revision": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
-    "scope": "Module compiler: compiler/reference (Python reference compiler) of XAX 890a96c (main, 2026-12-16); 1.1.9 carrier build (see checkouts_checked_2026_12_16)",
+    "revision": "e1920f9b5898ff4da6e574c735a54e2585ae8ee9",
+    "scope": "Module compiler: compiler/reference (Python reference compiler) of XAX e1920f9 (main, 2026-12-23; release 0059); 1.2.0-dev carrier build (see checkouts_checked_2026_12_23)",
     "files": {
       "compiler/reference/blake3.py": "bc819aaf00be9054a88db0707c94bf0a535a6c538e2ab529788df8630ec7bd03",
       "compiler/reference/xax_aarch64.py": "4f8c8552dd9b4b7e31a18b75d0ce133b3198b047ad858139dfe54781659cb76a",
@@ -13,7 +13,7 @@
       "compiler/reference/xax_android_components.py": "2e84847f6bb0c7622f44a4606b0295957555d7c641cdaf0a79fa1c8085131ffb",
       "compiler/reference/xax_android_libxposed_jvm.py": "5760bdb4d75ed7984646f7c18e452901ab41b7bb63c0c2fb11ca7699ff1f1f2e",
       "compiler/reference/xax_android_managed.py": "67fbd4fc9f9e1683f8f1c5633966765dd67fc920b907992ebe7a60ba47251938",
-      "compiler/reference/xax_android_platform.py": "621f35a756e0e0348db44c383702a64503a532679ab6096bdb17f7c3ea5e9a6c",
+      "compiler/reference/xax_android_platform.py": "a1ef87c93a3c7f1b576a9e63594de9d28483bf0c416619f81cb1acf22a6a2fa4",
       "compiler/reference/xax_android_sdk.py": "ab19aa21ad780a210cf2e1970d71926c55ed66e432d17bef6e7f7db14bb60307",
       "compiler/reference/xax_apk.py": "6b2ba17a2a44c183366d69e4d6c919fbe9f4274eab2071c27eedc9db519b46a4",
       "compiler/reference/xax_apk_signing.py": "4081b085f2cede18cf055436bb6eb695a8fb8ad15b1398d63b3477d15e547033",
@@ -22,7 +22,7 @@
       "compiler/reference/xax_bootstrap.py": "ae11727b40ffa3a7d42b4441794e74cc628e71d0fca553032c67bec6f20ce55d",
       "compiler/reference/xax_build.py": "08c2768d4571b60dd4eb20616f5cb26ae63603af802d6a9b1e8a34baa23cb53d",
       "compiler/reference/xax_c_import.py": "4631408ba4dc1e62c45d5d7ba4c7a6e169e62d7f5c2006dd43ae3dd41622fd76",
-      "compiler/reference/xax_compiler.py": "9ab3f18af9911191a7cc473a59bfe141a53297adb453a0f2dc78708d06ae37a7",
+      "compiler/reference/xax_compiler.py": "84837bd9531f033d8089d4d4779a9fa7f5538a4913da86c5bcfd529da830b4db",
       "compiler/reference/xax_construct.py": "46bbac47d72b3ecc335c092c3b9b6127abded571a07ea8cef6f0681d799d316e",
       "compiler/reference/xax_dex.py": "18b4f6b20abd18f8a231059c82ff7b752ebd609f4ae4253df23b7f9f73b56f3a",
       "compiler/reference/xax_dex_jvm.py": "acc5e3d6116495e4bfd3a49634c5eb4a3bf5446f880c5d16c85bd8854b3c0f1e",
@@ -32,14 +32,14 @@
       "compiler/reference/xax_graph_builder.py": "8a2a07f5fceb8379893c42f7e0996dcbea9120f0f850ce90120a089231a1963e",
       "compiler/reference/xax_inline.py": "828b0ce821110cc732c1992528267c68c2bc3519e660275d51915eb5ce697a0c",
       "compiler/reference/xax_jni.py": "46a1707045d7542c7ed991602b0e45eb75f3702385b500bf51ac99980d9f6100",
-      "compiler/reference/xax_jvm.py": "ec1f2255fa357c7c8b2ed1f72dc8e86079a37b2bb13b9af0d67fbc4d64f03a61",
+      "compiler/reference/xax_jvm.py": "bab7c278322a04151d55f20527f48e5d570de8e0682c4925ef2dfb36e9044231",
       "compiler/reference/xax_jvm_bridge.py": "ef6bc96259d9a0652c889be1ca96d5e89b127fbda69b32d4b94429a2ec99b419",
       "compiler/reference/xax_jvm_import.py": "51f34e9e87d72536ac8a49213c2190b8429ffcf177c6d2c42d0c66ca929035f3",
       "compiler/reference/xax_libxposed.py": "40e9b2613882c0a12f8a593bee13e991413e833f7d550759f70d5f7e4ff05de2",
       "compiler/reference/xax_linux.py": "ac4c52e60285fa3914ba6cd56aead5f861ce8612a623cbd25b38c54c3c8eb232",
       "compiler/reference/xax_linux_aarch64.py": "6898764ae6627291207b067e8a184a2d4a285886d281948a8c184d9caa5ead24",
       "compiler/reference/xax_local_protocol.py": "4b104727d5b363439b6974bc8995bc62edf13f8704db0f0811bc8bfbb48865f6",
-      "compiler/reference/xax_manifest.py": "85ed75ea6812241d45ed92bdee2d5af866d6a3a9a007c3dff90d6dde1bd6f56f",
+      "compiler/reference/xax_manifest.py": "d7a0ee7dde58d9abaf6f26e65708c28fd3b5b16a9f5bc150d959670b2e147b10",
       "compiler/reference/xax_native_blake3.py": "f733b0a98c201d68db6d57e29bb6873010e86f16abadb25f371d44cd8618a835",
       "compiler/reference/xax_optimizer.py": "2a481ab96033cd9d60566230120a93b9c48ec0af2cb7a53dd628147312631043",
       "compiler/reference/xax_pe.py": "6f2f6c84ea83250f76e5f012411cb08cc86b6859783c493e80c8de1da0ba4ac5",
@@ -57,15 +57,15 @@
       "compiler/reference/xax_wasm_legacy.py": "2df3603426c7f42cb2d15599a23d4afde833a43461cca277bfc40cf5d2685a3a",
       "compiler/reference/xax_web.py": "94df3382ec70c462b0c9cb0f168732d8e11eaed8f8207fac4623a05f3fd93378",
       "compiler/reference/xax_workspace.py": "6725640db58068a022e33df36d1bd8b5aaf3f93f43639fb5d009f0e4ff52ac79",
-      "compiler/reference/xax_x86_64.py": "612fe3b4b6674c75e5223d293703205272385ff1d5958b2c0b12cd0287fb17c2",
+      "compiler/reference/xax_x86_64.py": "f56e89e934ace29b29b191050eb8f416bb3209dd1e9f41ba712a4fc509d9d1df",
       "compiler/reference/xax_x86_64_regalloc.py": "6ffc58b931d9898f32cc452089f8409b302bd0923aba9ad40c6bdc376cc17629",
       "compiler/reference/xax_x86_64_views.py": "f7c09a85d8b334d1e8a8d0951038b558b80125a8959460f6b5bd53269cf71dac"
     }
   },
   "bbc": {
     "repository": "https://github.com/MrxSiN/BBC",
-    "revision": "b1c7e0fc118317fc003190b2d8cad5f585519d3b",
-    "bbc_exe_sha256": "1c567f0df6028d2ef4bfa6fbfceb9881e6c230163eeb14f845d542b7db2f1070",
+    "revision": "1999904fa74f35b400321426b922575686533499",
+    "bbc_exe_sha256": "5865ff54903eef64a059e75fc847c62a06e22178821e863cc4c0f79dd22f6b68",
     "bbc_android_arm64_xax_sha256": "edebd63e0da60d79f6eaec2fc19155e19a341daaf74cd1761b50b3c278345606",
     "command": "bbc.exe compile android-arm64 -O1 ppepolicy < policy/pixel_photos_policy.bf; bbc.exe emit-bfx -O1",
     "outputs": {
@@ -74,7 +74,7 @@
       "policy/pixel_photos_policy.xax": "4fdbe2b166d4a570cc6dab6748c3d1d58ee607bb5354470fe34a3651275c177c"
     },
     "format": "BFX format 3 (-O1 fold; id 03 + profile byte), 1,602 instructions",
-    "equivalence": "BBC b1c7e0f (pins XAX release 0052; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the c8c6a89 build and the bbc-*.xax target files are unchanged (2026-12-06). BBC c8c6a89 (pins XAX release 0050; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): android-arm64 libppepolicy.so and the policy store are byte-identical to the d40aede build, so the 6,000-vector device equivalence of 2026-11-19 carries over; the BFX record changed only by the format-3 header (id 03 + profile byte), its body is byte-identical to the format-2 record (2026-12-06). Earlier: d40aede matched d18339c on 6,000 device vectors, which matched 53783953, which matched the retired BFX-1 build on 21,480"
+    "equivalence": "BBC 1999904 (pins XAX release 0059; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the b1c7e0f build and bbc-android-arm64.xax is unchanged (2026-12-23). BBC b1c7e0f (pins XAX release 0052; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): libppepolicy.so, the policy store and the BFX record are byte-identical to the c8c6a89 build and the bbc-*.xax target files are unchanged (2026-12-06). BBC c8c6a89 (pins XAX release 0050; bbc.exe rebuilt here from bbc_request.xax with the pinned xaxc, SHA-256 equal to BBC's XAX_PIN.json): android-arm64 libppepolicy.so and the policy store are byte-identical to the d40aede build, so the 6,000-vector device equivalence of 2026-11-19 carries over; the BFX record changed only by the format-3 header (id 03 + profile byte), its body is byte-identical to the format-2 record (2026-12-06). Earlier: d40aede matched d18339c on 6,000 device vectors, which matched 53783953, which matched the retired BFX-1 build on 21,480"
   },
   "references": {
     "pixelify": "c4094f597ad6f8e0eab3a3653c4108279470cf62",
@@ -296,6 +296,23 @@
       "latest": "890a96c89a5c69c196a587a0c18a43acc999fbd1",
       "action": "git fetch; git archive",
       "pin": "module_sdk moved b9108b7 (0052) -> 890a96c: 3 compiler/reference files changed, xax_stdlib.py removed, xax_selfhost.py added"
+    }
+  },
+  "checkouts_checked_2026_12_23": {
+    "XAX": {
+      "latest": "e1920f9b5898ff4da6e574c735a54e2585ae8ee9",
+      "action": "git fetch; git archive",
+      "pin": "module_sdk moved 890a96c -> e1920f9 (release 0059): 5 compiler/reference files changed; the 1.2.0-dev carrier builds a byte-identical store, unsigned APK and signed APK"
+    },
+    "BBC": {
+      "latest": "1999904fa74f35b400321426b922575686533499",
+      "action": "git fetch; bbc.exe built from XAX e1920f9 bbc_request.xax (sha256 equal to XAX_PIN.json)",
+      "pin": "bbc moved b1c7e0f -> 1999904: policy outputs identical"
+    },
+    "XAX-MCP": {
+      "latest": "86323fa284d0297aafffa71bc6c397d4bfdb7c51",
+      "action": "git fetch",
+      "pin": "not used by this build"
     }
   }
 }
